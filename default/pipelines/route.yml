@@ -2,93 +2,27 @@ id: default
 groups: {}
 comments: []
 routes:
-  - id: apple-unified-logs
-    name: Apple Unified Logs (Native 4.18 Source)
+  - id: macos_health
+    name: macos_health
     final: true
     disabled: false
-    pipeline: main
-    description: "macOS Apple Unified Logs — broad capture (subsystem BEGINSWITH com.apple); Stream filters per use case"
+    pipeline: macos_health
+    description: macOS health telemetry Sources
     enableOutputExpression: false
-    filter: __inputId=='apple_unified_logs:cc-edge-the-mac-pack-io.in_apple_unified_logs'
+    filter: "datatype=='macos_health'"
     clones: []
-    output: default
-  - id: system-metrics
-    name: System Metrics (Native 4.18 Source)
+    output: __group
+    targetContext: group
+  - id: default
+    name: Default
     final: true
     disabled: false
-    pipeline: main
-    description: "macOS System Metrics — CPU/memory/disk/network/process; Stream filters per use case"
+    pipeline: passthru
+    description: Catch-all route for events without a datatype pipeline
     enableOutputExpression: false
-    filter: __inputId=='system_metrics:cc-edge-the-mac-pack-io.in_system_metrics'
+    filter: "true"
     clones: []
-    output: default
-  - id: thermal
-    name: Thermal Status (Exec Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS thermal and performance warning levels (pmset -g therm)"
-    enableOutputExpression: false
-    filter: __inputId=='exec:cc-edge-the-mac-pack-io.macos-thermal'
-    clones: []
-    output: default
-  - id: power-metrics
-    name: Power Metrics (Exec Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS powermetrics — per-process energy, CPU/GPU/ANE power, thermal (root required)"
-    enableOutputExpression: false
-    filter: __inputId=='exec:cc-edge-the-mac-pack-io.macos-power-metrics'
-    clones: []
-    output: default
-  - id: power-battery
-    name: Battery Health (Exec Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS battery state, charge percentage, cycle count, capacity, temperature"
-    enableOutputExpression: false
-    filter: __inputId=='exec:cc-edge-the-mac-pack-io.macos-power-battery'
-    clones: []
-    output: default
-  - id: macmon
-    name: macmon (Exec Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macmon — sudoless per-sample GPU frequency/utilization and per-rail CPU/GPU/ANE/RAM power"
-    enableOutputExpression: false
-    filter: __inputId=='exec:cc-edge-the-mac-pack-io.macmon'
-    clones: []
-    output: default
-  - id: wired-memory
-    name: Wired Memory (Exec Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS wired memory vs. iogpu.wired_limit_mb ceiling — the panic predictor"
-    enableOutputExpression: false
-    filter: __inputId=='exec:cc-edge-the-mac-pack-io.macos-wired-memory'
-    clones: []
-    output: default
-  - id: crashreports-sys
-    name: Crash Reports — System (File Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS system-level diagnostic reports (/Library/Logs/DiagnosticReports)"
-    enableOutputExpression: false
-    filter: __inputId=='file:cc-edge-the-mac-pack-io.in_macos_crashreports_sys'
-    clones: []
-    output: default
-  - id: crashreports-user
-    name: Crash Reports — User (File Source)
-    final: true
-    disabled: false
-    pipeline: main
-    description: "macOS user-level diagnostic reports (~/Library/Logs/DiagnosticReports)"
-    enableOutputExpression: false
-    filter: __inputId=='file:cc-edge-the-mac-pack-io.in_macos_crashreports_user'
-    clones: []
-    output: default
+    output: __group
+    targetContext: group
+output: default
+streamtags: []

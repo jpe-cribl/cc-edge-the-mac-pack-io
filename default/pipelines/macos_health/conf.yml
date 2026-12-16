@@ -1,0 +1,197 @@
+output: default
+streamtags: []
+groups: {}
+asyncFuncTimeout: 1000
+description: >-
+  Stamps Splunk-canonical fields (index, sourcetype, host) on every event,
+  derives battery health, extracts top processes by energy impact, and flags
+  exec-source anomalies.
+functions:
+  - id: comment
+    filter: "true"
+    disabled: false
+    conf:
+      comment: >-
+        Stamps canonical macOS sourcetypes and indexes, derives health fields, and
+        publishes macmon metrics before flagging battery and thermal anomalies.
+    description: Summarizes the metadata and health enrichments applied to each event.
+  - id: eval
+    description: Maps source IDs to their canonical macOS sourcetypes.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        # Explicit per-source-ID map, not a fallback chain: an unmatched source
+        # (e.g. a new input added without updating this map) is left with
+        # sourcetype undefined so it is visibly wrong rather than guessed. Keep
+        # these names canonical for the downstream Splunk TA props stanzas.
+        - name: sourcetype
+          value: >-
+            ({'in_apple_unified_logs':'macos:unified_log','in_system_metrics':'macos:system:metrics','macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics','macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory','macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport','in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
+        - name: host
+          value: "host || C.os.hostname()"
+  - id: eval
+    description: Routes performance events to mac_perf and other events to os.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        # Perf/metric sourcetypes route to mac_perf; other telemetry stays in os.
+        - name: index
+          value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : C.vars.vct_index_health"
+  - id: eval
+    description: Marks crash reports whose raw content contains a parseable report timestamp.
+    filter: "sourcetype === 'macos:crashreport'"
+    disabled: false
+    conf:
+      add:
+        # A claim about the bytes in front of the pipeline, not about
+        # provenance: true when the event's raw content itself carries a
+        # report timestamp the breaker could parse (the quoted-timestamp
+        # JSON header for .ips/.panic/.diag, or the Date/Time: line for
+        # .spin); false for .shutdownStall, a binary spindump report with no
+        # timestamp anywhere in the breaker's scan window, whose _time always
+        # falls back to break/arrival time. Deliberately never sets _time —
+        # this is one input to what the breaker already decided, not a
+        # second writer of it. false is not "missing"; it says arrival time
+        # was used, which is a stronger, more useful signal than a marker
+        # that only ever appears on the failure case.
+        - name: crash_time_in_band
+          value: >-
+            /^(?:\{[^\n]{0,119}"timestamp":"|Date\/Time:)/.test(_raw)
+  - id: eval
+    description: Calculates battery health percentage when design capacity is valid.
+    filter: "sourcetype === 'macos:power:battery'"
+    disabled: false
+    conf:
+      add:
+        - name: battery_health_percent
+          value: "design_capacity > 0 ? Math.round(max_capacity / design_capacity * 1000) / 10 : undefined"
+  - id: code
+    description: Extracts the ten highest energy-impact processes.
+    filter: "sourcetype === 'macos:perf:powermetrics'"
+    disabled: false
+    conf:
+      code: |
+        if (Array.isArray(__e.tasks)) {
+          __e.top_processes = __e.tasks
+            .filter(task => task && typeof task === 'object')
+            .sort((left, right) => (right.energy_impact || 0) - (left.energy_impact || 0))
+            .slice(0, 10)
+            .map(task => ({
+              name: task.name,
+              pid: task.pid,
+              energy_impact: task.energy_impact
+            }));
+        }
+  - id: eval
+    description: Flattens macmon temperature, memory, and GPU fields for metric publishing.
+    filter: "sourcetype === 'macos:perf:macmon'"
+    disabled: false
+    conf:
+      add:
+        # macmon nests temperature/memory under temp{}/memory{}, and reports
+        # GPU frequency/utilization as a [freq_mhz, ratio] tuple rather than
+        # flat fields; flatten all of it so Publish Metrics below references
+        # plain names rather than relying on dotted-path/index support in
+        # eventFieldName.
+        - name: cpu_temp_celsius
+          value: "temp != null ? temp.cpu_temp_avg : undefined"
+        - name: gpu_temp_celsius
+          value: "temp != null ? temp.gpu_temp_avg : undefined"
+        - name: ram_used_bytes
+          value: "memory != null ? memory.ram_usage : undefined"
+        - name: ram_total_bytes
+          value: "memory != null ? memory.ram_total : undefined"
+        - name: gpu_freq_mhz
+          value: "gpu_usage != null ? gpu_usage[0] : undefined"
+        - name: gpu_scaled_ratio
+          value: "gpu_usage != null ? gpu_usage[1] : undefined"
+  - id: publish_metrics
+    description: Publishes macmon power, temperature, memory, and GPU metrics.
+    filter: "sourcetype === 'macos:perf:macmon'"
+    disabled: false
+    conf:
+      # One Gauge per macmon field — point-in-time GPU utilization/frequency,
+      # per-rail power (CPU/GPU/ANE/RAM/combined), temperatures, and RAM. All
+      # already top-level in macmon's JSON except the six flattened above.
+      metrics:
+        - eventFieldName: gpu_scaled_ratio
+          metricNameExpression: "'macos.macmon.gpu.utilization_ratio'"
+          metricType: Gauge
+        - eventFieldName: gpu_freq_mhz
+          metricNameExpression: "'macos.macmon.gpu.freq_mhz'"
+          metricType: Gauge
+        - eventFieldName: cpu_power
+          metricNameExpression: "'macos.macmon.power.cpu_watts'"
+          metricType: Gauge
+        - eventFieldName: gpu_power
+          metricNameExpression: "'macos.macmon.power.gpu_watts'"
+          metricType: Gauge
+        - eventFieldName: ane_power
+          metricNameExpression: "'macos.macmon.power.ane_watts'"
+          metricType: Gauge
+        - eventFieldName: ram_power
+          metricNameExpression: "'macos.macmon.power.ram_watts'"
+          metricType: Gauge
+        - eventFieldName: gpu_ram_power
+          metricNameExpression: "'macos.macmon.power.gpu_ram_watts'"
+          metricType: Gauge
+        - eventFieldName: all_power
+          metricNameExpression: "'macos.macmon.power.all_watts'"
+          metricType: Gauge
+        - eventFieldName: sys_power
+          metricNameExpression: "'macos.macmon.power.sys_watts'"
+          metricType: Gauge
+        - eventFieldName: cpu_temp_celsius
+          metricNameExpression: "'macos.macmon.temp.cpu_celsius'"
+          metricType: Gauge
+        - eventFieldName: gpu_temp_celsius
+          metricNameExpression: "'macos.macmon.temp.gpu_celsius'"
+          metricType: Gauge
+        - eventFieldName: ram_used_bytes
+          metricNameExpression: "'macos.macmon.memory.ram_used_bytes'"
+          metricType: Gauge
+        - eventFieldName: ram_total_bytes
+          metricNameExpression: "'macos.macmon.memory.ram_total_bytes'"
+          metricType: Gauge
+      addDimensions:
+        - host
+      removeDimensions: []
+  - id: eval
+    description: Flags degraded battery health and elevated thermal pressure.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: anomaly
+          value: >-
+            (sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80)
+            || (sourcetype === 'macos:perf:powermetrics' && thermal != null
+            && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined
+        - name: anomaly_reason
+          value: >-
+            (sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80)
+            ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal != null
+            && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal')
+            ? 'thermal_pressure_elevated' : undefined
+  - id: comment
+    filter: "true"
+    disabled: true
+    conf:
+      comment: >-
+        Optional: hash the account component of the source path for per-user crash
+        reports. Set vct_hash_salt before enabling this group.
+    description: Explains the disabled account-path pseudonymization group.
+    groupId: uH4sh9
+  - id: mask
+    filter: "__inputId.split('.').pop() === 'in_macos_crashreports_user' && C.vars.vct_hash_salt"
+    disabled: true
+    conf:
+      rules:
+        - matchRegex: /\/Users\/([^/]+)/
+          replaceExpr: "'/Users/' + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - source
+    description: Replaces the per-user crash-report path account component with a salted SHA-256 value.
+    groupId: uH4sh9

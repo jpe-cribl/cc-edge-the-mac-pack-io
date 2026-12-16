@@ -1,3 +1,5 @@
+# Pack ID: visicore-edge-the-mac-pack-io
+# Display name: VisiCore - The Mac Pack
 # Cribl pack manifest. Customary contents:
 #   - logo: data:image/png;base64,...   (small base64-encoded PNG, displayed in Cribl UI)
 logo: ''
