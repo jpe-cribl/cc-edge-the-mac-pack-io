@@ -36,15 +36,22 @@ print_logs() {
 }
 
 on_error() {
-  local status
-  status=$?
+  local status=$?
   trap - ERR
   print_logs
   exit "$status"
 }
 
+GATE_PASSED=0
+
+# Fails the run unless the script reached the final PASS line, so no early exit can pass the gate.
 cleanup() {
+  local status=$?
   rm -rf "$TMP_DIR"
+  if [[ "$status" -eq 0 && "$GATE_PASSED" != 1 ]]; then
+    printf '::error::Edge gate exited before reaching PASS\n' >&2
+    exit 1
+  fi
 }
 
 trap on_error ERR
@@ -160,6 +167,20 @@ api() {
   fi
   cat "$API_BODY_FILE"
 }
+
+# The API accepts logins before the inputs service is ready, and pack install needs that service.
+inputs_ready=false
+for ((attempt = 1; attempt <= 24; attempt += 1)); do
+  if api "$API_BASE/system/inputs" >/dev/null 2>&1; then
+    inputs_ready=true
+    break
+  fi
+  sleep 5
+done
+if [[ "$inputs_ready" != true ]]; then
+  printf '::error::Cribl Edge inputs API was not ready within 120 seconds\n' >&2
+  exit 1
+fi
 
 printf 'edge-gate step upload\n'
 PACK_UPLOAD=$(api -X PUT -H 'Content-Type: application/octet-stream' --data-binary "@$ARCHIVE" "$API_BASE/packs?filename=pack.crbl")
@@ -286,5 +307,6 @@ if [[ "$ANY_LEG_FAILED" == 1 ]]; then
   exit 1
 fi
 
+GATE_PASSED=1
 printf 'edge-gate PASS\n'
 
