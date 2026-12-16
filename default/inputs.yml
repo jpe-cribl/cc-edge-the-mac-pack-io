@@ -222,42 +222,6 @@ inputs:
       - name: vct_log_class
         value: "'health'"
 
-  # File sources — root and per-user macOS crash/diagnostic reports.
-  # Includes .spin (blocked-thread stacks — the single most diagnostic
-  # artifact for a blocked main-thread hang) and .shutdownStall
-  # (marks an unclean shutdown; 3 occurred in one week, unrecorded before
-  # this). Wired to the "MacOS Crash Reports" ruleset (see breakers.yml):
-  # the default fallback breaker truncates at 51200 bytes and every .ips
-  # file (2-3 MB) was silently cut.
-  in_macos_crashreports_sys:
-    type: file
-    description: Reads newly written system diagnostic report files.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    mode: manual
-    interval: 60
-    path: "/Library/Logs/DiagnosticReports/"
-    filenames:
-      - "*/*.ips"
-      - "*/*.panic"
-      - "*/*.crash"
-      - "*/*.diag"
-      - "*/*.hang"
-      - "*/*.spin"
-      - "*/*.shutdownStall"
-    tailOnly: true
-    breakerRulesets:
-      - "MacOS Crash Reports"
-    metadata:
-      - name: datatype
-        value: "'macos_health'"
-      - name: vct_log_category
-        value: "'crash_reports'"
-      - name: vct_log_class
-        value: "'health'"
-
   in_macos_file_system_log:
     type: file
     disabled: true
@@ -351,35 +315,6 @@ inputs:
         value: "'wifi_log'"
       - name: vct_log_class
         value: "'agent_operational'"
-
-  in_macos_crashreports_user:
-    type: file
-    description: Reads newly written diagnostic reports in the service account home.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    mode: manual
-    interval: 60
-    path: "$HOME/Library/Logs/DiagnosticReports/"
-    filenames:
-      - "*/*.ips"
-      - "*/*.panic"
-      - "*/*.crash"
-      - "*/*.diag"
-      - "*/*.hang"
-      - "*/*.spin"
-      - "*/*.shutdownStall"
-    tailOnly: true
-    breakerRulesets:
-      - "MacOS Crash Reports"
-    metadata:
-      - name: datatype
-        value: "'macos_health'"
-      - name: vct_log_category
-        value: "'crash_reports'"
-      - name: vct_log_class
-        value: "'health'"
 
   in_macos_ul_login_items_persistence:
     type: apple_unified_logs

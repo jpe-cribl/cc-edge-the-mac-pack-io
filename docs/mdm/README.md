@@ -49,7 +49,7 @@ producer, and retention policy on each supported macOS or agent version.
 
 | Source | Directory | Access | Prerequisite |
 | --- | --- | --- | --- |
-| System log | `/var/log` | If restricted | Active `system.log`. |
+| System log | `/private/var/log` | If restricted | Active `system.log`. |
 | Install log | `/var/log` | If restricted | Active `install.log`. |
 | Sudo log | `/var/log` | If restricted | Sudo writes `sudo.log`. |
 | Wi-Fi log | `/var/log` | If restricted | Active `wifi.log`. |

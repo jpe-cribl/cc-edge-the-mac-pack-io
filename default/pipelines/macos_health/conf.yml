@@ -34,8 +34,7 @@ functions:
             ({'in_macos_ul_stability':'macos:unified_log','in_macos_system_metrics':'macos:system:metrics',
             'macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics',
             'macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory',
-            'macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport',
-            'in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
+            'macmon':'macos:perf:macmon'})[__inputId.split('.').pop()]
         - name: host
           value: "host || C.os.hostname()"
   - id: eval
@@ -47,26 +46,6 @@ functions:
         # Perf/metric sourcetypes route to mac_perf; other telemetry stays in os.
         - name: index
           value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : C.vars.vct_index_health"
-  - id: eval
-    description: Marks crash reports whose raw content contains a parseable report timestamp.
-    filter: "sourcetype === 'macos:crashreport'"
-    disabled: false
-    conf:
-      add:
-        # A claim about the bytes in front of the pipeline, not about
-        # provenance: true when the event's raw content itself carries a
-        # report timestamp the breaker could parse (the quoted-timestamp
-        # JSON header for .ips/.panic/.diag, or the Date/Time: line for
-        # .spin); false for .shutdownStall, a binary spindump report with no
-        # timestamp anywhere in the breaker's scan window, whose _time always
-        # falls back to break/arrival time. Deliberately never sets _time —
-        # this is one input to what the breaker already decided, not a
-        # second writer of it. false is not "missing"; it says arrival time
-        # was used, which is a stronger, more useful signal than a marker
-        # that only ever appears on the failure case.
-        - name: crash_time_in_band
-          value: >-
-            /^(?:\{[^\n]{0,119}"timestamp":"|Date\/Time:)/.test(_raw)
   - id: eval
     description: Calculates battery health percentage when design capacity is valid.
     filter: "sourcetype === 'macos:power:battery'"
@@ -186,7 +165,7 @@ functions:
   - id: mask
     description: Hashes account components embedded in macOS home directory paths.
     filter: >-
-      (sourcetype === 'macos:unified_log' || sourcetype === 'macos:crashreport')
+      sourcetype === 'macos:unified_log'
       && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
     disabled: false
     groupId: hashHealthIdentity
@@ -201,9 +180,9 @@ functions:
         - processImagePath
         - senderImagePath
   - id: mask
-    description: Hashes explicit account fields in stability and diagnostic events.
+    description: Hashes explicit account fields in stability events.
     filter: >-
-      (sourcetype === 'macos:unified_log' || sourcetype === 'macos:crashreport')
+      sourcetype === 'macos:unified_log'
       && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
     disabled: false
     groupId: hashHealthIdentity

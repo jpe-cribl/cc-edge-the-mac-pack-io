@@ -23,7 +23,7 @@ Cribl Edge instead of scripted inputs on a forwarder.
 ## Data sources
 
 The health catalog includes stability, system metrics, thermal status, power
-metrics, battery health, wired memory, macmon, and diagnostic reports. See
+metrics, battery health, wired memory, and macmon. See
 the [Source reference](docs/SOURCES.md) for commands, intervals, and outputs.
 
 Every Source ships disabled. Enable only the Sources you need.
@@ -37,11 +37,8 @@ Every Source ships disabled. Enable only the Sources you need.
 | `macos-power-battery` | Battery data available in `pmset` and `ioreg`. |
 | `macos-wired-memory` | Hardware that exposes `iogpu.wired_limit_mb`. |
 | `macmon` | Apple Silicon and macmon runnable by the Edge service account. |
-| `in_macos_crashreports_sys` | Service access to system report files. |
-| `in_macos_crashreports_user` | Service access to home report files. |
 
-File Sources need directory traversal and permission to read the intended
-files. Stability events can include Apple-redacted `<private>` values.
+Stability events can include Apple-redacted `<private>` values.
 
 The four `macos-*` command Sources listed in the table and `macmon` are
 the only health Sources that execute commands.
@@ -131,8 +128,10 @@ their predicates have observed matches.
 
 ### macOS log-file Sources
 
-These File Monitor Sources scan `/var/log` every 60 seconds at depth zero.
-Each watches one exact filename and starts at the end of existing files.
+These File Monitor Sources watch one exact filename at depth zero and start
+at the end of existing files. The system log Source scans `/private/var/log`
+every 10 seconds. The install, sudo, and Wi-Fi Sources scan `/var/log` every
+60 seconds.
 If the log resides in a different directory, override its Search path.
 Confirm the file exists and the Edge service identity can read it.
 
@@ -214,8 +213,7 @@ Security Unified Logs        ───────► macos_unified_logs     →
 System log files             ───────► macos_syslog_files    → macos_security
 Vendor text logs             ───────► macos_agent_text_files → macos_security
 osquery records              ───────► macos_json_files      → macos_security
-Stability, metrics, Exec,
-  and diagnostic files       ───────► macos_health          → os or mac_perf
+Stability, metrics, and Exec ───────► macos_health          → os or mac_perf
 
 Pack outputs are available for routing from Cribl Edge to a destination,
 including Cribl Stream.
@@ -253,7 +251,6 @@ Use these fields in Splunk to alert on what Edge does flag:
 | `macos:perf:powermetrics` | `mac_perf` | Exec |
 | `macos:perf:wired_memory` | `mac_perf` | Exec |
 | `macos:perf:macmon` | `mac_perf` | Exec |
-| `macos:crashreport` | `vct_index_health` (default `os`) | File |
 | `macos:system_log` | `vct_index_security` (default `macos_security`) | File |
 | `macos:install_log` | `vct_index_security` (default `macos_security`) | File |
 | `macos:sudo_log` | `vct_index_security` (default `macos_security`) | File |
@@ -280,8 +277,8 @@ path accessible to the Edge service account for other installations.
 
 The **Hash health account identifiers** group ships disabled. Set a nonblank
 `vct_hash_salt` before enabling it. It pseudonymizes recognized account
-fields and account names in macOS home directory paths in stability and
-diagnostic events. Redacted values such as `<private>` remain redacted.
+fields and account names in macOS home directory paths in stability events.
+Redacted values such as `<private>` remain redacted.
 
 To customize, create local overrides in
 `/opt/cribl/local/visicore-edge-the-mac-pack-io/`:
@@ -350,7 +347,12 @@ qualified reference. For example,
 | `macos-thermal`, `macos-power-metrics` | Same Source IDs |
 | `macos-power-battery` | Same Source ID |
 | `macos-wired-memory`, `macmon` | Same Source IDs |
-| `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Same Source IDs |
+| `in_macos_crashreports_sys` | Retired. |
+| `in_macos_crashreports_user` | Retired. |
+
+Restoring crash-report file collection requires the previous pack export or
+deployment backup. Stability Unified Logs still capture matching events
+from processes such as ReportCrash.
 
 To roll back, disable the new Sources, remove the new pack, and redeploy the
 old pack under `cc-edge-the-mac-pack-io` from the saved export or deployment
