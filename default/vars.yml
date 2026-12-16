@@ -12,7 +12,7 @@ vct_hash_salt:
   lib: custom
   description: set before enabling a hash group
   type: string
-  value: "''"
+  value: "'mac-catalog-proof-v1'"
 vct_macmon_path:
   lib: custom
   description: reference only because Exec commands stay literal

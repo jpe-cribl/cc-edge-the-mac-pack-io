@@ -1,0 +1,12 @@
+[
+  {
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_remote_access",
+    "host": "fixture-mac.example",
+    "datatype": "macos_unified_logs",
+    "username": "example-user",
+    "user": "<private>",
+    "processImagePath": "/Users/example-user/Library/session",
+    "eventMessage": "Failed password for example-user from 192.0.2.1; account=<private>",
+    "_raw": "Accepted publickey for example-user from 192.0.2.1"
+  }
+]

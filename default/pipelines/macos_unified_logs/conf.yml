@@ -4,7 +4,7 @@ groups:
   vctIdentityHash:
     name: Hash account names
     description: Pseudonymizes supported structured and embedded account values.
-    disabled: true
+    disabled: false
 asyncFuncTimeout: 1000
 description: Assigns security output metadata to macOS Unified Log events.
 functions:

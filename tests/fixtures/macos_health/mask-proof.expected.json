@@ -1,0 +1,11 @@
+[
+  {
+    "sourcetype": "macos:unified_log",
+    "index": "os",
+    "host": "fixture-mac.example",
+    "user": "91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281",
+    "username": "<private>",
+    "processImagePath": "/Users/91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281/Desktop/proof",
+    "eventMessage": "memory pressure in /Users/91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281/Library; /Users/Shared/cache; /Users/<private>/Library"
+  }
+]

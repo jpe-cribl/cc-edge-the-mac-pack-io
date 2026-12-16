@@ -1,0 +1,12 @@
+[
+  {
+    "sourcetype": "macos:unified_log",
+    "index": "macos_security",
+    "host": "fixture-mac.example",
+    "username": "91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281",
+    "user": "<private>",
+    "processImagePath": "/Users/91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281/Library/session",
+    "eventMessage": "Failed password for 91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281 from 192.0.2.1; account=<private>",
+    "_raw": "Accepted publickey for 91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281 from 192.0.2.1"
+  }
+]

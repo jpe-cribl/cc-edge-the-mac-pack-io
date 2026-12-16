@@ -1,0 +1,10 @@
+[
+  {
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "host": "fixture-mac.example",
+    "datatype": "macos_syslog_files",
+    "username": "example-user",
+    "user": "<private>",
+    "_raw": "Jan  5 12:34:56 2026 : example-user : TTY=console ; PWD=/Users/example-user/Library ; USER=example-user ; LOGNAME=<private>"
+  }
+]

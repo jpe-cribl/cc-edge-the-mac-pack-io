@@ -4,7 +4,7 @@ groups:
   hash_accounts:
     name: Hash accounts
     description: Optional salted account hashing.
-    disabled: true
+    disabled: false
 asyncFuncTimeout: 1000
 description: Normalizes routing fields for local vendor agent logs.
 functions:

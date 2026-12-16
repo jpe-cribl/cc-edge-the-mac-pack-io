@@ -4,7 +4,7 @@ groups:
   hashHealthIdentity:
     name: Hash health account identifiers
     description: Enable after configuring a nonblank vct_hash_salt.
-    disabled: true
+    disabled: false
 asyncFuncTimeout: 1000
 description: >-
   Stamps Splunk-canonical fields (index, sourcetype, host) on every event,

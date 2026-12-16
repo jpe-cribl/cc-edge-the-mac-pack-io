@@ -1,0 +1,9 @@
+[
+  {
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_osquery",
+    "host": "fixture-mac.example",
+    "datatype": "macos_json_files",
+    "__baseFilename": "osqueryd.results.log",
+    "_raw": "{\"columns\":{\"username\":\"example-user\",\"account\":\"<private>\",\"path\":\"/Users/example-user/Logs/session.log\"}}"
+  }
+]

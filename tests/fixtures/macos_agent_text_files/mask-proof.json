@@ -1,0 +1,8 @@
+[
+  {
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_jamf_pro",
+    "host": "fixture-mac.example",
+    "datatype": "macos_agent_text_files",
+    "_raw": "Audit user=\"example-user\" source=/Users/example-user/Logs/session.log account=<private>"
+  }
+]

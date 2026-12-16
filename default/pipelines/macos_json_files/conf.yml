@@ -4,7 +4,7 @@ groups:
   hash_accounts:
     name: Hash accounts
     description: Optional salted account hashing.
-    disabled: true
+    disabled: false
 asyncFuncTimeout: 1000
 description: Labels osquery results and snapshot JSON lines by filename.
 functions:

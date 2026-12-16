@@ -1,0 +1,10 @@
+[
+  {
+    "sourcetype": "macos:sudo_log",
+    "index": "macos_security",
+    "host": "fixture-mac.example",
+    "username": "91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281",
+    "user": "<private>",
+    "_raw": "Jan  5 12:34:56 2026 : 91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281 : TTY=console ; PWD=/Users/91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281/Library ; USER=91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281 ; LOGNAME=<private>"
+  }
+]

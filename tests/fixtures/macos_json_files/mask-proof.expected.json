@@ -1,0 +1,8 @@
+[
+  {
+    "sourcetype": "osquery:results",
+    "index": "macos_security",
+    "host": "fixture-mac.example",
+    "_raw": "{\"columns\":{\"username\":\"91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281\",\"account\":\"<private>\",\"path\":\"/Users/91fdeb5ff51cb8677a5664bc4071f0c1da0c0d8c47358d91d783aeba3569b281/Logs/session.log\"}}"
+  }
+]

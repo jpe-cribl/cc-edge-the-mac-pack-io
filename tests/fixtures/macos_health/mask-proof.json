@@ -1,0 +1,11 @@
+[
+  {
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "host": "fixture-mac.example",
+    "datatype": "macos_health",
+    "user": "example-user",
+    "username": "<private>",
+    "processImagePath": "/Users/example-user/Desktop/proof",
+    "eventMessage": "memory pressure in /Users/example-user/Library; /Users/Shared/cache; /Users/<private>/Library"
+  }
+]
