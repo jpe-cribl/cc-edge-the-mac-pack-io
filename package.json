@@ -1,13 +1,24 @@
 {
-  "name": "cc-edge-the-mac-pack-io",
+  "name": "visicore-edge-the-mac-pack-io",
   "version": "0.5.0",
-  "minLogStreamVersion": "4.18.0",
+  "minLogStreamVersion": "4.20.4",
   "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
   "description": "Cribl Edge Pack for comprehensive macOS system, power, and performance telemetry: native Apple Unified Logs and System Metrics sources (4.18+), plus exec-based powermetrics, battery health, thermal, wired memory, macmon GPU/power metrics, and crash-report sources — with anomaly detection.",
-  "displayName": "The Mac Pack — macOS System, Power & Performance Monitoring for Edge",
+  "displayName": "VisiCore - The Mac Pack",
   "tags": {
-    "streamtags": ["vct", "macos", "system", "power", "battery", "perf", "monitoring"],
-    "dataType": ["metrics", "logs"]
+    "streamtags": [
+      "vct",
+      "macos",
+      "system",
+      "power",
+      "battery",
+      "perf",
+      "monitoring"
+    ],
+    "dataType": [
+      "metrics",
+      "logs"
+    ]
   },
   "exports": []
 }

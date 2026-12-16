@@ -5,7 +5,7 @@ inputs:
   # Replaces the v0.2 exec sources: macos-windowserver-health, macos-jetsam-events.
   in_apple_unified_logs:
     type: apple_unified_logs
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -51,7 +51,7 @@ inputs:
     # re-add it; the default ("newest") is correct.
     metadata:
       - name: datatype
-        value: "'macos-unified-log'"
+        value: "'macos_health'"
 
   # Native 4.18 Source: collects host CPU/memory/network/disk + process metrics.
   # Per-process / per-interface filtering moves to Stream.
@@ -59,20 +59,20 @@ inputs:
   # macos-disk-io, macos-process-top.
   in_system_metrics:
     type: system_metrics
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
     pollingInterval: 60
     metadata:
       - name: datatype
-        value: "'macos-system-metrics'"
+        value: "'macos_health'"
 
   # Exec source — no native 4.18 equivalent (pmset surfaces system-wide thermal
   # pressure that the System Metrics Source doesn't yet report on macOS).
   macos-thermal:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -80,13 +80,13 @@ inputs:
     interval: 60
     metadata:
       - name: datatype
-        value: "'macos-system-thermal'"
+        value: "'macos_health'"
 
   # Exec source — no native 4.18 equivalent.
   # powermetrics is the only path to per-process energy / CPU/GPU/ANE power.
   macos-power-metrics:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -101,13 +101,13 @@ inputs:
     interval: 300
     metadata:
       - name: datatype
-        value: "'macos-power-metrics'"
+        value: "'macos_health'"
 
   # Exec source — no native 4.18 equivalent.
   # Battery cycle count, max capacity, voltage etc. only come from ioreg/pmset.
   macos-power-battery:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -115,7 +115,7 @@ inputs:
     interval: 60
     metadata:
       - name: datatype
-        value: "'macos-power-battery'"
+        value: "'macos_health'"
 
   # Exec source — no native 4.18 equivalent. system_metrics exposes only
   # memory_percent; neither wired memory nor the GPU wired-memory ceiling
@@ -128,7 +128,7 @@ inputs:
   # calculable), awk to compute the ratio and emit JSON.
   macos-wired-memory:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -136,27 +136,26 @@ inputs:
     interval: 60
     metadata:
       - name: datatype
-        value: "'macos-wired-memory'"
+        value: "'macos_health'"
 
   # Exec source — no native 4.18 equivalent. `powermetrics` (macos-power-metrics
   # above) needs root and only samples every 5 minutes; macmon is sudoless and
   # reads the same private Apple Silicon power API, so it fills the gap for
   # per-sample GPU frequency/utilization and per-rail power on a tighter cadence.
   # `-s 1` takes exactly one sample and exits (Exec re-invokes on every
-  # interval tick, same idiom as macos-power-metrics' `-n 1`). The binary path
-  # is the nix-darwin system profile path (modules/darwin/macmon-package.nix in
-  # dryvist/nix-darwin) — never a per-user install path.
+  # interval tick, same idiom as macos-power-metrics' `-n 1`). Override the
+  # command when macmon is installed outside the Apple Silicon Homebrew path.
   macmon:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    command: "/run/current-system/sw/bin/macmon pipe -s 1"
+    command: "/opt/homebrew/bin/macmon pipe -s 1"
     interval: 60
     metadata:
       - name: datatype
-        value: "'macos-macmon'"
+        value: "'macos_health'"
 
   # File sources — root and per-user macOS crash/diagnostic reports.
   # Includes .spin (blocked-thread stacks — the single most diagnostic
@@ -167,7 +166,7 @@ inputs:
   # file (2-3 MB) was silently cut.
   in_macos_crashreports_sys:
     type: file
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -187,11 +186,11 @@ inputs:
       - "MacOS Crash Reports"
     metadata:
       - name: datatype
-        value: "'macos-crashreport'"
+        value: "'macos_health'"
 
   in_macos_crashreports_user:
     type: file
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -211,4 +210,4 @@ inputs:
       - "MacOS Crash Reports"
     metadata:
       - name: datatype
-        value: "'macos-crashreport'"
+        value: "'macos_health'"

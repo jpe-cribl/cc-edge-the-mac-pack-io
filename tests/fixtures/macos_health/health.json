@@ -1,0 +1,23 @@
+[
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-battery","datatype":"macos_health","charge_percent":98,"cycle_count":50,"max_capacity":4950,"design_capacity":5000,"power_source":"AC","charging_state":"charging"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-battery","datatype":"macos_health","charge_percent":45,"cycle_count":534,"max_capacity":4000,"design_capacity":5000,"power_source":"Battery","charging_state":"discharging"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-battery","datatype":"macos_health","charge_percent":93,"cycle_count":601,"max_capacity":3995,"design_capacity":5000,"power_source":"AC","charging_state":"charging"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-battery","datatype":"macos_health","charge_percent":100,"cycle_count":855,"max_capacity":3678,"design_capacity":5000,"power_source":"AC","charging_state":"charged"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-battery","datatype":"macos_health","charge_percent":0,"cycle_count":0,"max_capacity":0,"design_capacity":0,"power_source":"AC","charging_state":"unknown"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-metrics","datatype":"macos_health","tasks":[{"name":"WindowServer","pid":104,"energy_impact":2.3},{"name":"kernel_task","pid":0,"energy_impact":4.9}],"thermal":{"thermal_pressure":"Nominal"}},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-metrics","datatype":"macos_health","tasks":[{"name":"mds","pid":85,"energy_impact":6.4}],"thermal":{"thermal_pressure":"Serious"}},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-power-metrics","datatype":"macos_health","tasks":[],"thermal":{"thermal_pressure":"Critical"}},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macmon","datatype":"macos_health","temp":{"cpu_temp_avg":42.3,"gpu_temp_avg":40.1},"memory":{"ram_usage":8589934592,"ram_total":17179869184},"gpu_usage":[444,0.08],"cpu_power":2.4,"gpu_power":0.3},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macmon","datatype":"macos_health","temp":{"cpu_temp_avg":74.2,"gpu_temp_avg":76.8},"memory":{"ram_usage":15032385536,"ram_total":17179869184},"gpu_usage":[1296,0.96],"cpu_power":9.7,"gpu_power":12.8},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-wired-memory","datatype":"macos_health","wired_bytes":2147483648,"wired_ceiling_mb":8192,"wired_ceiling_bytes":8589934592,"wired_ratio":0.25,"resident_bytes":6442450944},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-wired-memory","datatype":"macos_health","wired_bytes":7516192768,"wired_ceiling_mb":8192,"wired_ceiling_bytes":8589934592,"wired_ratio":0.875,"resident_bytes":12884901888},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-thermal","datatype":"macos_health","_raw":"Note: No thermal warning level has been recorded"},
+  {"__inputId":"exec:visicore-edge-the-mac-pack-io.macos-thermal","datatype":"macos_health","_raw":"Note: No performance warning level has been recorded"},
+  {"__inputId":"apple_unified_logs:visicore-edge-the-mac-pack-io.in_apple_unified_logs","datatype":"macos_health","process":"kernel","_raw":"memorystatus: jetsam snapshot"},
+  {"__inputId":"apple_unified_logs:visicore-edge-the-mac-pack-io.in_apple_unified_logs","datatype":"macos_health","process":"modelmanagerd","_raw":"Critical Memory Pressure Event Loop"},
+  {"__inputId":"system_metrics:visicore-edge-the-mac-pack-io.in_system_metrics","datatype":"macos_health","_metric":"system.cpu.utilization","_value":0.42,"state":"user"},
+  {"__inputId":"system_metrics:visicore-edge-the-mac-pack-io.in_system_metrics","datatype":"macos_health","_metric":"system.memory.usage","_value":2147483648,"state":"wired"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.in_macos_crashreports_sys","datatype":"macos_health","_raw":"{\"bug_type\":\"210\",\"timestamp\":\"2026-01-14 10:11:12.00 +0000\"}"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.in_macos_crashreports_user","datatype":"macos_health","_raw":"Date/Time: 2026-01-14 11:00:00.000 +0000"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.in_macos_crashreports_sys","datatype":"macos_health","_raw":"Shutdown stall detected"}
+]
