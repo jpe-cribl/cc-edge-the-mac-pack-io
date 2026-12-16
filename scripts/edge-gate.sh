@@ -192,6 +192,7 @@ api -X POST -H 'Content-Type: application/json' --data-binary "$IMPORT_BODY" "$A
 EXPECTED=$(yq '.inputs | length' default/inputs.yml)
 printf 'edge-gate step list-inputs\n'
 INPUTS_RESPONSE=$(api "$API_BASE/p/$PACK/system/inputs")
+printf '%s' "$INPUTS_RESPONSE" | jq -r '.items[] | select(.type == "apple_unified_logs") | "edge-gate ul-config \(.id) readMode=\(.readMode // "unset")"'
 ACTUAL=$(printf '%s' "$INPUTS_RESPONSE" | jq -er '.items | length')
 if [[ "$ACTUAL" != "$EXPECTED" ]]; then
   printf '::error::Input count mismatch: expected=%s actual=%s\n' "$EXPECTED" "$ACTUAL" >&2
