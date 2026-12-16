@@ -1,4 +1,67 @@
 inputs:
+  # Verified predicates and references are in docs/predicates/identity-access.md.
+  in_macos_ul_authentication:
+    type: apple_unified_logs
+    description: Captures authentication events from macOS and supported identity agents.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    readMode: newest
+    predicate: >-
+      (processImagePath BEGINSWITH "/System/Library/CoreServices" AND process ==
+      "loginwindow" AND eventMessage CONTAINS[c] "INCORRECT") OR (process ==
+      "Jamf Connect" AND eventMessage CONTAINS[c] "Authentication failed") OR
+      (subsystem == "com.jamf.connect.login" AND eventMessage CONTAINS[c]
+      "Local auth success, allowing login for user") OR (subsystem ==
+      "com.jamf.connect.login" AND eventMessage CONTAINS[c]
+      "completeAuthFailed(shortName:isOtpRunning:error:completion") OR (process ==
+      "authd" AND subsystem == "com.apple.Authorization" AND category == "authd" AND
+      (eventMessage CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded")) OR (process == "coreauthd" AND subsystem ==
+      "com.apple.LocalAuthentication" AND category == "Server,Biometry" AND
+      (eventMessage CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded")) OR ((process == "AppSSOAgent" OR process ==
+      "AppSSODaemon") AND (eventMessage CONTAINS[c] "authentication failed" OR
+      eventMessage CONTAINS[c] "authentication succeeded"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'authentication'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1078', 'T1110']"
+
+  in_macos_ul_remote_access:
+    type: apple_unified_logs
+    description: Captures authentication attempts for SSH, Screen Sharing, and SMB.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    readMode: newest
+    predicate: >-
+      ((process == "sshd" OR process == "sshd-session" OR process == "sshd-auth")
+      AND (eventMessage CONTAINS "Accepted publickey" OR eventMessage CONTAINS
+      "Accepted password" OR eventMessage CONTAINS "Failed password" OR eventMessage
+      CONTAINS "Invalid user")) OR (process == "screensharingd" AND (eventMessage
+      CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded" OR eventMessage CONTAINS[c] "authenticated")) OR
+      (process == "smbd" AND (eventMessage CONTAINS[c] "authentication failed" OR
+      eventMessage CONTAINS[c] "authentication succeeded" OR eventMessage
+      CONTAINS[c] "authenticated"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'remote_access'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1021.004', 'T1021.005']"
+
   # Native 4.18 Source: collects the macOS Unified Logging Subsystem broadly.
   # Per-use-case filtering (WindowServer ping, Jetsam, security events, etc.)
   # moves to Stream-side pipelines/routes — Edge captures, Stream filters.

@@ -8,18 +8,10 @@ monitoring.
 
 ## Overview
 
-Collects macOS telemetry on a Cribl Edge Node running natively on macOS. As of
-v0.3.0 the pack uses Cribl 4.18's native macOS Sources for broad host-metrics
-and Unified-Log capture, falling back to Exec sources only for data the native
-Sources don't yet expose (per-process energy via `powermetrics`, battery
-cycle/health via `ioreg`, and macOS thermal pressure via `pmset`).
-
-Design rule: **Edge captures broadly, Stream filters — unless volume makes that
-uneconomical.** `in_apple_unified_logs`'s predicate is the one exception
-(v0.4.0): `subsystem BEGINSWITH "com.apple"` ran 1.33M events/day, most of it
-noise, and that cost was itself why the one signal that mattered got lost. New
-use-case filtering still belongs in Stream; this predicate stays narrow at the
-Edge on purpose.
+Collects macOS telemetry on a native Cribl Edge Node. Unified Log Sources use
+predicates to collect specific security and health events on the Mac. Host
+metrics use the native System Metrics Source. Exec Sources collect additional
+power, battery, thermal, and memory measurements.
 
 Events flow through Cribl Stream into Splunk (or any destination).
 
@@ -40,12 +32,34 @@ ping-timeout signal (and any other subsystem-of-interest) downstream.
 
 ## Data sources
 
-Seven inputs: Apple Unified Logs, system metrics, thermal status, power metrics,
-battery health, wired memory, macmon, and crash reports. Per-source detail —
-what each one collects, which binaries it calls, and the sourcetype it lands
-under — is in [`docs/SOURCES.md`](docs/SOURCES.md).
+Health inputs collect Unified Logs, system metrics, thermal status, power
+metrics, battery health, wired memory, macmon, and crash reports. See
+[Health Sources](docs/SOURCES.md) for collection details and command usage.
 
 Every Source ships disabled. Enable only the Sources you need.
+
+### Identity and access
+
+- `in_macos_ul_authentication` collects macOS and identity agent
+  authentication events. ATT&CK coverage includes T1078 and T1110.
+- `in_macos_ul_remote_access` collects SSH, Screen Sharing, and SMB
+  authentication attempts. ATT&CK coverage includes T1021.004 and T1021.005.
+
+ATT&CK references describe the telemetry each Source can contribute. See the
+[identity and access predicates](docs/predicates/identity-access.md) for the
+collection filters and recorded observations.
+
+#### Identity and access permissions
+
+| Source | Required access | Values macOS may redact |
+| --- | --- | --- |
+| Authentication | Unified Logs | Accounts |
+| Remote access | Unified Logs | Accounts and endpoints |
+
+Both Sources read new Unified Log entries and require no File Monitor path.
+Review your organization's Apple System Logging privacy settings before
+collecting private values. Check access under the deployed Edge service
+identity with the logging settings your organization uses.
 
 ## Data Flow
 
@@ -100,7 +114,8 @@ Use these fields in Splunk to alert on what Edge does flag:
 
 | Sourcetype namespace | Index | Source type |
 | --- | --- | --- |
-| `macos:unified_log` | `vct_index_health` | Native (`apple_unified_logs`) |
+| `macos:unified_log` | `vct_index_security` | Identity and access |
+| `macos:unified_log` | `vct_index_health` (default `os`) | Health |
 | `macos:system:metrics` | `mac_perf` | Native (system_metrics) |
 | `macos:system:thermal` | `vct_index_health` (default `os`) | Exec |
 | `macos:power:battery` | `vct_index_health` (default `os`) | Exec |
@@ -109,10 +124,17 @@ Use these fields in Splunk to alert on what Edge does flag:
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `vct_index_health` (default `os`) | File |
 
-All current Sources set `datatype` to `macos_health`, which routes to the
-`macos_health` Pipeline. Its `sourcetype` eval uses an explicit per-source-ID
-map rather than a fallback chain. A Source that is not mapped remains visibly
-unmapped instead of receiving a guessed sourcetype.
+Identity and access Sources use `datatype: macos_unified_logs`. The matching
+Pipeline preserves the Unified Log fields and sets the sourcetype and security
+index. The `vct_index_security` variable defaults to `macos_security`. Use
+`vct_log_category` to distinguish authentication from remote access. Health
+Sources route separately through `macos_health`.
+
+Identity values pass through by default. Set a nonblank `vct_hash_salt` and
+enable **Hash account names** in the `macos_unified_logs` Pipeline to
+pseudonymize supported structured account fields, home paths, and account
+names in recognized authentication messages. Preview your events before
+enabling forwarding. Review any other identity or endpoint fields separately.
 
 The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
 only because Exec commands stay literal. The disabled hash group can
@@ -252,7 +274,7 @@ for full field listings:
 - Apple Unified Logs Source:
   <https://docs.cribl.io/edge/sources-apple-unified-logs>
 
-Edge passes them through unchanged; Stream pipelines do downstream extraction.
+The pack preserves native telemetry fields and adds routing metadata.
 
 ### Common Fields (all sourcetypes)
 

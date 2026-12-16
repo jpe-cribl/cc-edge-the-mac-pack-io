@@ -13,6 +13,17 @@ routes:
     clones: []
     output: __group
     targetContext: group
+  - id: macos_unified_logs
+    name: macos_unified_logs
+    final: true
+    disabled: false
+    pipeline: macos_unified_logs
+    description: Security and agent telemetry from macOS Unified Logs.
+    enableOutputExpression: false
+    filter: "datatype=='macos_unified_logs'"
+    clones: []
+    output: __group
+    targetContext: group
   - id: default
     name: Default
     final: true
