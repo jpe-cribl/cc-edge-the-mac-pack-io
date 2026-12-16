@@ -216,7 +216,7 @@ run_leg() {
         ')
         health_numeric=$(jq -nr --arg health "$health_value" '
           ($health | tonumber?) as $number
-          | if $number == 0 or $number == 1 then "yes" else "no" end
+          | if $number == 0 then "yes" else "no" end
         ')
 
         if (( events > 0 )); then

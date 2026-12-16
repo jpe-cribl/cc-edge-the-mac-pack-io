@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - default/**
+      - data/**
       - package.json
       - scripts/edge-gate.sh
       - .github/workflows/edge-gate.yml

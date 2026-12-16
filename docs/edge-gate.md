@@ -25,7 +25,8 @@ These are the throwaway runner's documented first-login values.
 ## Pass rule
 
 The Unified Log and Exec legs pass with more than zero events.
-The File Monitor leg passes with events or a healthy, enabled Source.
+The File Monitor leg passes with events, or when the Source is enabled
+and its health is 0 (green).
 Crash-report folders can stay quiet during a run.
 The gate fails if it cannot find a metric for an enabled Source.
 
