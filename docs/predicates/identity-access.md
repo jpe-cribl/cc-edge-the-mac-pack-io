@@ -8,7 +8,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (processImagePath BEGINSWITH "/System/Library/CoreServices" AND process ==
@@ -54,7 +54,7 @@ eventMessage CONTAINS[c] "authentication succeeded"))
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (subsystem BEGINSWITH "com.jamf.connect.daemon" AND category ==
@@ -100,7 +100,7 @@ template observed)`
 
 **Class:** `security_event`
 
-**Evidence:** observed: sshd, 4 events/3d
+**Initial research:** observed sshd, 4 events/3d
 
 ```text
 ((process == "sshd" OR process == "sshd-session" OR process == "sshd-auth")
@@ -136,7 +136,7 @@ CONTAINS[c] "authenticated"))
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (processImagePath == "/usr/libexec/opendirectoryd" AND process ==

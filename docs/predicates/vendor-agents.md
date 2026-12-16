@@ -8,7 +8,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Class:** `agent_operational`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (subsystem == "com.jamf.management.binary" AND process == "jamf" AND
@@ -73,7 +73,7 @@ installed)`
 
 **Class:** `agent_operational`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process == "falcond" AND subsystem == "com.crowdstrike.falcon" AND

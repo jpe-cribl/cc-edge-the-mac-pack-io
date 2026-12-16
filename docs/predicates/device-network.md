@@ -8,7 +8,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Class:** `security_event`
 
-**Evidence:** observed: alf, 202 events/3d
+**Initial research:** observed alf, 202 events/3d
 
 ```text
 (process == "socketfilterfw" AND subsystem ==
@@ -41,7 +41,7 @@ eventMessage CONTAINS[c]
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (subsystem == "com.apple.networkextension" AND process == "nehelper" AND
@@ -72,7 +72,7 @@ configuration change)`
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (subsystem == "com.apple.sharing" AND process == "AirDrop" AND
@@ -103,7 +103,7 @@ transfer)`
 
 **Class:** `security_event`
 
-**Evidence:** observed: diskimagesiod, 15 events/3d
+**Initial research:** observed diskimagesiod, 15 events/3d
 
 ```text
 (process == "diskimagesiod" AND subsystem == "com.apple.DiskImages2" AND
@@ -133,7 +133,7 @@ category == "Default" AND (eventMessage CONTAINS
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS

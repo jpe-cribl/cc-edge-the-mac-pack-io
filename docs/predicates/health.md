@@ -8,7 +8,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Class:** `health`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process == "kernel" AND (eventMessage CONTAINS[c] "jetsam" OR eventMessage

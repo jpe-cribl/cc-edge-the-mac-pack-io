@@ -8,7 +8,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Class:** `security_event`
 
-**Evidence:** observed: backgroundtaskmanagementd, 23 events/3d
+**Initial research:** observed backgroundtaskmanagementd, 23 events/3d
 
 ```text
 (process == "backgroundtaskmanagementd" AND subsystem ==
@@ -40,7 +40,7 @@ CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process == "syspolicyd" AND (eventMessage CONTAINS[c] "assessment denied" OR
@@ -67,7 +67,7 @@ accepted)`
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process BEGINSWITH "XProtect" AND (eventMessage CONTAINS[c] "detected" OR
@@ -96,7 +96,7 @@ eventMessage CONTAINS[c] "remediation"))
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process == "tccd" AND subsystem == "com.apple.TCC" AND ((eventMessage
@@ -124,7 +124,7 @@ eventMessage CONTAINS[c] "reset")
 
 **Class:** `security_event`
 
-**Evidence:** observed: sysextd, 13 events/3d
+**Initial research:** observed sysextd, 13 events/3d
 
 ```text
 (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
@@ -155,7 +155,7 @@ OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
@@ -183,7 +183,7 @@ eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset"))))
 
 **Class:** `security_event`
 
-**Evidence:** documented, not observed
+**Initial research:** documented before local verification
 
 ```text
 ((process == "fdesetup" OR subsystem == "com.apple.fdesetup") AND
