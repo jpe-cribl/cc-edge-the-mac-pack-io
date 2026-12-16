@@ -297,7 +297,10 @@ inputs:
 ## Installation
 
 See [Managed Mac permissions](docs/mdm/README.md) for service-identity checks,
-reference MDM profiles, and pilot rollback.
+MDM settings, and pilot rollback. The pack archive includes the
+[PPPC template](data/mdm/pppc.mobileconfig) and
+[SystemLogging reference](data/mdm/system-logging.mobileconfig) under
+`data/mdm/` for separate deployment through MDM.
 
 1. Copy pack to Cribl Edge or install via API:
 

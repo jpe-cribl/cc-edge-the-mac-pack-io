@@ -86,15 +86,17 @@ runs unprivileged. Root eligibility does not establish PPPC access.
 
 ## Profile references
 
-- [PPPC template](pppc.mobileconfig) applies to a single, explicitly named
-  binary on the macOS device channel. Its path and signing requirement are
-  placeholders. Complete both before uploading to user-approved MDM. The
-  example uses `SystemPolicyAllFiles`, which grants broad file access to
-  the identified binary. Use that service only when a narrower grant
-  cannot meet an established need and the pilot approves the scope.
+- [PPPC template](../../data/mdm/pppc.mobileconfig) applies to a single,
+  explicitly named binary on the macOS device channel. Its path and signing
+  requirement are placeholders. Complete both before uploading to an
+  authorized MDM service. The example uses `SystemPolicyAllFiles` to grant
+  broad file access to the identified binary. Use that service only when a
+  narrower grant cannot meet an established need and the pilot approves
+  the scope.
   [Apple PPPC payload][pppc] · [Apple deployment settings][pppc-settings]
-- [SystemLogging reference](system-logging.mobileconfig) leaves the global
-  private-data setting off. No Pack Source requires a global override.
+- [SystemLogging reference](../../data/mdm/system-logging.mobileconfig)
+  leaves the global private-data setting off. No Pack Source requires a
+  global override.
   Setting `Enable-Private-Data` to `true` enables private logging across
   macOS, including activity outside this Pack. Keep that setting off
   unless a separate authorized pilot has approved its data handling and
@@ -115,7 +117,7 @@ requirement from that exact executable. Copy only the expression after
 ```sh
 codesign --verify --strict "/path/to/installed/cribl"
 codesign --display -r - "/path/to/installed/cribl"
-plutil -lint pppc.mobileconfig system-logging.mobileconfig
+plutil -lint data/mdm/pppc.mobileconfig data/mdm/system-logging.mobileconfig
 ```
 
 Replace the example profile identifiers with values from your
