@@ -61,6 +61,41 @@ Review your organization's Apple System Logging privacy settings before
 collecting private values. Check access under the deployed Edge service
 identity with the logging settings your organization uses.
 
+### System integrity
+
+- `in_macos_ul_login_items_persistence` records background and login item
+  registration changes. Coverage includes T1547.015, T1543.001, and T1543.004.
+- `in_macos_ul_xprotect` records XProtect detections and remediation
+  activity. Coverage includes T1204 and T1685.
+- `in_macos_ul_tcc_privacy` records TCC denials, access record updates, and
+  resets. Coverage includes T1548.006.
+- `in_macos_ul_system_extensions` records extension decisions and kernel
+  extension load notifications. Coverage includes T1547.006 and T1685.
+- `in_macos_ul_log_tampering` records log erase commands and selected logging
+  configuration changes. Coverage includes T1685.006.
+
+#### System integrity permissions
+
+| Source | Required access | Values macOS may redact |
+| --- | --- | --- |
+| Login items | Unified Logs | Accounts and paths |
+| XProtect | Unified Logs | Paths |
+| TCC privacy | Unified Logs | Accounts and client details |
+| System extensions | Unified Logs | Paths and extension details |
+| Log tampering | Unified Logs | Command arguments |
+
+Each Source needs a native macOS Edge Node with access to Apple Unified Logs
+under its service identity. These Sources collect no monitored files and
+run no Exec commands. macOS may redact details as `<private>`. Verify
+visibility under the deployed service identity and follow the
+[Cribl Apple Unified Logs Source guide][apple-unified-logs] for collection.
+
+The [system-integrity predicate corpus](docs/predicates/system-integrity.md)
+records the exact predicates and observations. Gatekeeper and FileVault
+remain deferred pending a real match.
+
+[apple-unified-logs]: https://docs.cribl.io/edge/sources-apple-unified-logs/
+
 ## Data Flow
 
 ```text
@@ -114,7 +149,7 @@ Use these fields in Splunk to alert on what Edge does flag:
 
 | Sourcetype namespace | Index | Source type |
 | --- | --- | --- |
-| `macos:unified_log` | `vct_index_security` | Identity and access |
+| `macos:unified_log` | `vct_index_security` | Security Unified Logs |
 | `macos:unified_log` | `vct_index_health` (default `os`) | Health |
 | `macos:system:metrics` | `mac_perf` | Native (system_metrics) |
 | `macos:system:thermal` | `vct_index_health` (default `os`) | Exec |
@@ -124,10 +159,10 @@ Use these fields in Splunk to alert on what Edge does flag:
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `vct_index_health` (default `os`) | File |
 
-Identity and access Sources use `datatype: macos_unified_logs`. The matching
+Security Unified Log Sources use `datatype: macos_unified_logs`. The matching
 Pipeline preserves the Unified Log fields and sets the sourcetype and security
 index. The `vct_index_security` variable defaults to `macos_security`. Use
-`vct_log_category` to distinguish authentication from remote access. Health
+`vct_log_category` to distinguish log categories. Health
 Sources route separately through `macos_health`.
 
 Identity values pass through by default. Set a nonblank `vct_hash_salt` and
