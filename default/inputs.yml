@@ -175,9 +175,7 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    # The gate only seeds the directory named by edge_gate_probe_path.
-    path: "/private/tmp/cribl-edge-binding-probe/fallback/"
-    __template_path: edge_gate_probe_path
+    path: "/Library/Logs/DiagnosticReports/"
     filenames:
       - "*/*.ips"
       - "*/*.panic"
