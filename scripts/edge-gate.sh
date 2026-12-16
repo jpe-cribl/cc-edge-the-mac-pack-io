@@ -146,16 +146,30 @@ fi
 SESSION_TOKEN=$(printf '%s' "$LOGIN_RESPONSE" | jq -er '.token | strings | select(length > 0)')
 printf '::add-mask::%s\n' "$SESSION_TOKEN"
 
+API_BODY_FILE="$TMP_DIR/api-body"
+
+# Prints the response body on success; on an HTTP error prints the status and body to stderr.
 api() {
-  curl -fsS -H "Authorization: Bearer $SESSION_TOKEN" "$@"
+  local status
+  status=$(curl -sS -o "$API_BODY_FILE" -w '%{http_code}' -H "Authorization: Bearer $SESSION_TOKEN" "$@")
+  if [[ "$status" -lt 200 || "$status" -ge 300 ]]; then
+    printf '::error::API call failed: status=%s args=%s\n' "$status" "${*: -1}" >&2
+    head -c 2000 "$API_BODY_FILE" >&2
+    printf '\n' >&2
+    return 1
+  fi
+  cat "$API_BODY_FILE"
 }
 
+printf 'edge-gate step upload\\n'
 PACK_UPLOAD=$(api -X PUT -H 'Content-Type: application/octet-stream' --data-binary "@$ARCHIVE" "$API_BASE/packs?filename=pack.crbl")
 PACK_SOURCE=$(printf '%s' "$PACK_UPLOAD" | jq -er '.source | strings | select(length > 0)')
 IMPORT_BODY=$(jq -n --arg source "$PACK_SOURCE" --arg id "$PACK" '{source: $source, id: $id}')
+printf 'edge-gate step install\\n'
 api -X POST -H 'Content-Type: application/json' --data-binary "$IMPORT_BODY" "$API_BASE/packs" >/dev/null
 
 EXPECTED=$(yq '.inputs | length' default/inputs.yml)
+printf 'edge-gate step list-inputs\\n'
 INPUTS_RESPONSE=$(api "$API_BASE/p/$PACK/system/inputs")
 ACTUAL=$(printf '%s' "$INPUTS_RESPONSE" | jq -er '.items | length')
 if [[ "$ACTUAL" != "$EXPECTED" ]]; then
