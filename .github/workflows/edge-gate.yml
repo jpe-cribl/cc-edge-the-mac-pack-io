@@ -8,7 +8,7 @@ permissions: {}
 
 jobs:
   edge-gate:
-    uses: jpe-cribl/.github/.github/workflows/cribl-pack-edge.yml@proof/retained-file-seed
+    uses: jpe-cribl/.github/.github/workflows/cribl-pack-edge.yml@feat/cribl-pack-edge-gate
     permissions:
       contents: read
     with:
