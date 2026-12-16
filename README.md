@@ -41,6 +41,8 @@ metrics, battery health, wired memory, macmon, and crash reports. Per-source
 detail — what each one collects, which binaries it calls, and the
 sourcetype it lands under — is in [`docs/SOURCES.md`](docs/SOURCES.md).
 
+Every Source ships disabled. Enable only the Sources you need.
+
 ## Data Flow
 
 ```text

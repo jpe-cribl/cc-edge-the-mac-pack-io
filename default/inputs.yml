@@ -5,7 +5,7 @@ inputs:
   # Replaces the v0.2 exec sources: macos-windowserver-health, macos-jetsam-events.
   in_apple_unified_logs:
     type: apple_unified_logs
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -59,7 +59,7 @@ inputs:
   # macos-disk-io, macos-process-top.
   in_system_metrics:
     type: system_metrics
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -72,7 +72,7 @@ inputs:
   # pressure that the System Metrics Source doesn't yet report on macOS).
   macos-thermal:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -86,7 +86,7 @@ inputs:
   # powermetrics is the only path to per-process energy / CPU/GPU/ANE power.
   macos-power-metrics:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -107,7 +107,7 @@ inputs:
   # Battery cycle count, max capacity, voltage etc. only come from ioreg/pmset.
   macos-power-battery:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -128,7 +128,7 @@ inputs:
   # calculable), awk to compute the ratio and emit JSON.
   macos-wired-memory:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -148,7 +148,7 @@ inputs:
   # dryvist/nix-darwin) — never a per-user install path.
   macmon:
     type: exec
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -167,7 +167,7 @@ inputs:
   # file (2-3 MB) was silently cut.
   in_macos_crashreports_sys:
     type: file
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
@@ -191,7 +191,7 @@ inputs:
 
   in_macos_crashreports_user:
     type: file
-    disabled: false
+    disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
