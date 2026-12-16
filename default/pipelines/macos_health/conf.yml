@@ -38,7 +38,7 @@ functions:
       add:
         # Perf/metric sourcetypes route to mac_perf; other telemetry stays in os.
         - name: index
-          value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : 'os'"
+          value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : C.vars.vct_index_health"
   - id: eval
     description: Marks crash reports whose raw content contains a parseable report timestamp.
     filter: "sourcetype === 'macos:crashreport'"
@@ -159,3 +159,23 @@ functions:
           value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) || (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined"
         - name: anomaly_reason
           value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? 'thermal_pressure_elevated' : undefined"
+  - id: comment
+    filter: "true"
+    disabled: true
+    conf:
+      comment: >-
+        Optional: hash the account component of the source path for per-user crash
+        reports. Set vct_hash_salt before enabling this group.
+    description: Explains the disabled account-path pseudonymization group.
+    groupId: uH4sh9
+  - id: mask
+    filter: "__inputId.split('.').pop() === 'in_macos_crashreports_user' && C.vars.vct_hash_salt"
+    disabled: true
+    conf:
+      rules:
+        - matchRegex: /\/Users\/([^/]+)/
+          replaceExpr: "'/Users/' + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - source
+    description: Replaces the per-user crash-report path account component with a salted SHA-256 value.
+    groupId: uH4sh9

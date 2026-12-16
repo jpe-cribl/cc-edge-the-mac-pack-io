@@ -93,19 +93,24 @@ Use these fields in Splunk to alert on what Edge does flag:
 
 | Sourcetype namespace | Index | Source type |
 | --- | --- | --- |
-| `macos:unified_log` | `os` | Native (apple_unified_logs) |
+| `macos:unified_log` | `vct_index_health` (default `os`) | Native (apple_unified_logs) |
 | `macos:system:metrics` | `mac_perf` | Native (system_metrics) |
-| `macos:system:thermal` | `os` | Exec |
-| `macos:power:battery` | `os` | Exec |
+| `macos:system:thermal` | `vct_index_health` (default `os`) | Exec |
+| `macos:power:battery` | `vct_index_health` (default `os`) | Exec |
 | `macos:perf:powermetrics` | `mac_perf` | Exec |
 | `macos:perf:wired_memory` | `mac_perf` | Exec |
 | `macos:perf:macmon` | `mac_perf` | Exec |
-| `macos:crashreport` | `os` | File |
+| `macos:crashreport` | `vct_index_health` (default `os`) | File |
 
 All current Sources set `datatype` to `macos_health`, which routes to the
 `macos_health` Pipeline. Its `sourcetype` eval uses an explicit per-source-ID map
 rather than a fallback chain. A Source that is not mapped remains visibly
 unmapped instead of receiving a guessed sourcetype.
+
+The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
+only because Exec commands stay literal. The disabled hash group can pseudonymize
+the `/Users/<account>` source-path component for per-user crash reports. Set
+`vct_hash_salt` before enabling the group.
 
 To customize, create local overrides in `/opt/cribl/local/visicore-edge-the-mac-pack-io/`:
 
@@ -179,7 +184,7 @@ pipelines do downstream extraction.
 
 | Field | Type | Description |
 | ------- | ------ | ------------- |
-| index | string | `os` for unified-log + thermal + battery + crash reports; `mac_perf` for system metrics + powermetrics + wired memory |
+| index | string | `vct_index_health` (default `os`) for general health; `mac_perf` for performance telemetry |
 | sourcetype | string | See namespace table above |
 | host | string | Hostname of the Edge node |
 | anomaly | boolean | `true` when anomaly detected (exec sources only — see Anomaly Detection) |

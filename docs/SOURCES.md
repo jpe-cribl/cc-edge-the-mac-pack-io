@@ -19,7 +19,7 @@ tables stay in [`README.md`](../README.md).
   (validator only accepts `oldest`/`newest`) — it silently rejected this input on every
   restart and it had never run once. Do not set it; the default (`newest`) is correct.
 - **Sourcetype** (assigned in pipeline): `macos:unified_log`
-- **Index**: `os`
+- **Index**: `vct_index_health` (default: `os`)
 - **Replaces**: v0.2 exec sources `macos-windowserver-health` and `macos-jetsam-events`.
   Filtering for those specific signals now lives in Stream pipelines.
 - **`memory pressure` is deliberately unscoped**, unlike the other clauses in its group
@@ -136,7 +136,9 @@ tables stay in [`README.md`](../README.md).
   the blocked-thread stack for a hung process (the single most diagnostic artifact for a
   blocked main-thread hang) and `.shutdownStall` marks an unclean shutdown.
 - **Sourcetype**: `macos:crashreport`
-- **Index**: `os`
+- **Index**: `vct_index_health` (default: `os`)
+- The disabled hash group can pseudonymize the account component of the per-user
+  `source` path; set `vct_hash_salt` before enabling it.
 - **Event breaker**: `MacOS Crash Reports` (see [`default/breakers.yml`](default/breakers.yml)) —
   **one event per file**, not per line. The default newline-delimited breaker shattered a
   single WindowServer `.ips` into 2,560 separate events, scattering the `ws_main_thread`
