@@ -15,4 +15,4 @@ jobs:
       ul_source: in_macos_ul_stability
       file_source: in_macos_file_system_log
       exec_source: macos-thermal
-      file_seed_path: /var/log/system.log
+      file_seed_path: /private/var/log/system.log

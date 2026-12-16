@@ -568,8 +568,8 @@ inputs:
     pqEnabled: false
     streamtags: []
     mode: manual
-    interval: 60
-    path: "/var/log"
+    interval: 10
+    path: "/private/var/log"
     depth: 0
     filenames:
       - "*/jamf.log"
