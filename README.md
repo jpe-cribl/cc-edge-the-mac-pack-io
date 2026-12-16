@@ -151,8 +151,8 @@ require the Unified Logging private-data profile.
 
 Account names and home-directory paths may be present in the original logs.
 To pseudonymize matching account values, set `vct_hash_salt` and enable the
-functions in the **Optional account pseudonymization** group. The functions
-ship disabled. Review raw payloads for other sensitive values before
+**Optional account pseudonymization** group. The group ships disabled.
+Review raw payloads for other sensitive values before
 forwarding. The mask does not cover Wi-Fi network identifiers or arbitrary
 message text.
 

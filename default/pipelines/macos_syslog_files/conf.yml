@@ -4,6 +4,7 @@ groups:
   account-hash:
     name: Optional account pseudonymization
     description: Set vct_hash_salt before enabling these functions.
+    disabled: true
 asyncFuncTimeout: 1000
 description: Adds per-file sourcetypes and the macOS security index to system, install, sudo, and Wi-Fi logs.
 functions:
@@ -33,7 +34,7 @@ functions:
   - id: mask
     groupId: account-hash
     filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
-    disabled: true
+    disabled: false
     description: Hashes nonempty structured account names while preserving private placeholders.
     conf:
       rules:
@@ -47,7 +48,7 @@ functions:
   - id: mask
     groupId: account-hash
     filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
-    disabled: true
+    disabled: false
     description: Hashes accounts in home paths, session messages, and common sudo account fields.
     conf:
       rules:
@@ -68,7 +69,7 @@ functions:
     filter: >-
       sourcetype === 'macos:sudo_log' && typeof C.vars.vct_hash_salt === 'string'
       && C.vars.vct_hash_salt.trim().length > 0
-    disabled: true
+    disabled: false
     description: Hashes the actor in sudo records written with the dedicated logfile format.
     conf:
       rules:
