@@ -1,18 +1,51 @@
-name: Edge gate
+name: Cribl Edge pack import (reusable)
 
 on:
-  pull_request:
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   edge-gate:
-    uses: jpe-cribl/.github/.github/workflows/cribl-pack-edge.yml@feat/cribl-pack-edge-gate
-    permissions:
-      contents: read
-    with:
-      ul_source: in_macos_ul_stability
-      file_source: in_macos_file_system_log
-      exec_source: macos-thermal
-      file_seed_path: /private/var/log/system.log
+    name: Build and import pack on Cribl Edge
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout caller pack
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Checkout shared pack builder
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: jpe-cribl/.github
+          ref: v0
+          path: .gh-shared
+          sparse-checkout: scripts/build-crbl.sh
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Build caller pack
+        env:
+          REPO_NAME: ${{ github.event.repository.name }}
+          TAG_NAME: edge-import-${{ github.run_id }}-${{ github.run_attempt }}
+        run: bash .gh-shared/scripts/build-crbl.sh
+
+      - name: Download Cribl Edge 4.20.4
+        run: >-
+          curl -fsSL --retry 3 https://cdn.cribl.io/dl/4.20.4/cribl-4.20.4-9651be2b-darwin-universal.pkg
+          -o "$RUNNER_TEMP/cribl-edge.pkg"
+
+      - name: Install Cribl Edge
+        run: sudo installer -pkg "$RUNNER_TEMP/cribl-edge.pkg" -target /
+
+      - name: Import the pack
+        run: sudo /opt/cribl/bin/cribl pack install -n "$(jq -er .name package.json)" "file:$OUT_LATEST"
+
+      - name: Verify the installed pack ID
+        shell: bash
+        run: >-
+          sudo /opt/cribl/bin/cribl pack list
+          | awk '{print $1}' | grep -Fx -- "$(jq -er .name package.json)"
