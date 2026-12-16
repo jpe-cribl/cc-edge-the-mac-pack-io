@@ -157,7 +157,7 @@ inputs:
 
 ## Sample Events
 
-Sample Events use real output from public, independent sources. Prefer vendor
+New Sample Events use real output from public, independent sources. Prefer vendor
 documentation with confirmed capture provenance and terms that allow
 redistribution. Exclude data from our own environments, even if redacted.
 Keep identifying values out of the payload, including usernames, hostnames,
@@ -166,6 +166,7 @@ evidence is available.
 
 | Sample | Origin | Packaging changes |
 | --- | --- | --- |
+| `macmon.json` | Existing sample. Capture source unknown. | Unchanged. |
 | `pmset-thermal.json` | [Three lines of recorded `pmset -g therm` output](https://github.com/steipete/CodexBar/issues/4208) | One event per line. Added the pack's `__inputId` and `datatype` for preview and routing. |
 
 The synthetic regression cases under `tests/fixtures/` exercise pipeline
