@@ -1,4 +1,4 @@
-# cc-edge-the-mac-pack-io
+# visicore-edge-the-mac-pack-io
 
 Cribl Edge Pack for comprehensive macOS system, power, and performance monitoring.
 
@@ -107,10 +107,10 @@ not a fallback chain — an unmatched `datatype` is left with `sourcetype` undef
 than silently guessed, so a new input that isn't wired into the map is visibly wrong
 instead of mislabeled.
 
-To customize, create local overrides in `/opt/cribl/local/cc-edge-the-mac-pack-io/`:
+To customize, create local overrides in `/opt/cribl/local/visicore-edge-the-mac-pack-io/`:
 
 ```yaml
-# /opt/cribl/local/cc-edge-the-mac-pack-io/inputs.yml
+# /opt/cribl/local/visicore-edge-the-mac-pack-io/inputs.yml
 inputs:
   in_apple_unified_logs:
     predicate: 'TRUEPREDICATE'   # capture everything, not just the panic signal path
@@ -127,11 +127,11 @@ inputs:
 1. Copy pack to Cribl Edge or install via API:
 
    ```bash
-   cp cc-edge-the-mac-pack-io.crbl /opt/cribl/state/packs/
+   cp visicore-edge-the-mac-pack-io.crbl /opt/cribl/state/packs/
 
    curl -X POST http://localhost:9000/api/v1/packs \
      -H "Content-Type: application/json" \
-     -d '{"source":"cc-edge-the-mac-pack-io.crbl"}'
+     -d '{"source":"visicore-edge-the-mac-pack-io.crbl"}'
    ```
 
 2. Commit and restart:
@@ -186,5 +186,7 @@ pipelines do downstream extraction.
 | anomaly_reason | string | Anomaly type identifier |
 
 ## Release notes
+
+- Pack ID changed from `cc-edge-the-mac-pack-io` to `visicore-edge-the-mac-pack-io`; remove the old pack before installing.
 
 See [`CHANGELOG.md`](CHANGELOG.md).
