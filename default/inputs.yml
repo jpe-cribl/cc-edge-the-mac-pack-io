@@ -76,7 +76,9 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    command: "pmset -g therm"
+    # The fallback emits no stdout. An Exec capture requires the binding.
+    command: "/usr/bin/false"
+    __template_command: edge_gate_probe_command
     interval: 60
     metadata:
       - name: datatype
@@ -173,7 +175,9 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    path: "/Library/Logs/DiagnosticReports/"
+    # The gate only seeds the directory named by edge_gate_probe_path.
+    path: "/private/tmp/cribl-edge-binding-probe/fallback/"
+    __template_path: edge_gate_probe_path
     filenames:
       - "*/*.ips"
       - "*/*.panic"

@@ -18,3 +18,14 @@ vct_macmon_path:
   description: reference only because Exec commands stay literal
   type: string
   value: "'/opt/homebrew/bin/macmon'"
+edge_gate_probe_command:
+  lib: custom
+  description: Disposable Exec command for the native field-binding probe.
+  type: string
+  value: >-
+    '/usr/bin/printf "cribl_edge_binding_probe\\n"'
+edge_gate_probe_path:
+  lib: custom
+  description: Disposable File Monitor path for the native field-binding probe.
+  type: string
+  value: "'/private/tmp/cribl-edge-binding-probe/bound/'"

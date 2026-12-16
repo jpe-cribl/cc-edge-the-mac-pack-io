@@ -15,4 +15,4 @@ jobs:
       ul_source: in_apple_unified_logs
       file_source: in_macos_crashreports_sys
       exec_source: macos-thermal
-      file_seed_path: /Library/Logs/DiagnosticReports/edge-gate/edge-gate.ips
+      file_seed_path: /private/tmp/cribl-edge-binding-probe/bound/edge-gate/edge-gate.ips
