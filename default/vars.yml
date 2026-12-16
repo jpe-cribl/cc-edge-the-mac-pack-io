@@ -13,8 +13,3 @@ vct_hash_salt:
   description: set before enabling a hash group
   type: string
   value: "''"
-vct_macmon_path:
-  lib: custom
-  description: reference only because Exec commands stay literal
-  type: string
-  value: "'/opt/homebrew/bin/macmon'"

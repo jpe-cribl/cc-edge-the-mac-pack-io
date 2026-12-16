@@ -114,8 +114,9 @@ All current Sources set `datatype` to `macos_health`, which routes to the
 map rather than a fallback chain. A Source that is not mapped remains visibly
 unmapped instead of receiving a guessed sourcetype.
 
-The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
-only because Exec commands stay literal. The disabled hash group can
+The `vct_index_health` variable defaults to `os`. The macmon command uses the
+Apple Silicon Homebrew path. Override the command with the absolute path to
+your installation. The disabled hash group can
 pseudonymize the `/Users/<account>` source-path component for per-user crash
 reports. Set `vct_hash_salt` before enabling the group.
 

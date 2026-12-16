@@ -121,9 +121,9 @@ stay in [`README.md`](../README.md).
 ## macmon (`macmon`) — Exec Source
 
 - **Interval**: 60 seconds
-- **Command**: `macmon pipe -s 1` — the nix-darwin system-profile path
-  (`/run/current-system/sw/bin/macmon`), never a per-user install path; full
-  command in [`default/inputs.yml`](default/inputs.yml).
+- **Command**: `/opt/homebrew/bin/macmon pipe -s 1`. Override the binary path
+  when using a different installation. Set it to an absolute path accessible
+  to the Edge service account.
 - **Sourcetype**: `macos:perf:macmon`
 - **Index**: `mac_perf`
 - **Captures**: GPU frequency and utilization (derived from macmon's `gpu_usage`
@@ -135,8 +135,8 @@ stay in [`README.md`](../README.md).
   per-rail power on Apple Silicon; `macos-power-metrics` (`powermetrics`) needs
   root and samples only every 5 minutes, macmon is sudoless and can sample
   tighter.
-- **Requires**: No special privileges. The `macmon` binary itself (not this
-  pack) — installed by `dryvist/nix-darwin` via nixpkgs, not this repo.
+- **Requires**: The `macmon` binary installed separately and executable by
+  the Edge service account.
 
 ## Crash Reports
 

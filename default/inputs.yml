@@ -143,16 +143,15 @@ inputs:
   # reads the same private Apple Silicon power API, so it fills the gap for
   # per-sample GPU frequency/utilization and per-rail power on a tighter cadence.
   # `-s 1` takes exactly one sample and exits (Exec re-invokes on every
-  # interval tick, same idiom as macos-power-metrics' `-n 1`). The binary path
-  # is the nix-darwin system profile path (modules/darwin/macmon-package.nix in
-  # dryvist/nix-darwin) — never a per-user install path.
+  # interval tick, same idiom as macos-power-metrics' `-n 1`). Override the
+  # command when macmon is installed outside the Apple Silicon Homebrew path.
   macmon:
     type: exec
     disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    command: "/run/current-system/sw/bin/macmon pipe -s 1"
+    command: "/opt/homebrew/bin/macmon pipe -s 1"
     interval: 60
     metadata:
       - name: datatype
