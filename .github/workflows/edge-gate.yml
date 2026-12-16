@@ -69,22 +69,41 @@ jobs:
       - name: Wait for Cribl Edge after restart
         run: curl -fsS --retry 20 --retry-all-errors --retry-delay 2 --max-time 3 "$CRIBL_HOST/api/v1/health"
 
-      - name: Authenticate the Cribl CLI
-        env:
-          CRIBL_USERNAME: admin
+      - name: Authenticate to Cribl Edge
+        shell: bash
         run: >-
-          CRIBL_PASSWORD="$(cat "$RUNNER_TEMP/edge-password")"
-          sudo --preserve-env=CRIBL_HOST,CRIBL_USERNAME,CRIBL_PASSWORD /opt/cribl/bin/cribl auth login > /dev/null
+          umask 077 && jq -nc --rawfile password "$RUNNER_TEMP/edge-password"
+          '{username: "admin", password: ($password | rtrimstr("\n"))}'
+          | curl -fsS --noproxy '*' --max-time 10 --header 'Content-Type: application/json'
+          --data-binary @- "$CRIBL_HOST/api/v1/auth/login"
+          | jq -er '.token | strings | select(test("^[A-Za-z0-9._-]+$")) | "Authorization: Bearer \(.)"'
+          > "$RUNNER_TEMP/edge-authorization"
+
+      - name: Upload the pack
+        run: >-
+          curl -fsS --noproxy '*' --max-time 30 --request PUT
+          --header "@$RUNNER_TEMP/edge-authorization" --header 'Content-Type: application/octet-stream'
+          --url-query "filename=$(basename "$OUT_LATEST")" --data-binary "@$OUT_LATEST"
+          --output "$RUNNER_TEMP/edge-upload.json" "$CRIBL_HOST/api/v1/packs"
 
       - name: Import the pack
-        run: sudo /opt/cribl/bin/cribl pack install -n "$(jq -er .name package.json)" "file:$OUT_LATEST"
+        shell: bash
+        run: >-
+          jq -ec --arg id "$(jq -er .name package.json)"
+          '.source | strings | select(length > 0) | {source: ., $id}' "$RUNNER_TEMP/edge-upload.json"
+          | curl -fsS --noproxy '*' --max-time 30
+          --header "@$RUNNER_TEMP/edge-authorization" --header 'Content-Type: application/json'
+          --data-binary @- --output /dev/null "$CRIBL_HOST/api/v1/packs"
 
       - name: Verify the installed pack ID
         shell: bash
         run: >-
-          sudo /opt/cribl/bin/cribl pack list
-          | awk '{print $1}' | grep -Fx -- "$(jq -er .name package.json)"
+          curl -fsS --noproxy '*' --retry 15 --retry-all-errors --retry-delay 2 --retry-max-time 35 --max-time 5
+          --header "@$RUNNER_TEMP/edge-authorization" "$CRIBL_HOST/api/v1/packs/$(jq -er '.name | @uri' package.json)"
+          | jq -er --arg id "$(jq -er .name package.json)" '.items[].id | select(. == $id)'
 
-      - name: Remove temporary account files
+      - name: Remove temporary authentication and upload files
         if: always()
-        run: rm -f -- "$RUNNER_TEMP/edge-password" "$RUNNER_TEMP/edge-users.json"
+        run: >-
+          rm -f -- "$RUNNER_TEMP/edge-password" "$RUNNER_TEMP/edge-users.json"
+          "$RUNNER_TEMP/edge-authorization" "$RUNNER_TEMP/edge-upload.json"
