@@ -1,0 +1,18 @@
+name: Edge gate
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  edge-gate:
+    uses: jpe-cribl/.github/.github/workflows/cribl-pack-edge.yml@feat/cribl-pack-edge-gate
+    permissions:
+      contents: read
+    with:
+      ul_source: in_apple_unified_logs
+      file_source: in_macos_crashreports_sys
+      exec_source: macos-thermal
+      file_seed_path: /Library/Logs/DiagnosticReports/edge-gate/edge-gate.ips
