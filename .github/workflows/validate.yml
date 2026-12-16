@@ -19,6 +19,6 @@ permissions:
 
 jobs:
   validate:
-    uses: jpe-cribl/.github/.github/workflows/cribl-pack-validate.yml@a2a5c433f4f309f9cf1c72bb7db360c2238110d3 # main
+    uses: jpe-cribl/.github/.github/workflows/cribl-pack-validate.yml@v0
     with:
       pack_type: edge
