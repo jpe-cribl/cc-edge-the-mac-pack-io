@@ -8,10 +8,11 @@ monitoring.
 
 ## Overview
 
-Collects macOS telemetry on a native Cribl Edge Node. Unified Log Sources use
-predicates to collect specific security and health events on the Mac. Host
-metrics use the native System Metrics Source. Exec Sources collect additional
-power, battery, thermal, and memory measurements.
+Collects telemetry on a Cribl Edge 4.20.4 Node running natively on macOS.
+The stability Source selects panic, memory pressure, thermal, and related
+Unified Log events at collection time. The System Metrics Source collects
+host metrics. Exec Sources collect additional energy, battery, thermal, and
+memory data.
 
 Events flow through Cribl Stream into Splunk (or any destination).
 
@@ -19,24 +20,31 @@ This pack is the macOS equivalent of Splunk's Splunk_TA_nix and
 Splunk_TA_windows — delivering comprehensive operating system telemetry via
 Cribl Edge instead of scripted inputs on a forwarder.
 
-## Origin Story
-
-This pack was born from a real incident: a 60-second MacBook UI freeze went
-undetected because WindowServer ping timeout events required manual log
-forensics to discover.
-
-In v0.1–v0.2 the pack ran a tightly-filtered `log show ... WindowServer ...
-ping` exec loop. In v0.3 that filtering moves to Stream — the Edge now captures
-the full Apple Unified Log stream broadly, and Stream pipelines extract the
-ping-timeout signal (and any other subsystem-of-interest) downstream.
-
 ## Data sources
 
-Health inputs collect Unified Logs, system metrics, thermal status, power
-metrics, battery health, wired memory, macmon, and crash reports. See
-[Health Sources](docs/SOURCES.md) for collection details and command usage.
+The health catalog includes stability, system metrics, thermal status, power
+metrics, battery health, wired memory, macmon, and diagnostic reports. See
+the [Source reference](docs/SOURCES.md) for commands, intervals, and outputs.
 
 Every Source ships disabled. Enable only the Sources you need.
+
+| Source | Deployment prerequisite |
+| --- | --- |
+| `in_macos_ul_stability` | Edge access to Unified Logs. |
+| `in_macos_system_metrics` | macOS Edge with collectors enabled. |
+| `macos-thermal` | The service account can run `pmset -g therm`. |
+| `macos-power-metrics` | Root access for `powermetrics`. |
+| `macos-power-battery` | Battery data available in `pmset` and `ioreg`. |
+| `macos-wired-memory` | Hardware that exposes `iogpu.wired_limit_mb`. |
+| `macmon` | Apple Silicon and macmon runnable by the Edge service account. |
+| `in_macos_crashreports_sys` | Service access to system report files. |
+| `in_macos_crashreports_user` | Service access to home report files. |
+
+File Sources need directory traversal and permission to read the intended
+files. Stability events can include Apple-redacted `<private>` values.
+
+The four `macos-*` command Sources listed in the table and `macmon` are
+the only health Sources that execute commands.
 
 ### Identity and access
 
@@ -201,36 +209,22 @@ reusing existing Splunk field extractions with the osquery JSON lines.
 ## Data Flow
 
 ```text
-Apple Unified Logging (narrowed predicate)                Cribl native
-   jetsam/panic/thermal/watchdog signal path ┐              4.18 Source
-macOS kernel/system metrics                  ┤
-   CPU, memory, disk, network, processes     ┘
-pmset / powermetrics / ioreg / vm_stat       ┐              Cribl Exec
-macmon / DiagnosticReports crash files       ┤              + File
-                                             ┘              Sources
-                       │
-                       ▼
-                 Cribl Edge (native macOS, /opt/cribl/)
-                       │ TLS
-                       ▼
-                 Cribl Stream (per-use-case routing/filtering happens here)
-                       │ HEC
-                       ▼
-                 Splunk:
-                   index=os         sourcetype=macos:unified_log | macos:system:thermal
-                                    | macos:power:battery | macos:crashreport
-                   index=mac_perf   sourcetype=macos:system:metrics | macos:perf:powermetrics
-                                    | macos:perf:wired_memory | macos:perf:macmon
-                                    (macmon also published as macos.macmon.* metrics)
+macOS Sources                         Pack routes and default indexes
+Security Unified Logs        ───────► macos_unified_logs     → macos_security
+System log files             ───────► macos_syslog_files    → macos_security
+Vendor text logs             ───────► macos_agent_text_files → macos_security
+osquery records              ───────► macos_json_files      → macos_security
+Stability, metrics, Exec,
+  and diagnostic files       ───────► macos_health          → os or mac_perf
+
+Pack outputs are available for routing from Cribl Edge to a destination,
+including Cribl Stream.
 ```
 
 ## Anomaly Detection
 
-Edge keeps anomaly detection ONLY for events that come from the exec sources
-(powermetrics, battery). Anomaly detection for memory pressure, WindowServer
-ping timeouts, and Jetsam events moves to Stream — the broad Apple Unified Logs
-/ System Metrics streams already carry the underlying data; Stream pipelines
-extract the signal.
+The health pipeline flags anomalies in power metrics and battery events.
+Stability and System Metrics events can support downstream alerting.
 
 | Condition | anomaly_reason | Detected at |
 | ----------- | ---------------- | ------------- |
@@ -280,10 +274,14 @@ names in recognized authentication messages and explicit account labels. Preview
 your events before enabling forwarding. Review any other identity or
 endpoint fields separately.
 
-The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
-only because Exec commands stay literal. The disabled hash group can
-pseudonymize the `/Users/<account>` source-path component for per-user crash
-reports. Set `vct_hash_salt` before enabling the group.
+The `vct_index_health` variable defaults to `os`. The macmon command uses
+the Apple Silicon Homebrew path by default. Override the command with the full
+path accessible to the Edge service account for other installations.
+
+The **Hash health account identifiers** group ships disabled. Set a nonblank
+`vct_hash_salt` before enabling it. It pseudonymizes recognized account
+fields and account names in macOS home directory paths in stability and
+diagnostic events. Redacted values such as `<private>` remain redacted.
 
 To customize, create local overrides in
 `/opt/cribl/local/visicore-edge-the-mac-pack-io/`:
@@ -291,10 +289,7 @@ To customize, create local overrides in
 ```yaml
 # /opt/cribl/local/visicore-edge-the-mac-pack-io/inputs.yml
 inputs:
-  in_apple_unified_logs:
-    # Capture everything, not just the panic signal path.
-    predicate: 'TRUEPREDICATE'
-  in_system_metrics:
+  in_macos_system_metrics:
     pollingInterval: 30          # increase metric frequency
   macos-power-metrics:
     disabled: true               # disable if root unavailable
@@ -343,20 +338,19 @@ The v0.5.0 pack uses `cc-edge-the-mac-pack-io`. Releases with
    `__inputId`. Enable the selected Sources, deploy, and confirm that events
    reach the intended destinations.
 
-The foundation retains these v0.5.0 Source IDs. Keep each Source ID and change
-the pack segment in any fully qualified reference. For example,
+Use this mapping for v0.5.0 Source IDs. Update the pack segment in every fully
+qualified reference. For example,
 `exec:cc-edge-the-mac-pack-io.macos-thermal` becomes
 `exec:visicore-edge-the-mac-pack-io.macos-thermal`.
 
-| Source group | IDs retained in the foundation |
+| v0.5.0 Source | Replacement Source |
 | --- | --- |
-| Native | `in_apple_unified_logs`, `in_system_metrics` |
-| Exec, thermal and power | `macos-thermal`, `macos-power-metrics` |
-| Exec, battery | `macos-power-battery` |
-| Exec, memory and performance | `macos-wired-memory`, `macmon` |
-| File Monitor | `in_macos_crashreports_sys`, `in_macos_crashreports_user` |
-
-Later Source changes will document any replacements or removals.
+| `in_apple_unified_logs` | `in_macos_ul_stability` |
+| `in_system_metrics` | `in_macos_system_metrics` |
+| `macos-thermal`, `macos-power-metrics` | Same Source IDs |
+| `macos-power-battery` | Same Source ID |
+| `macos-wired-memory`, `macmon` | Same Source IDs |
+| `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Same Source IDs |
 
 To roll back, disable the new Sources, remove the new pack, and redeploy the
 old pack under `cc-edge-the-mac-pack-io` from the saved export or deployment

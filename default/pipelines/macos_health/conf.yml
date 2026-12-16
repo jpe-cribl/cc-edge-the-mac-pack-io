@@ -1,6 +1,10 @@
 output: default
 streamtags: []
-groups: {}
+groups:
+  hashHealthIdentity:
+    name: Hash health account identifiers
+    description: Enable after configuring a nonblank vct_hash_salt.
+    disabled: true
 asyncFuncTimeout: 1000
 description: >-
   Stamps Splunk-canonical fields (index, sourcetype, host) on every event,
@@ -27,7 +31,11 @@ functions:
         # these names canonical for the downstream Splunk TA props stanzas.
         - name: sourcetype
           value: >-
-            ({'in_apple_unified_logs':'macos:unified_log','in_system_metrics':'macos:system:metrics','macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics','macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory','macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport','in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
+            ({'in_macos_ul_stability':'macos:unified_log','in_macos_system_metrics':'macos:system:metrics',
+            'macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics',
+            'macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory',
+            'macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport',
+            'in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
         - name: host
           value: "host || C.os.hostname()"
   - id: eval
@@ -175,23 +183,36 @@ functions:
             ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal != null
             && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal')
             ? 'thermal_pressure_elevated' : undefined
-  - id: comment
-    filter: "true"
-    disabled: true
-    conf:
-      comment: >-
-        Optional: hash the account component of the source path for per-user crash
-        reports. Set vct_hash_salt before enabling this group.
-    description: Explains the disabled account-path pseudonymization group.
-    groupId: uH4sh9
   - id: mask
-    filter: "__inputId.split('.').pop() === 'in_macos_crashreports_user' && C.vars.vct_hash_salt"
-    disabled: true
+    description: Hashes account components embedded in macOS home directory paths.
+    filter: >-
+      (sourcetype === 'macos:unified_log' || sourcetype === 'macos:crashreport')
+      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
+    disabled: false
+    groupId: hashHealthIdentity
     conf:
       rules:
-        - matchRegex: /\/Users\/([^/]+)/
+        - matchRegex: /\/Users\/(?!Shared(?:\/|["'\s]|$))([A-Za-z0-9._-]+)(?=\/|["'\s]|$)/g
           replaceExpr: "'/Users/' + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
       fields:
         - source
-    description: Replaces the per-user crash-report path account component with a salted SHA-256 value.
-    groupId: uH4sh9
+        - eventMessage
+        - _raw
+        - processImagePath
+        - senderImagePath
+  - id: mask
+    description: Hashes explicit account fields in stability and diagnostic events.
+    filter: >-
+      (sourcetype === 'macos:unified_log' || sourcetype === 'macos:crashreport')
+      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
+    disabled: false
+    groupId: hashHealthIdentity
+    conf:
+      rules:
+        - matchRegex: /^([A-Za-z0-9._-]+)$/
+          replaceExpr: "C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - user
+        - username
+        - userName
+        - accountName

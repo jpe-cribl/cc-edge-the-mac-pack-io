@@ -4,42 +4,20 @@ Per-source reference for this pack: what each input collects, the binaries it
 calls, and the sourcetype it lands under. Overview, data flow and field tables
 stay in [`README.md`](../README.md).
 
-## Apple Unified Logs (`in_apple_unified_logs`) — Native 4.18 Source
+## Unified Log Stability (`in_macos_ul_stability`)
 
 - **Type**: `apple_unified_logs` (macOS Edge only)
-- **Polling**: 5 second internal poll (Cribl-managed)
-- **Predicate**: narrowed (v0.4.0) to the panic/thermal/jetsam signal path —
-  kernel jetsam/memorystatus/panic/thermal/IOGPU/AGX events, DumpPanic,
-  ReportCrash, thermalmonitord, and the WindowServer
-  watchdog-timeout/GPU-restart strings. The prior broad `subsystem BEGINSWITH
-  "com.apple"` predicate ran 1.33M events/day (dominated by
-  runningboardd/WallpaperAgent noise) and buried the one line that mattered;
-  this predicate measures 63k/day, a 21x reduction, while still catching it.
-  Full expression in [`default/inputs.yml`](default/inputs.yml).
-- **Read mode**: no `readMode` key is set. `lastEntry` is **not** a valid enum
-  value (validator only accepts `oldest`/`newest`) — it silently rejected this
-  input on every restart and it had never run once. Do not set it; the default
-  (`newest`) is correct.
-- **Sourcetype** (assigned in pipeline): `macos:unified_log`
-- **Index**: `vct_index_health` (default: `os`)
-- **Replaces**: v0.2 exec sources `macos-windowserver-health` and
-  `macos-jetsam-events`. Filtering for those specific signals now lives in
-  Stream pipelines.
-- **`memory pressure` is deliberately unscoped**, unlike the other clauses in
-  its group — see the comment in [`default/inputs.yml`](default/inputs.yml) for
-  the measurement that found the kernel-scoped form matches zero events, versus
-  73–93 unscoped over the same window.
-- **Known unverified clause**: `GPU restart` / `gpu hang` have no confirmed
-  macOS emitter — kept on a rare-vs-invented judgment call, not evidence.
-- **Known gap**: `low swap` is kernel-scoped by assumption only, the same
-  assumption already found wrong for `memory pressure`; unverified because no
-  observed window has had a nonzero swap rate.
-- **Known gap, deliberate**: `Metal` and `SkyLight` are not in the predicate —
-  they would add roughly 26% volume from routine compositor chatter, and the
-  compositor-starvation signal that matters is already caught by `DumpPanic` and
-  `userspace watchdog timeout`.
+- **Polling**: 5-second Cribl-managed poll
+- **Predicate**: See the [stability predicate](predicates/health.md) for the
+  exact expression, provenance, and observed event counts.
+- **Read mode**: `newest`
+- **Sourcetype**: `macos:unified_log`
+- **Index**: `vct_index_health` (default `os`)
+- **Privacy**: macOS may redact dynamic values as `<private>`. The health
+  pipeline preserves these values. Its optional hash group can also
+  pseudonymize recognized account fields and home directory paths.
 
-## System Metrics (`in_system_metrics`) — Native 4.18 Source
+## System Metrics (`in_macos_system_metrics`)
 
 - **Type**: `system_metrics` (Linux + macOS Edge)
 - **Polling**: 60 seconds
@@ -68,12 +46,9 @@ stay in [`README.md`](../README.md).
 - **Command**: `powermetrics --samplers
   tasks,battery,cpu_power,gpu_power,ane_power,thermal ...` piped through `plutil
   -replace timestamp -string "" -o - -` then `plutil -convert json` — full
-  command in [`default/inputs.yml`](default/inputs.yml). The `-replace` step is
-  required: `plutil -convert json` cannot represent the plist `<date>` type that
-  powermetrics always emits in its per-sample header, so every sample failed to
-  convert before this fix (v0.4.0). `-remove` was tried first but hard-fails
-  whenever the key is briefly absent; `-replace` creates it and cannot fail that
-  way.
+  command in [`default/inputs.yml`](../default/inputs.yml). The `-replace` step
+  converts powermetrics' plist timestamp to a string before JSON conversion.
+  It also supplies the timestamp key if a sample omits it.
 - **Sourcetype**: `macos:perf:powermetrics`
 - **Index**: `mac_perf`
 - **Captures**: Per-process energy impact (top 10), CPU package power (mW), GPU
@@ -99,7 +74,7 @@ stay in [`README.md`](../README.md).
 
 - **Interval**: 60 seconds
 - **Command**: chained stock binaries (`vm_stat`, `sysctl`, `ps`, `awk`) — no
-  script file; full command in [`default/inputs.yml`](default/inputs.yml)
+  script file; full command in [`default/inputs.yml`](../default/inputs.yml)
 - **Sourcetype**: `macos:perf:wired_memory`
 - **Index**: `mac_perf`
 - **Captures**: `wired_bytes` (from `vm_stat` "Pages wired down" × `sysctl
@@ -121,9 +96,8 @@ stay in [`README.md`](../README.md).
 ## macmon (`macmon`) — Exec Source
 
 - **Interval**: 60 seconds
-- **Command**: `macmon pipe -s 1` — the nix-darwin system-profile path
-  (`/run/current-system/sw/bin/macmon`), never a per-user install path; full
-  command in [`default/inputs.yml`](default/inputs.yml).
+- **Command**: `/opt/homebrew/bin/macmon pipe -s 1`. Override the binary
+  path in the Source command for installations outside this path.
 - **Sourcetype**: `macos:perf:macmon`
 - **Index**: `mac_perf`
 - **Captures**: GPU frequency and utilization (derived from macmon's `gpu_usage`
@@ -135,8 +109,8 @@ stay in [`README.md`](../README.md).
   per-rail power on Apple Silicon; `macos-power-metrics` (`powermetrics`) needs
   root and samples only every 5 minutes, macmon is sudoless and can sample
   tighter.
-- **Requires**: No special privileges. The `macmon` binary itself (not this
-  pack) — installed by `dryvist/nix-darwin` via nixpkgs, not this repo.
+- **Requires**: A compatible Apple Silicon Mac and a macmon binary the Edge
+  service account can run. The pack does not install macmon.
 
 ## Crash Reports
 
@@ -156,7 +130,7 @@ inputs).
 - The disabled hash group can pseudonymize the account component of the per-user
   `source` path; set `vct_hash_salt` before enabling it.
 - **Event breaker**: `MacOS Crash Reports` (see
-  [`default/breakers.yml`](default/breakers.yml)) — **one event per file**, not
+  [`default/breakers.yml`](../default/breakers.yml)) — **one event per file**, not
   per line. The default newline-delimited breaker shattered a single
   WindowServer `.ips` into 2,560 separate events, scattering the
   `ws_main_thread` stack across unreadable rows and stamping `_time` on only the
