@@ -11,6 +11,8 @@ jobs:
     name: Build and import pack on Cribl Edge
     runs-on: macos-latest
     timeout-minutes: 10
+    env:
+      CRIBL_HOST: http://127.0.0.1:9420
     steps:
       - name: Checkout caller pack
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -41,6 +43,39 @@ jobs:
       - name: Install Cribl Edge
         run: sudo installer -pkg "$RUNNER_TEMP/cribl-edge.pkg" -target /
 
+      - name: Wait for Cribl Edge
+        run: curl -fsS --retry 20 --retry-all-errors --retry-delay 2 --max-time 3 "$CRIBL_HOST/api/v1/health"
+
+      - name: Generate a runner-only password
+        run: >-
+          install -m 600 /dev/null "$RUNNER_TEMP/edge-password"
+          && openssl rand -hex 24 > "$RUNNER_TEMP/edge-password"
+
+      # Cribl's documented manual replacement uses a password field in JSON Lines.
+      - name: Stage the local account update
+        shell: bash
+        run: >-
+          umask 077 && sudo jq -c --rawfile password "$RUNNER_TEMP/edge-password"
+          'if .username == "admin" then del(.passwd) | .password = ($password | rtrimstr("\n")) else . end'
+          /opt/cribl/local/cribl/auth/users.json | tee "$RUNNER_TEMP/edge-users.json" > /dev/null
+
+      - name: Apply the local account update
+        shell: bash
+        run: cat "$RUNNER_TEMP/edge-users.json" | sudo tee /opt/cribl/local/cribl/auth/users.json | wc -l
+
+      - name: Restart Cribl Edge
+        run: sudo /opt/cribl/bin/cribl restart
+
+      - name: Wait for Cribl Edge after restart
+        run: curl -fsS --retry 20 --retry-all-errors --retry-delay 2 --max-time 3 "$CRIBL_HOST/api/v1/health"
+
+      - name: Authenticate the Cribl CLI
+        env:
+          CRIBL_USERNAME: admin
+        run: >-
+          CRIBL_PASSWORD="$(cat "$RUNNER_TEMP/edge-password")"
+          sudo --preserve-env=CRIBL_HOST,CRIBL_USERNAME,CRIBL_PASSWORD /opt/cribl/bin/cribl auth login > /dev/null
+
       - name: Import the pack
         run: sudo /opt/cribl/bin/cribl pack install -n "$(jq -er .name package.json)" "file:$OUT_LATEST"
 
@@ -49,3 +84,7 @@ jobs:
         run: >-
           sudo /opt/cribl/bin/cribl pack list
           | awk '{print $1}' | grep -Fx -- "$(jq -er .name package.json)"
+
+      - name: Remove temporary account files
+        if: always()
+        run: rm -f -- "$RUNNER_TEMP/edge-password" "$RUNNER_TEMP/edge-users.json"
