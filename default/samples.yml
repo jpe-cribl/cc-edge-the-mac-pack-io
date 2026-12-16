@@ -8,3 +8,8 @@ pmset-thermal:
   sampleName: pmset-thermal.json
   description: Three status lines recorded from pmset -g therm.
   numEvents: 3
+osquery-results:
+  id: osquery-results
+  sampleName: osquery-results.json
+  description: A filtered osquery process event from a public macOS lab capture.
+  numEvents: 1
