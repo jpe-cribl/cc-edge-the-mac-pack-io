@@ -155,6 +155,22 @@ inputs:
    curl -X POST http://localhost:9000/api/v1/system/settings/restart
    ```
 
+## Sample Events
+
+Sample Events use real output from public, independent sources. Prefer vendor
+documentation with confirmed capture provenance and terms that allow
+redistribution. Exclude data from our own environments, even if redacted.
+Keep identifying values out of the payload, including usernames, hostnames,
+addresses, and device IDs. Leave a Source without a sample until suitable
+evidence is available.
+
+| Sample | Origin | Packaging changes |
+| --- | --- | --- |
+| `pmset-thermal.json` | [Three lines of recorded `pmset -g therm` output](https://github.com/steipete/CodexBar/issues/4208) | One event per line. Added the pack's `__inputId` and `datatype` for preview and routing. |
+
+The synthetic regression cases under `tests/fixtures/` exercise pipeline
+behavior and stay outside the Sample Events catalog.
+
 ## Fields
 
 ### Power Metrics Events (`macos:perf:powermetrics`)
