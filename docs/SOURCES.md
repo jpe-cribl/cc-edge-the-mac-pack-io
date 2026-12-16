@@ -88,10 +88,8 @@ stay in [`README.md`](../README.md).
   memory nor the ceiling is a native `system_metrics` field (checked 4.19 docs;
   only `memory_percent` is exposed).
 - **Requires**: No special privileges
-- **Known follow-up**: `macos:perf:wired_memory` is a new stream and has no
-  matching stanza yet in `VisiCore_TA_AI_Observability`'s `props.conf` — this
-  data ships unparsed by that TA until a stanza is added there (a separate
-  repo/change, not done here).
+- **Downstream parsing**: This pack assigns `macos:perf:wired_memory`.
+  Configure additional field extraction in the destination as needed.
 
 ## macmon (`macmon`) — Exec Source
 
@@ -157,8 +155,5 @@ inputs).
   parse happened to succeed.
 - **Requires**: Read access to `/Library/Logs/DiagnosticReports/` (root-owned
   directory, world-readable listing; per-file permissions vary)
-- **Known follow-up**: `macos:crashreport` has no matching stanza in
-  `VisiCore_TA_AI_Observability`'s `props.conf` — this data ships unparsed by
-  that TA until a stanza is added there (a separate repo/change, not done here).
-  Higher priority than the `macos:perf:wired_memory` gap below: this stream
-  already has real event volume.
+- **Downstream parsing**: This pack assigns `macos:crashreport`.
+  Configure additional report field extraction in the destination as needed.
