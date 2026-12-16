@@ -21,7 +21,7 @@ jobs:
   edge-gate:
     name: Edge gate (Cribl Edge 4.20.4, macOS)
     runs-on: macos-latest
-    timeout-minutes: 20
+    timeout-minutes: 20 # pr-policy: timeout-exception Edge install plus three 120-second Source polls
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:

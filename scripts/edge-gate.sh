@@ -125,7 +125,24 @@ if [[ "$health_ready" != true ]]; then
 fi
 
 LOGIN_BODY=$(jq -n --arg username "$CRIBL_GATE_USER" --arg password "$CRIBL_GATE_PASS" '{username: $username, password: $password}')
-LOGIN_RESPONSE=$(curl -fsS -H 'Content-Type: application/json' --data-binary "$LOGIN_BODY" "$API_BASE/auth/login")
+# The API answers health checks before authentication is ready, so login retries.
+LOGIN_FILE="$TMP_DIR/login.json"
+LOGIN_RESPONSE=""
+for ((attempt = 1; attempt <= 24; attempt += 1)); do
+  login_status=$(curl -sS -o "$LOGIN_FILE" -w '%{http_code}' -H 'Content-Type: application/json' \
+    --data-binary "$LOGIN_BODY" "$API_BASE/auth/login" || true)
+  if [[ "$login_status" == 200 ]]; then
+    LOGIN_RESPONSE=$(cat "$LOGIN_FILE")
+    break
+  fi
+  printf 'edge-gate login attempt=%s status=%s\n' "$attempt" "$login_status"
+  sleep 5
+done
+if [[ -z "$LOGIN_RESPONSE" ]]; then
+  printf '::error::Cribl Edge login did not succeed within 120 seconds\n' >&2
+  print_logs
+  exit 1
+fi
 SESSION_TOKEN=$(printf '%s' "$LOGIN_RESPONSE" | jq -er '.token | strings | select(length > 0)')
 printf '::add-mask::%s\n' "$SESSION_TOKEN"
 
