@@ -2,19 +2,19 @@ vct_index_security:
   lib: custom
   description: Default index for macOS security telemetry.
   type: string
-  value: macos_security
+  value: "'macos_security'"
 vct_index_health:
   lib: custom
   description: General health index; specialized performance Sources continue to use mac_perf.
   type: string
-  value: os
+  value: "'os'"
 vct_hash_salt:
   lib: custom
   description: set before enabling a hash group
   type: string
-  value: ''
+  value: "''"
 vct_macmon_path:
   lib: custom
   description: reference only because Exec commands stay literal
   type: string
-  value: /opt/homebrew/bin/macmon
+  value: "'/opt/homebrew/bin/macmon'"

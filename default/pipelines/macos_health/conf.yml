@@ -67,14 +67,23 @@ functions:
       add:
         - name: battery_health_percent
           value: "design_capacity > 0 ? Math.round(max_capacity / design_capacity * 1000) / 10 : undefined"
-  - id: eval
+  - id: code
     description: Extracts the ten highest energy-impact processes.
     filter: "sourcetype === 'macos:perf:powermetrics'"
     disabled: false
     conf:
-      add:
-        - name: top_processes
-          value: "Array.isArray(tasks) ? tasks.slice().sort((a,b) => (b.energy_impact||0) - (a.energy_impact||0)).slice(0,10).map(t => ({name: t.name, pid: t.pid, energy_impact: t.energy_impact})) : undefined"
+      code: |
+        if (Array.isArray(__e.tasks)) {
+          __e.top_processes = __e.tasks
+            .filter(task => task && typeof task === 'object')
+            .sort((left, right) => (right.energy_impact || 0) - (left.energy_impact || 0))
+            .slice(0, 10)
+            .map(task => ({
+              name: task.name,
+              pid: task.pid,
+              energy_impact: task.energy_impact
+            }));
+        }
   - id: eval
     description: Flattens macmon temperature, memory, and GPU fields for metric publishing.
     filter: "sourcetype === 'macos:perf:macmon'"
@@ -87,17 +96,17 @@ functions:
         # plain names rather than relying on dotted-path/index support in
         # eventFieldName.
         - name: cpu_temp_celsius
-          value: "temp?.cpu_temp_avg"
+          value: "temp != null ? temp.cpu_temp_avg : undefined"
         - name: gpu_temp_celsius
-          value: "temp?.gpu_temp_avg"
+          value: "temp != null ? temp.gpu_temp_avg : undefined"
         - name: ram_used_bytes
-          value: "memory?.ram_usage"
+          value: "memory != null ? memory.ram_usage : undefined"
         - name: ram_total_bytes
-          value: "memory?.ram_total"
+          value: "memory != null ? memory.ram_total : undefined"
         - name: gpu_freq_mhz
-          value: "gpu_usage?.[0]"
+          value: "gpu_usage != null ? gpu_usage[0] : undefined"
         - name: gpu_scaled_ratio
-          value: "gpu_usage?.[1]"
+          value: "gpu_usage != null ? gpu_usage[1] : undefined"
   - id: publish_metrics
     description: Publishes macmon power, temperature, memory, and GPU metrics.
     filter: "sourcetype === 'macos:perf:macmon'"
@@ -156,9 +165,16 @@ functions:
     conf:
       add:
         - name: anomaly
-          value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) || (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined"
+          value: >-
+            (sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80)
+            || (sourcetype === 'macos:perf:powermetrics' && thermal != null
+            && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined
         - name: anomaly_reason
-          value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? 'thermal_pressure_elevated' : undefined"
+          value: >-
+            (sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80)
+            ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal != null
+            && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal')
+            ? 'thermal_pressure_elevated' : undefined
   - id: comment
     filter: "true"
     disabled: true
