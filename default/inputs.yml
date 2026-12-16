@@ -548,3 +548,160 @@ inputs:
         value: "'security_event'"
       - name: vct_mitre_coverage
         value: "['T1072','T1685']"
+
+  in_macos_file_jamf_pro:
+    type: file
+    description: Collects Jamf client logs when the allowlisted files are present.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/var/log"
+    depth: 0
+    filenames:
+      - "*/jamf.log"
+      - "*/JamfProtect.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'jamf_pro'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_intune:
+    type: file
+    description: Collects system-level Intune management daemon log files.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/Library/Logs/Microsoft/Intune"
+    depth: 0
+    filenames:
+      - "*/IntuneMDMDaemon*.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'intune'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_defender:
+    type: file
+    description: Collects Defender for Endpoint diagnostic text logs.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/Library/Logs/Microsoft/mdatp"
+    depth: 0
+    filenames:
+      - "*/*.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'defender'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_munki:
+    type: file
+    description: Collects Munki software update and install log files.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/Library/Managed Installs/Logs"
+    depth: 0
+    filenames:
+      - "*/ManagedSoftwareUpdate.log"
+      - "*/Install.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'munki'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_osquery:
+    type: file
+    description: Collects osquery filesystem results and snapshot JSON records.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/var/log/osquery"
+    depth: 0
+    filenames:
+      - "*/osqueryd.results.log"
+      - "*/osqueryd.snapshots.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_json_files'"
+      - name: vct_log_category
+        value: "'osquery'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_santa:
+    type: file
+    description: Collects Santa event log files with the configured file logger.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/var/db/santa"
+    depth: 0
+    filenames:
+      - "*/santa.log*"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'santa'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
+  in_macos_file_okta_device_access:
+    type: file
+    description: Collects the Okta Device Access system log.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    mode: manual
+    interval: 60
+    path: "/var/log/com.okta.deviceaccess"
+    depth: 0
+    filenames:
+      - "*/OktaDeviceAccess.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_agent_text_files'"
+      - name: vct_log_category
+        value: "'okta_device_access'"
+      - name: vct_log_class
+        value: "'agent_operational'"

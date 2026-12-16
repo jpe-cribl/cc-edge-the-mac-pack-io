@@ -148,6 +148,56 @@ ship disabled. Review raw payloads for other sensitive values before
 forwarding. The mask does not cover Wi-Fi network identifiers or arbitrary
 message text.
 
+### Vendor log files
+
+All vendor File Monitor Sources scan one directory and start at the end of
+existing files. Change the Source path if the vendor writes logs elsewhere.
+
+| Source | Directory | File allowlist | Sourcetype |
+| --- | --- | --- | --- |
+| [Jamf Pro][vendor-jamf] | `/var/log` | `jamf.log`, `JamfProtect.log` if present | `jamf:pro:log` |
+| [Microsoft Intune][vendor-intune] | `/Library/Logs/Microsoft/Intune` | `IntuneMDMDaemon*.log` | `microsoft:intune:log` |
+| [Microsoft Defender][vendor-defender] | `/Library/Logs/Microsoft/mdatp` | `*.log` | `microsoft:defender:log` |
+| [Munki][vendor-munki] | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | `munki:log` |
+| [osquery][vendor-osquery] | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | `osquery:results`, `osquery:snapshots` |
+| [Santa][vendor-santa] | `/var/db/santa` | `santa.log*` | `santa:log` |
+| [Okta Device Access][vendor-okta] | `/var/log/com.okta.deviceaccess` | `OktaDeviceAccess.log` | `okta:device_access:log` |
+
+The Edge service account needs directory traversal and read access to the
+listed files. On a managed Mac, check permissions and any required Full Disk
+Access profile under the Edge service identity. File collection uses the
+vendor's on-disk logging and requires no Unified Logging profile.
+
+Enable the osquery filesystem logger or Santa file logging before enabling
+those Sources. The allowlists exclude osquery status logs, Santa databases,
+and Munki compressed logs. Jamf Connect's temporary login log is excluded.
+Vendor installation and file access vary by host and were not verified on a
+managed Mac.
+
+Both Pipelines use `vct_index_security` and preserve the vendor payload by
+default. To hash supported accounts, set a nonblank `vct_hash_salt` and enable
+**Hash accounts**. It covers common account keys and `/Users/` path segments.
+Review the other fields and free text separately before forwarding to a
+Destination that should receive no identifiers.
+
+Local-file sourcetypes use separate names from the
+[Jamf Pro][splunk-jamf], [Intune][splunk-intune], [Microsoft Security][splunk-defender],
+and [Okta][splunk-okta] API add-ons. Check [TA-osquery][splunk-osquery] before
+reusing existing Splunk field extractions with the osquery JSON lines.
+
+[vendor-jamf]: https://learn.jamf.com/r/en-US/jamf-pro-documentation-current/Components_Installed_on_Managed_Computers
+[vendor-intune]: https://learn.microsoft.com/mem/intune/apps/macos-shell-scripts
+[vendor-defender]: https://learn.microsoft.com/en-us/defender-endpoint/mac-privacy
+[vendor-munki]: https://github.com/munki/munki/wiki/Preferences#logfile
+[vendor-osquery]: https://osquery.readthedocs.io/en/stable/deployment/logging/
+[vendor-santa]: https://santa.dev/concepts/logs.html
+[vendor-okta]: https://help.okta.com/oie/en-us/Content/topics/oda/macos-mfa/troubleshoot-macos-mfa.htm
+[splunk-jamf]: https://splunkbase.splunk.com/app/4729
+[splunk-intune]: https://splunkbase.splunk.com/app/10651
+[splunk-defender]: https://splunkbase.splunk.com/app/6207
+[splunk-okta]: https://splunkbase.splunk.com/app/6553
+[splunk-osquery]: https://splunkbase.splunk.com/app/8574
+
 ## Data Flow
 
 ```text

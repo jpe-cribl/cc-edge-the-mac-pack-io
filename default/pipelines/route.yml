@@ -35,6 +35,28 @@ routes:
     clones: []
     output: __group
     targetContext: group
+  - id: macos_agent_text_files
+    name: macos_agent_text_files
+    final: true
+    disabled: false
+    pipeline: macos_agent_text_files
+    description: Vendor management and security agent text logs
+    enableOutputExpression: false
+    filter: "datatype=='macos_agent_text_files'"
+    clones: []
+    output: __group
+    targetContext: group
+  - id: macos_json_files
+    name: macos_json_files
+    final: true
+    disabled: false
+    pipeline: macos_json_files
+    description: osquery results and snapshots
+    enableOutputExpression: false
+    filter: "datatype=='macos_json_files'"
+    clones: []
+    output: __group
+    targetContext: group
   - id: default
     name: Default
     final: true
