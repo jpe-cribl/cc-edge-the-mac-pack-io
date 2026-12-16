@@ -102,10 +102,10 @@ Use these fields in Splunk to alert on what Edge does flag:
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `os` | File |
 
-The `sourcetype` eval in `default/pipelines/main/conf.yml` is an explicit per-datatype map,
-not a fallback chain — an unmatched `datatype` is left with `sourcetype` undefined rather
-than silently guessed, so a new input that isn't wired into the map is visibly wrong
-instead of mislabeled.
+All current Sources set `datatype` to `macos_health`, which routes to the
+`macos_health` Pipeline. Its `sourcetype` eval uses an explicit per-source-ID map
+rather than a fallback chain. A Source that is not mapped remains visibly
+unmapped instead of receiving a guessed sourcetype.
 
 To customize, create local overrides in `/opt/cribl/local/visicore-edge-the-mac-pack-io/`:
 

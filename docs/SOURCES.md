@@ -119,7 +119,7 @@ tables stay in [`README.md`](../README.md).
   `gpu_usage` tuple), per-rail power in Watts (CPU, GPU, ANE, RAM, GPU RAM,
   combined, system), CPU/GPU temperature, RAM used/total. Published as Cribl
   metrics (`macos.macmon.*`) via the `publish_metrics` function in
-  `default/pipelines/main/conf.yml`, alongside the raw event.
+  `default/pipelines/macos_health/conf.yml`, alongside the raw event.
 - **Why exec**: No native 4.18 Source exposes GPU frequency/utilization or
   per-rail power on Apple Silicon; `macos-power-metrics` (`powermetrics`)
   needs root and samples only every 5 minutes, macmon is sudoless and can

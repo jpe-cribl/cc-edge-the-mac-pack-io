@@ -7,29 +7,41 @@ description: >-
   derives battery health, extracts top processes by energy impact, and flags
   exec-source anomalies.
 functions:
+  - id: comment
+    filter: "true"
+    disabled: false
+    conf:
+      comment: >-
+        Stamps canonical macOS sourcetypes and indexes, derives health fields, and
+        publishes macmon metrics before flagging battery and thermal anomalies.
+    description: Summarizes the metadata and health enrichments applied to each event.
   - id: eval
+    description: Maps source IDs to their canonical macOS sourcetypes.
     filter: "true"
     disabled: false
     conf:
       add:
-        # Perf/metric datatypes route to mac_perf; everything else (event-type
-        # telemetry: unified logs, thermal, battery, crash reports) stays in os.
-        - name: index
-          value: "['macos-power-metrics', 'macos-system-metrics', 'macos-wired-memory', 'macos-macmon'].includes(datatype) ? 'mac_perf' : 'os'"
-        # Explicit per-datatype map, not a fallback chain: an unmatched
-        # datatype (e.g. a new input added without updating this map) is left
-        # with sourcetype undefined so it's visibly wrong rather than silently
-        # mislabeled by a guessed string. Keep these names as the canonical
-        # ones — a downstream Splunk TA has props keyed to this exact
-        # namespacing, and any instance-level config that diverges from it
-        # should be converged to match this pack, not the reverse.
+        # Explicit per-source-ID map, not a fallback chain: an unmatched source
+        # (e.g. a new input added without updating this map) is left with
+        # sourcetype undefined so it is visibly wrong rather than guessed. Keep
+        # these names canonical for the downstream Splunk TA props stanzas.
         - name: sourcetype
           value: >-
-            ({'macos-unified-log':'macos:unified_log','macos-system-metrics':'macos:system:metrics','macos-system-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics','macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory','macos-macmon':'macos:perf:macmon','macos-crashreport':'macos:crashreport'})[datatype]
+            ({'in_apple_unified_logs':'macos:unified_log','in_system_metrics':'macos:system:metrics','macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics','macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory','macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport','in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
         - name: host
           value: "host || C.os.hostname()"
   - id: eval
-    filter: "datatype === 'macos-crashreport'"
+    description: Routes performance events to mac_perf and other events to os.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        # Perf/metric sourcetypes route to mac_perf; other telemetry stays in os.
+        - name: index
+          value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : 'os'"
+  - id: eval
+    description: Marks crash reports whose raw content contains a parseable report timestamp.
+    filter: "sourcetype === 'macos:crashreport'"
     disabled: false
     conf:
       add:
@@ -48,21 +60,24 @@ functions:
           value: >-
             /^(?:\{[^\n]{0,119}"timestamp":"|Date\/Time:)/.test(_raw)
   - id: eval
-    filter: "datatype === 'macos-power-battery'"
+    description: Calculates battery health percentage when design capacity is valid.
+    filter: "sourcetype === 'macos:power:battery'"
     disabled: false
     conf:
       add:
         - name: battery_health_percent
           value: "design_capacity > 0 ? Math.round(max_capacity / design_capacity * 1000) / 10 : undefined"
   - id: eval
-    filter: "datatype === 'macos-power-metrics'"
+    description: Extracts the ten highest energy-impact processes.
+    filter: "sourcetype === 'macos:perf:powermetrics'"
     disabled: false
     conf:
       add:
         - name: top_processes
           value: "Array.isArray(tasks) ? tasks.slice().sort((a,b) => (b.energy_impact||0) - (a.energy_impact||0)).slice(0,10).map(t => ({name: t.name, pid: t.pid, energy_impact: t.energy_impact})) : undefined"
   - id: eval
-    filter: "datatype === 'macos-macmon'"
+    description: Flattens macmon temperature, memory, and GPU fields for metric publishing.
+    filter: "sourcetype === 'macos:perf:macmon'"
     disabled: false
     conf:
       add:
@@ -84,7 +99,8 @@ functions:
         - name: gpu_scaled_ratio
           value: "gpu_usage?.[1]"
   - id: publish_metrics
-    filter: "datatype === 'macos-macmon'"
+    description: Publishes macmon power, temperature, memory, and GPU metrics.
+    filter: "sourcetype === 'macos:perf:macmon'"
     disabled: false
     conf:
       # One Gauge per macmon field — point-in-time GPU utilization/frequency,
@@ -134,11 +150,12 @@ functions:
         - host
       removeDimensions: []
   - id: eval
+    description: Flags degraded battery health and elevated thermal pressure.
     filter: "true"
     disabled: false
     conf:
       add:
         - name: anomaly
-          value: "(datatype === 'macos-power-battery' && battery_health_percent !== undefined && battery_health_percent < 80) || (datatype === 'macos-power-metrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined"
+          value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) || (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? true : undefined"
         - name: anomaly_reason
-          value: "(datatype === 'macos-power-battery' && battery_health_percent !== undefined && battery_health_percent < 80) ? 'battery_health_degraded' : (datatype === 'macos-power-metrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? 'thermal_pressure_elevated' : undefined"
+          value: "(sourcetype === 'macos:power:battery' && battery_health_percent !== undefined && battery_health_percent < 80) ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal?.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal') ? 'thermal_pressure_elevated' : undefined"
