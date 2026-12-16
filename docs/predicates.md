@@ -1,15 +1,14 @@
 # Unified Log predicates
 
-This corpus defines one focused macOS Unified Log Source per concern. It
-reuses local Jamf Protect predicate text where a source supplies a sound
-event clause. Predicate blocks wrap only between tokens outside quoted
-strings. Join wrapped lines with one space to reconstruct each one-line TSV
-predicate. A `TBD` predicate marks a category without a sound local clause.
+This corpus defines one focused macOS Unified Log Source per concern. It reuses
+local Jamf Protect predicate text where a source supplies a sound event clause.
+Predicate blocks wrap only between tokens outside quoted strings. Join wrapped
+lines with one space to reconstruct each one-line TSV predicate. A `TBD`
+predicate marks a category without a sound local clause.
 
-Pinned Jamf Protect commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`.
-ATT&CK version: v20.1
-Date: 2026-12-15
-Verification: 2026-12-15 · macOS 26 reference Mac
+Pinned Jamf Protect commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`. ATT&CK
+version: v20.1 Date: 2026-12-15 Verification: 2026-12-15 · macOS 26 reference
+Mac
 
 ## Authentication
 
@@ -39,13 +38,11 @@ eventMessage CONTAINS[c] "authentication succeeded"))
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `lock_screen_unlock_failure.yaml`
-- Jamf Protect directory: `unified_log_filters/jamf_connect/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/jamf_connect/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `failed_authentication_via_jc.yaml`
   - `cloud_idp_authentication_bypass_and_local_user_authentication.yaml`
   - `mfa_through_jc_login_window_failure.yaml`
@@ -83,21 +80,18 @@ CONTAINS[c] "password")) OR eventMessage CONTAINS[c] "authorization prompt"))
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/jamf_connect/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/jamf_connect/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `privilege_elevation_elevate_and_demote.yaml`
   - `privilege_elevation_all.yaml`
-- Jamf Protect directory: `unified_log_filters/third_party/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/third_party/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `sap_privileges_user_rights_elevations_and_demotions.yaml`
 - Apple scope also names sudo, su, and SecurityAgent admin prompts.
 - The supplied 3d templates contain only routine sudo lookup and configuration
-  messages, including “Retrieve Group by ID” (7,532) and “Reading config”
-  (302). They contain no sudo command-execution or authentication-failure
-  template, and the SecurityAgent templates contain no admin authorization
-  prompt.
+  messages, including “Retrieve Group by ID” (7,532) and “Reading config” (302).
+  They contain no sudo command-execution or authentication-failure template, and
+  the SecurityAgent templates contain no admin authorization prompt.
 
 **ATT&CK:**
 
@@ -105,7 +99,8 @@ CONTAINS[c] "password")) OR eventMessage CONTAINS[c] "authorization prompt"))
 
 - T1548.004 — Elevated Execution with Prompt
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (no relevant event template observed)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (no relevant event
+template observed)`
 
 ## Remote access
 
@@ -165,16 +160,15 @@ eventMessage CONTAINS[c] "/Groups/" OR eventMessage CONTAINS[c] "admin"))
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `root_user_enabled_or_password_changed.yaml`
 - The exact Jamf filter captures the root password-change message.
 - Other OpenDirectory record changes are not defined by this source.
-- The supplied 3d `dscl` templates include “Create a new record in a node”
-  (2) and “Set value of an attribute” (2), but show no target path or
-  attribute. They do not establish user/group record changes or
-  admin-group membership changes.
+- The supplied 3d `dscl` templates include “Create a new record in a node” (2)
+  and “Set value of an attribute” (2), but show no target path or attribute.
+  They do not establish user/group record changes or admin-group membership
+  changes.
 
 **ATT&CK:**
 
@@ -184,7 +178,8 @@ eventMessage CONTAINS[c] "/Groups/" OR eventMessage CONTAINS[c] "admin"))
 
 - T1564.002 — Hidden Users
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (no confirmed user/group change)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (no confirmed
+user/group change)`
 
 ## Login items persistence
 
@@ -242,7 +237,8 @@ eventMessage CONTAINS[c] "GK override"))
 
 - T1553.001 — Gatekeeper Bypass
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (signed assessment accepted)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (signed assessment
+accepted)`
 
 ## XProtect
 
@@ -320,9 +316,8 @@ CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `mdm_profile_manual_removal.yaml`
 - The Jamf filter captures manual removal only.
 - Installation uses the documented ManagedClient profile install message.
@@ -356,9 +351,8 @@ eventMessage CONTAINS[c]
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `application_firewall_logging.yaml`
 - The supplied Jamf filter matches only subsystem com.apple.alf.
 - It has no eventMessage, category, or messageType clause.
@@ -387,9 +381,8 @@ eventMessage CONTAINS
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `modifications_dns_settings.yaml`
 - The Jamf filter covers DNS settings enable and disable messages.
 - The local source set has no separate proxy or VPN change filter.
@@ -398,7 +391,8 @@ eventMessage CONTAINS
 
 - T1090 — Proxy
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (no network configuration change)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (no network
+configuration change)`
 
 ## Outbound file transfer
 
@@ -417,9 +411,8 @@ processImagePath BEGINSWITH "/System/Library" AND eventMessage BEGINSWITH
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `airdrop_transfer_outbound.yaml`
   - `bluetooth_file_exchange_transfer_outbound.yaml`
 
@@ -429,7 +422,8 @@ processImagePath BEGINSWITH "/System/Library" AND eventMessage BEGINSWITH
 
 - T1011 — Exfiltration Over Other Network Medium
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (no matching transfer)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (no matching
+transfer)`
 
 ## Log tampering
 
@@ -547,7 +541,8 @@ eventMessage CONTAINS[c] "FileVault disabled" OR eventMessage CONTAINS[c]
 
 - T1685 — Disable or Modify Tools
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (no FileVault change)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (no FileVault
+change)`
 
 ## Jamf agents
 
@@ -586,14 +581,12 @@ eventMessage CONTAINS[c] "Authentication failed") OR (subsystem ==
 
 **Sources:**
 
-- Jamf Protect directory: `unified_log_filters/jamf_pro/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/jamf_pro/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `jamf_pro_management_framework_removal.yaml`
   - `jamf_pro_management_binary_logging.yaml`
-- Jamf Protect directory: `unified_log_filters/jamf_connect/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/jamf_connect/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `local_password_change_via_jc_failure.yaml`
   - `privilege_elevation_all.yaml`
   - `local_password_sync_via_jc_menu_bar_failure.yaml`
@@ -603,9 +596,8 @@ eventMessage CONTAINS[c] "Authentication failed") OR (subsystem ==
   - `failed_authentication_via_jc.yaml`
   - `cloud_idp_authentication_bypass_and_local_user_authentication.yaml`
   - `mfa_through_jc_login_window_failure.yaml`
-- Jamf Protect directory: `unified_log_filters/jamf_trust/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
-  Files:
+- Jamf Protect directory: `unified_log_filters/jamf_trust/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3` Files:
   - `jamf_trust_enabled.yaml`
   - `jamf_trust_disabled.yaml`
 - The Jamf Pro binary logging filter has no event clause.
@@ -614,7 +606,8 @@ eventMessage CONTAINS[c] "Authentication failed") OR (subsystem ==
 
 **ATT&CK:** None
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (agent not installed)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (agent not
+installed)`
 
 ## CrowdStrike Falcon
 
@@ -633,15 +626,16 @@ OR eventMessage CONTAINS[c] "enabled" OR eventMessage CONTAINS[c] "disabled"))
 
 **Sources:**
 
-- Jamf Protect filter directory: `unified_log_filters/third_party/`
-  Commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`
+- Jamf Protect filter directory: `unified_log_filters/third_party/` Commit:
+  `999823472492eab1f82bee26d0f4d7be773ca8a3`
 - The local third_party filter set has no CrowdStrike predicate.
 - No named local source supplies a sensor-state message, category, or
 - messageType clause for com.crowdstrike.falcon.
 
 **ATT&CK:** None
 
-`Verification: syntax ok · 3d matches 0 · status syntax only (agent not installed)`
+`Verification: syntax ok · 3d matches 0 · status syntax only (agent not
+installed)`
 
 ## Stability
 
@@ -680,17 +674,17 @@ eventMessage CONTAINS[c] "gpu hang"
 |category|class|ATT&CK v20.1|status|
 |---|---|---|---|
 |authentication|security_event|T1078,T1110|observed|
-|privilege_escalation|security_event|T1548.003,T1548.004|syntax only (no relevant event template observed)|
+|privilege_escalation|security_event|T1548.003,T1548.004|syntax only|
 |remote_access|security_event|T1021.004,T1021.005|observed|
-|account_management|security_event|T1136.001,T1098,T1564.002|syntax only (no confirmed user/group change)|
+|account_management|security_event|T1136.001,T1098,T1564.002|syntax only|
 |login_items_persistence|security_event|T1547.015,T1543.001,T1543.004|observed|
 |gatekeeper|security_event|T1553.001|syntax only (signed assessment accepted)|
 |xprotect|security_event|T1204,T1685|observed|
 |tcc_privacy|security_event|T1548.006|observed|
 |mdm_profiles|security_event|T1072,T1685|observed|
 |application_firewall|security_event|T1686|observed|
-|network_config_changes|security_event|T1090|syntax only (no network configuration change)|
-|file_transfer_outbound|security_event|T1048,T1011|syntax only (no matching transfer)|
+|network_config_changes|security_event|T1090|syntax only|
+|file_transfer_outbound|security_event|T1048,T1011|syntax only|
 |log_tampering|security_event|T1685.006|observed|
 |system_extensions|security_event|T1547.006,T1685|observed|
 |volume_mounts|security_event|T1052.001,T1553.001|observed|
