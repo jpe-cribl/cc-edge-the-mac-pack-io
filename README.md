@@ -304,6 +304,9 @@ inputs:
 
 ## Installation
 
+See [Managed Mac permissions](docs/mdm/README.md) for service-identity checks,
+reference MDM profiles, and pilot rollback.
+
 1. Copy pack to Cribl Edge or install via API:
 
    ```bash
