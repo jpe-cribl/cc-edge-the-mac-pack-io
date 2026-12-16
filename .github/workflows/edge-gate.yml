@@ -1,0 +1,42 @@
+name: Edge gate
+
+on:
+  pull_request:
+    paths:
+      - default/**
+      - package.json
+      - scripts/edge-gate.sh
+      - .github/workflows/edge-gate.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: edge-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  edge-gate:
+    name: Edge gate (Cribl Edge 4.20.4, macOS)
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: jpe-cribl/.github
+          ref: v0
+          path: .gh-shared
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: Run the Edge gate
+        env:
+          CRIBL_VERSION: '4.20.4'
+          CRIBL_GATE_USER: admin
+          CRIBL_GATE_PASS: admin
+        run: bash scripts/edge-gate.sh
