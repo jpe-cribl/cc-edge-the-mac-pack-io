@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: read
     with:
-      ul_source: in_apple_unified_logs
+      ul_source: in_macos_ul_stability
       file_source: in_macos_crashreports_sys
       exec_source: macos-thermal
       file_seed_path: /Library/Logs/DiagnosticReports/edge-gate/edge-gate.ips
