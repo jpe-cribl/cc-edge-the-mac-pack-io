@@ -121,6 +121,33 @@ source attribution, and ATT&CK mappings.
 Network configuration changes and outbound file transfer remain deferred until
 their predicates have observed matches.
 
+### macOS log-file Sources
+
+These File Monitor Sources scan `/var/log` every 60 seconds at depth zero.
+Each watches one exact filename and starts at the end of existing files.
+If the log resides in a different directory, override its Search path.
+Confirm the file exists and the Edge service identity can read it.
+
+| Source ID | File |
+| --- | --- |
+| `in_macos_file_system_log` | `system.log` |
+| `in_macos_file_install_log` | `install.log` |
+| `in_macos_file_sudo_log` | `sudo.log` |
+| `in_macos_file_wifi_log` | `wifi.log` |
+
+Configure sudo to write the dedicated log before enabling the sudo Source.
+Enable the Wi-Fi Source only on hosts that write `wifi.log`.
+
+These Sources read existing files. They do not change logging settings or
+require the Unified Logging private-data profile.
+
+Account names and home-directory paths may be present in the original logs.
+To pseudonymize matching account values, set `vct_hash_salt` and enable the
+functions in the **Optional account pseudonymization** group. The functions
+ship disabled. Review raw payloads for other sensitive values before
+forwarding. The mask does not cover Wi-Fi network identifiers or arbitrary
+message text.
+
 ## Data Flow
 
 ```text
@@ -183,18 +210,25 @@ Use these fields in Splunk to alert on what Edge does flag:
 | `macos:perf:wired_memory` | `mac_perf` | Exec |
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `vct_index_health` (default `os`) | File |
+| `macos:system_log` | `vct_index_security` (default `macos_security`) | File |
+| `macos:install_log` | `vct_index_security` (default `macos_security`) | File |
+| `macos:sudo_log` | `vct_index_security` (default `macos_security`) | File |
+| `macos:wifi_log` | `vct_index_security` (default `macos_security`) | File |
 
 Security Unified Log Sources use `datatype: macos_unified_logs`. The matching
 Pipeline preserves the Unified Log fields and sets the sourcetype and security
 index. The `vct_index_security` variable defaults to `macos_security`. Use
 `vct_log_category` to distinguish log categories. Health
-Sources route separately through `macos_health`.
+Sources route separately through `macos_health`. The system, install, sudo,
+and Wi-Fi file Sources use `macos_syslog_files`. Its Pipeline selects the
+sourcetype by Source ID.
 
 Identity values pass through by default. Set a nonblank `vct_hash_salt` and
 enable **Hash account names** in the `macos_unified_logs` Pipeline to
 pseudonymize supported structured account fields, home paths, and account
-names in recognized authentication messages and explicit account labels. Preview your events before
-enabling forwarding. Review any other identity or endpoint fields separately.
+names in recognized authentication messages and explicit account labels. Preview
+your events before enabling forwarding. Review any other identity or
+endpoint fields separately.
 
 The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
 only because Exec commands stay literal. The disabled hash group can
