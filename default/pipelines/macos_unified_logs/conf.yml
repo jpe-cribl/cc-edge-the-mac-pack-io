@@ -71,6 +71,8 @@ functions:
           replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
         - matchRegex: /(authentication (?:failed|succeeded) for user\s+)([A-Za-z0-9_.@\\-]+)(?=[\s'",]|$)/gi
           replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: /(\b(?:user|username|account)[=:]\s*)([a-zA-Z0-9._-]+)(?=\s|[;,]|$)/gi
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
       fields:
         - eventMessage
         - _raw

@@ -96,6 +96,31 @@ remain deferred pending a real match.
 
 [apple-unified-logs]: https://docs.cribl.io/edge/sources-apple-unified-logs/
 
+### Device and network Unified Logs
+
+These Sources use the native Apple Unified Logs input on macOS. Events route to
+`macos:unified_log` in the index configured by `vct_index_security`.
+The pipeline keeps the original fields and adds routing fields.
+
+- `in_macos_ul_application_firewall` collects blocks, denies, and configuration
+  activity from Application Firewall logs. It matched 203 events over three days
+  and zero in 24 hours.
+- `in_macos_ul_volume_mounts` collects disk image mounts, unmounts, and detachments
+  from DiskImages2 logs. It matched 15 events over three days and six in 24 hours.
+- `in_macos_ul_mdm_profiles` collects configuration profile installation and
+  manual MDM removal from ManagedClient logs. It matched 80 events over three days
+  and 76 in 24 hours.
+
+These inputs have no File Monitor path to grant or probe. Enable a Source on a
+representative node and verify Live Data for the events you need. Apple can
+redact fields as `<private>`. The observation counts describe the recorded
+windows and do not predict throughput. See
+[the predicate corpus](docs/predicates/device-network.md) for conditions,
+source attribution, and ATT&CK mappings.
+
+Network configuration changes and outbound file transfer remain deferred until
+their predicates have observed matches.
+
 ## Data Flow
 
 ```text
@@ -168,7 +193,7 @@ Sources route separately through `macos_health`.
 Identity values pass through by default. Set a nonblank `vct_hash_salt` and
 enable **Hash account names** in the `macos_unified_logs` Pipeline to
 pseudonymize supported structured account fields, home paths, and account
-names in recognized authentication messages. Preview your events before
+names in recognized authentication messages and explicit account labels. Preview your events before
 enabling forwarding. Review any other identity or endpoint fields separately.
 
 The `vct_index_health` variable defaults to `os`. `vct_macmon_path` is reference
