@@ -37,6 +37,14 @@ Check log-tampering coverage against existing events. For exact conditions,
 evidence, and technique coverage, see the
 [system integrity predicates](predicates/system-integrity.md).
 
+## Device and network Unified Logs
+
+These Sources need access to Apple Unified Logs under the deployed service
+identity on a native macOS Edge Node. Enable the selected Source and check
+its Live Data. macOS can redact paths and account names as `<private>`. The
+[device and network predicates](predicates/device-network.md) document
+coverage and observation windows.
+
 [apple-unified-logs]: https://docs.cribl.io/edge/sources-apple-unified-logs/
 
 ## Apple Unified Logs (`in_apple_unified_logs`) — Native 4.18 Source

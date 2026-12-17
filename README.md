@@ -41,6 +41,19 @@ The [system integrity predicates](docs/predicates/system-integrity.md)
 record the exact filters, ATT&CK mappings, and observations. Gatekeeper and
 FileVault remain deferred until their predicates match observed events.
 
+### Device and network
+
+| Source | Collects |
+| --- | --- |
+| `in_macos_ul_application_firewall` | Firewall blocks, denies, and settings |
+| `in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
+| `in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
+
+The [device and network predicates](docs/predicates/device-network.md)
+record the exact filters, ATT&CK mappings, and observations. Network
+configuration changes and outbound file transfer remain deferred until their
+predicates match observed events.
+
 ### Health and diagnostics
 
 | Source | Collects |
@@ -63,9 +76,9 @@ Security Unified Logs use `macos_unified_logs` and the security index set by
 sourcetypes, index overrides, event fields, and Splunk anomaly searches.
 
 Identity values pass through by default. To pseudonymize supported account
-fields, paths, and authentication message patterns, set a nonblank
-`vct_hash_salt` and enable **Hash account names**. Check the output in preview
-before forwarding. Other identifying values can remain in the payload.
+fields, paths, and message patterns, set a nonblank `vct_hash_salt` and enable
+**Hash account names**. Check the output in preview before forwarding. Other
+identifying values can remain in the payload.
 
 ## Installation
 

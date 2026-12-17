@@ -383,3 +383,73 @@ inputs:
         value: "'security_event'"
       - name: vct_mitre_coverage
         value: "['T1685.006']"
+
+  in_macos_ul_application_firewall:
+    type: apple_unified_logs
+    description: Collects application firewall deny and configuration events.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    predicate: >-
+      (process == "socketfilterfw" AND subsystem ==
+      "com.apple.ALF.ApplicationFirewall" AND category == "fw" AND (eventMessage
+      CONTAINS[c] "blocked" OR eventMessage CONTAINS[c] "denied" OR eventMessage
+      CONTAINS[c] "Starting Application Firewall" OR eventMessage CONTAINS[c]
+      "Stopping Application Firewall")) OR (process == "socketfilterfw" AND
+      subsystem == "com.apple.ALF.ApplicationFirewall" AND category == "message" AND
+      eventMessage CONTAINS[c]
+      "Application firewall preferences saved successfully")
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'application_firewall'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1686']"
+  in_macos_ul_volume_mounts:
+    type: apple_unified_logs
+    description: Collects disk image mount, unmount, and detach events.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    predicate: >-
+      (process == "diskimagesiod" AND subsystem == "com.apple.DiskImages2" AND
+      category == "Default" AND (eventMessage CONTAINS
+      "Disk arbitration mount completed" OR eventMessage CONTAINS[c]
+      "Disk image unmounted" OR eventMessage CONTAINS[c] "Disk image detached"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'volume_mounts'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1052.001','T1553.001']"
+  in_macos_ul_mdm_profiles:
+    type: apple_unified_logs
+    description: Collects configuration profile installation and manual MDM removal events.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    predicate: >-
+      (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
+      "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
+      "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
+      CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
+      "Installing configuration profile" OR eventMessage CONTAINS[c]
+      "Profile installed"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'mdm_profiles'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1072','T1685']"
