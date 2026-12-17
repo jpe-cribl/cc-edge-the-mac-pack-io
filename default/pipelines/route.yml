@@ -24,6 +24,17 @@ routes:
     clones: []
     output: __group
     targetContext: group
+  - id: macos_syslog_files
+    name: macos_syslog_files
+    final: true
+    disabled: false
+    pipeline: macos_syslog_files
+    description: macOS system, install, sudo, and Wi-Fi file logs
+    enableOutputExpression: false
+    filter: "datatype=='macos_syslog_files'"
+    clones: []
+    output: __group
+    targetContext: group
   - id: default
     name: Default
     final: true

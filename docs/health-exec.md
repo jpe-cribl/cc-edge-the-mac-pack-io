@@ -32,6 +32,16 @@ See the [Source reference](SOURCES.md) for other macOS Sources.
 - **Why exec**: No native 4.18 Source exposes per-process energy / ANE power.
 - **Requires**: Root privileges
 
+### Power Metrics Events
+
+| Field | Type | Description |
+| ------- | ------ | ------------- |
+| top_processes | array | Top 10 by energy: `{name, pid, energy_impact}` |
+| thermal_pressure | string | States: Nominal, Moderate, Heavy, Trapping |
+| processor | object | CPU package power (mW), frequency per cluster |
+| gpu | object | GPU power (mW) |
+| ane_power | number | Apple Neural Engine power (mW) |
+
 ## Battery Health (`macos-power-battery`) — Exec Source
 
 - **Interval**: 60 seconds
@@ -44,6 +54,20 @@ See the [Source reference](SOURCES.md) for other macOS Sources.
 - **Why exec**: No native Source exposes battery cycle count / design capacity /
   IOKit `AppleSmartBattery` properties.
 - **Requires**: No special privileges
+
+### Battery Events
+
+| Field | Type | Description |
+| ------- | ------ | ------------- |
+| charge_percent | number | Current charge percentage |
+| power_source | string | `AC` or `Battery` |
+| charging_state | string | `charging`, `discharging`, `charged`, or `unknown` |
+| cycle_count | number | Battery charge cycle count |
+| max_capacity | number | Current maximum capacity (mAh) |
+| design_capacity | number | Original design capacity (mAh) |
+| battery_health_percent | number | `max_capacity / design_capacity × 100` |
+| temperature | number | Battery temperature (hundredths of °C) |
+| voltage | number | Battery voltage (mV) |
 
 ## Wired Memory (`macos-wired-memory`) — Exec Source
 

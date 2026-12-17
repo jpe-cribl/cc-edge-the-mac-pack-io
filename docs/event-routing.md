@@ -20,6 +20,10 @@ processed events over HTTP Event Collector. macmon also publishes
 | `macos:perf:wired_memory` | `mac_perf` | Exec |
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `vct_index_health` (default `os`) | File |
+| `macos:system_log` | `vct_index_security` | File |
+| `macos:install_log` | `vct_index_security` | File |
+| `macos:sudo_log` | `vct_index_security` | File |
+| `macos:wifi_log` | `vct_index_security` | File |
 
 Security Unified Log Sources use `datatype: macos_unified_logs`. The
 matching Pipeline preserves the Unified Log fields and sets the sourcetype
@@ -40,6 +44,18 @@ Apple Silicon Homebrew path. Override the command with the absolute path to
 your installation. The disabled hash group can
 pseudonymize the `/Users/<account>` source-path component for per-user crash
 reports. Set `vct_hash_salt` before enabling the group.
+
+## File log routing and privacy
+
+System, installer, sudo, and Wi-Fi Sources use `macos_syslog_files`. The
+Pipeline preserves the file payload, sets the security index, and selects
+the sourcetype by Source ID. See [File Monitor access](file-sources.md).
+
+To pseudonymize supported account fields and common home path, session,
+and sudo account formats, set a nonblank `vct_hash_salt` and enable
+**Optional account pseudonymization** in the `macos_syslog_files` Pipeline.
+The group ships disabled. Review the output before forwarding. Wi-Fi
+identifiers and other sensitive values can remain in the payload.
 
 ## Anomaly Detection
 
@@ -66,29 +82,9 @@ Use these fields in Splunk to alert on what Edge does flag:
 
 ## Fields
 
-### Power Metrics Events (`macos:perf:powermetrics`)
-
-| Field | Type | Description |
-| ------- | ------ | ------------- |
-| top_processes | array | Top 10 by energy: `{name, pid, energy_impact}` |
-| thermal_pressure | string | States: Nominal, Moderate, Heavy, Trapping |
-| processor | object | CPU package power (mW), frequency per cluster |
-| gpu | object | GPU power (mW) |
-| ane_power | number | Apple Neural Engine power (mW) |
-
-### Battery Events (`macos:power:battery`)
-
-| Field | Type | Description |
-| ------- | ------ | ------------- |
-| charge_percent | number | Current charge percentage |
-| power_source | string | `AC` or `Battery` |
-| charging_state | string | `charging`, `discharging`, `charged`, or `unknown` |
-| cycle_count | number | Battery charge cycle count |
-| max_capacity | number | Current maximum capacity (mAh) |
-| design_capacity | number | Original design capacity (mAh) |
-| battery_health_percent | number | `max_capacity / design_capacity × 100` |
-| temperature | number | Battery temperature (hundredths of °C) |
-| voltage | number | Battery voltage (mV) |
+See the health Exec Source reference for
+[power metrics fields](health-exec.md#power-metrics-events) and
+[battery fields](health-exec.md#battery-events).
 
 ### Native Source Events
 
