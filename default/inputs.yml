@@ -274,3 +274,112 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_health'"
+
+  in_macos_ul_login_items_persistence:
+    type: apple_unified_logs
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Records background and login item registration changes.
+    predicate: >-
+      (process == "backgroundtaskmanagementd" AND subsystem ==
+      "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
+      CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
+      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'login_items_persistence'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1547.015','T1543.001','T1543.004']"
+
+  in_macos_ul_xprotect:
+    type: apple_unified_logs
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Records detection and remediation activity from XProtect processes.
+    predicate: >-
+      (process BEGINSWITH "XProtect" AND (eventMessage CONTAINS[c] "detected" OR
+      eventMessage CONTAINS[c] "remediation"))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'xprotect'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1204','T1685']"
+
+  in_macos_ul_tcc_privacy:
+    type: apple_unified_logs
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Records TCC denials, access record updates, and resets.
+    predicate: >-
+      (process == "tccd" AND subsystem == "com.apple.TCC" AND ((eventMessage
+      CONTAINS "AUTHREQ_RESULT" AND eventMessage CONTAINS "authValue=0") OR
+      eventMessage CONTAINS[c] "Update Access Record")) OR (process == "tccutil" AND
+      eventMessage CONTAINS[c] "reset")
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'tcc_privacy'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1548.006']"
+
+  in_macos_ul_system_extensions:
+    type: apple_unified_logs
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Records system extension decisions and kernel extension load notifications.
+    predicate: >-
+      (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
+      eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS[c] "approval"
+      OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
+      "rejected")) OR (process == "kernelmanagerd" AND eventMessage CONTAINS
+      "Received kext load notification")
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'system_extensions'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1547.006','T1685']"
+
+  in_macos_ul_log_tampering:
+    type: apple_unified_logs
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Records log erase commands and selected logging configuration changes.
+    predicate: >-
+      (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
+      "erase" OR (eventMessage CONTAINS "config" AND (eventMessage CONTAINS "--mode"
+      OR eventMessage CONTAINS "--subsystem" OR eventMessage CONTAINS "--level" OR
+      eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset"))))
+    metadata:
+      - name: datatype
+        value: "'macos_unified_logs'"
+      - name: vct_log_category
+        value: "'log_tampering'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1685.006']"

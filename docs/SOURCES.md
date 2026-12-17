@@ -18,6 +18,27 @@ Authentication and remote access have distinct predicates and ATT&CK tags.
 See [Identity and access predicates](predicates/identity-access.md) for the
 exact filters, citations, and observations.
 
+## System integrity Unified Logs
+
+These Sources need a native macOS Edge Node with access to Unified Logs
+under the Edge service identity. Verify visibility under the target Mac's
+logging settings. macOS may redact values as `<private>`. See the
+[Cribl Apple Unified Logs Source guide][apple-unified-logs] for collection.
+
+| Category | Required access | Values macOS may redact |
+| --- | --- | --- |
+| Login items and persistence | Unified Logs | Accounts and paths |
+| XProtect | Unified Logs | Paths |
+| TCC privacy | Unified Logs | Accounts and client details |
+| System extensions | Unified Logs | Paths and extension details |
+| Log tampering | Unified Logs | Command arguments |
+
+Check log-tampering coverage against existing events. For exact conditions,
+evidence, and technique coverage, see the
+[system integrity predicates](predicates/system-integrity.md).
+
+[apple-unified-logs]: https://docs.cribl.io/edge/sources-apple-unified-logs/
+
 ## Apple Unified Logs (`in_apple_unified_logs`) — Native 4.18 Source
 
 - **Type**: `apple_unified_logs` (macOS Edge only)
