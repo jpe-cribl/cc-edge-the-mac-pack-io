@@ -14,6 +14,8 @@ This pack supersedes the archived `cc-edge-macos-system` and
 Every Source ships disabled. Enable only the Sources you need after checking
 access under the deployed Edge service identity. See the
 [Source reference](docs/SOURCES.md) for collection details and permissions.
+If you are reading an exported README, find these guides in the
+[public Mac Pack repository](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io).
 
 ### Identity and access
 
@@ -135,6 +137,14 @@ The v0.5.0 pack ID is `cc-edge-the-mac-pack-io`. The new pack installs under
 The [migration guide](docs/installation.md#migrate-an-existing-v050-installation)
 lists the Source IDs and rollback steps. To roll back, disable and remove the
 new pack, restore the previous deployment, and verify delivery again.
+
+## Managed Mac permissions
+
+Use the [Source permissions matrix](docs/permissions.md) to check access
+under the deployed Edge service identity. The
+[managed Mac guide](docs/mdm/README.md) describes pilot setup and rollback for
+the optional [PPPC reference](data/mdm/pppc.mobileconfig) and
+[SystemLogging reference](data/mdm/system-logging.mobileconfig).
 
 ## Sample Events
 
