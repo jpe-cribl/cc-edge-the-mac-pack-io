@@ -11,7 +11,7 @@ processed events over HTTP Event Collector. macmon also publishes
 
 | Sourcetype namespace | Index | Source type |
 | --- | --- | --- |
-| `macos:unified_log` | `vct_index_security` | Identity and access |
+| `macos:unified_log` | `vct_index_security` | Security Unified Logs |
 | `macos:unified_log` | `vct_index_health` (default `os`) | Health |
 | `macos:system:metrics` | `mac_perf` | Native (system_metrics) |
 | `macos:system:thermal` | `vct_index_health` (default `os`) | Exec |
@@ -21,11 +21,12 @@ processed events over HTTP Event Collector. macmon also publishes
 | `macos:perf:macmon` | `mac_perf` | Exec |
 | `macos:crashreport` | `vct_index_health` (default `os`) | File |
 
-Identity and access Sources use `datatype: macos_unified_logs`. The matching
-Pipeline preserves the Unified Log fields and sets the sourcetype and security
-index. The `vct_index_security` variable defaults to `macos_security`. Use
-`vct_log_category` to distinguish authentication from remote access. Health
-Sources route separately through `macos_health`.
+Security Unified Log Sources use `datatype: macos_unified_logs`. The
+matching Pipeline preserves the Unified Log fields and sets the sourcetype
+and security index. The `vct_index_security` variable defaults to
+`macos_security`. Use `vct_log_category` to filter identity and access or
+system integrity events by category. Health Sources route separately through
+`macos_health`.
 
 Identity values pass through by default. Set a nonblank `vct_hash_salt` and
 enable **Hash account names** in the `macos_unified_logs` Pipeline to

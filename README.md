@@ -27,6 +27,20 @@ telemetry coverage. The
 [identity and access predicates](docs/predicates/identity-access.md) record
 the exact filters, citations, and observations.
 
+### System integrity
+
+| Source | Collects |
+| --- | --- |
+| `in_macos_ul_login_items_persistence` | Login item changes |
+| `in_macos_ul_xprotect` | XProtect detections and remediation |
+| `in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
+| `in_macos_ul_system_extensions` | Extension decisions and loads |
+| `in_macos_ul_log_tampering` | Log erase and configuration events |
+
+The [system integrity predicates](docs/predicates/system-integrity.md)
+record the exact filters, ATT&CK mappings, and observations. Gatekeeper and
+FileVault remain deferred until their predicates match observed events.
+
 ### Health and diagnostics
 
 | Source | Collects |
@@ -43,7 +57,7 @@ the exact filters, citations, and observations.
 
 ## Routing and privacy
 
-Identity events use `macos_unified_logs` and the security index configured by
+Security Unified Logs use `macos_unified_logs` and the security index set by
 `vct_index_security` (default `macos_security`). Health events use
 `macos_health`. See [Routing and event fields](docs/event-routing.md) for
 sourcetypes, index overrides, event fields, and Splunk anomaly searches.
