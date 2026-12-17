@@ -19,7 +19,6 @@ processed events over HTTP Event Collector. macmon also publishes
 | `macos:perf:powermetrics` | `mac_perf` | Exec |
 | `macos:perf:wired_memory` | `mac_perf` | Exec |
 | `macos:perf:macmon` | `mac_perf` | Exec |
-| `macos:crashreport` | `vct_index_health` (default `os`) | File |
 | `macos:system_log` | `vct_index_security` | File |
 | `macos:install_log` | `vct_index_security` | File |
 | `macos:sudo_log` | `vct_index_security` | File |
@@ -47,11 +46,10 @@ authentication messages, and explicit account labels in `eventMessage` and
 before enabling forwarding. Review other identity and endpoint fields
 separately.
 
-The `vct_index_health` variable defaults to `os`. The macmon command uses the
-Apple Silicon Homebrew path. Override the command with the absolute path to
-your installation. The disabled hash group can
-pseudonymize the `/Users/<account>` source-path component for per-user crash
-reports. Set `vct_hash_salt` before enabling the group.
+The `vct_index_health` variable defaults to `os`. To pseudonymize supported
+account fields and home paths in stability events, set a nonblank
+`vct_hash_salt` and enable **Hash health account identifiers** in the
+`macos_health` Pipeline. The group ships disabled.
 
 ## File log routing and privacy
 

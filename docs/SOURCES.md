@@ -8,8 +8,6 @@ indexes, masking, and anomaly fields.
   metrics, wired memory, and macmon.
 - [File Monitor Sources](file-sources.md) list access for system, installer,
   sudo, Wi-Fi, and vendor agent logs.
-- [Crash Report Sources](crash-reports.md) explains File Monitor paths, access,
-  report breaking, and timestamp behavior.
 
 ## Identity and access Unified Logs
 
@@ -49,42 +47,22 @@ coverage and observation windows.
 
 [apple-unified-logs]: https://docs.cribl.io/edge/sources-apple-unified-logs/
 
-## Apple Unified Logs (`in_apple_unified_logs`) — Native 4.18 Source
+## Stability Unified Logs (`in_macos_ul_stability`)
 
-- **Type**: `apple_unified_logs` (macOS Edge only)
-- **Polling**: 5 second internal poll (Cribl-managed)
-- **Predicate**: narrowed (v0.4.0) to the panic/thermal/jetsam signal path —
-  kernel jetsam/memorystatus/panic/thermal/IOGPU/AGX events, DumpPanic,
-  ReportCrash, thermalmonitord, and the WindowServer
-  watchdog-timeout/GPU-restart strings. The prior broad `subsystem BEGINSWITH
-  "com.apple"` predicate ran 1.33M events/day (dominated by
-  runningboardd/WallpaperAgent noise) and buried the one line that mattered;
-  this predicate measures 63k/day, a 21x reduction, while still catching it.
-  Full expression in [`default/inputs.yml`](../default/inputs.yml).
-- **Read mode**: no `readMode` key is set. `lastEntry` is **not** a valid enum
-  value (validator only accepts `oldest`/`newest`) — it silently rejected this
-  input on every restart and it had never run once. Do not set it; the default
-  (`newest`) is correct.
-- **Sourcetype** (assigned in pipeline): `macos:unified_log`
-- **Index**: `vct_index_health` (default: `os`)
-- **Replaces**: v0.2 exec sources `macos-windowserver-health` and
-  `macos-jetsam-events`. Filtering for those specific signals now lives in
-  Stream pipelines.
-- **`memory pressure` is deliberately unscoped**, unlike the other clauses in
-  its group — see the comment in [`default/inputs.yml`](../default/inputs.yml) for
-  the measurement that found the kernel-scoped form matches zero events, versus
-  73–93 unscoped over the same window.
-- **Known unverified clause**: `GPU restart` / `gpu hang` have no confirmed
-  macOS emitter — kept on a rare-vs-invented judgment call, not evidence.
-- **Known gap**: `low swap` is kernel-scoped by assumption only, the same
-  assumption already found wrong for `memory pressure`; unverified because no
-  observed window has had a nonzero swap rate.
-- **Known gap, deliberate**: `Metal` and `SkyLight` are not in the predicate —
-  they would add roughly 26% volume from routine compositor chatter, and the
-  compositor-starvation signal that matters is already caught by `DumpPanic` and
-  `userspace watchdog timeout`.
+- **Type**: `apple_unified_logs` on native macOS Edge.
+- **Read mode**: `newest`. The deployed Edge service identity must have access
+  to Apple Unified Logs. macOS may redact private values.
+- **Predicate**: Selects stability events, including kernel panic, jetsam,
+  memory and thermal pressure, watchdog messages, and events from
+  `DumpPanic`, `ReportCrash`, and `thermalmonitord`. The memory-pressure
+  clause spans all processes. See the
+  [stability predicate and observed matches](predicates/health.md#stability).
+  The recorded validation covers the combined predicate. Individual
+  low-swap and GPU clauses need representative events to verify coverage.
+- **Sourcetype**: `macos:unified_log` in the index configured by
+  `vct_index_health` (default `os`).
 
-## System Metrics (`in_system_metrics`) — Native 4.18 Source
+## Host and process metrics (`in_macos_system_metrics`)
 
 - **Type**: `system_metrics` (Linux + macOS Edge)
 - **Polling**: 60 seconds

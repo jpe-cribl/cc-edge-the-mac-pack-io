@@ -1,6 +1,10 @@
 output: default
 streamtags: []
-groups: {}
+groups:
+  hashHealthIdentity:
+    name: Hash health account identifiers
+    description: Enable after configuring a nonblank vct_hash_salt.
+    disabled: true
 asyncFuncTimeout: 1000
 description: >-
   Stamps Splunk-canonical fields (index, sourcetype, host) on every event,
@@ -27,7 +31,10 @@ functions:
         # these names canonical for the downstream Splunk TA props stanzas.
         - name: sourcetype
           value: >-
-            ({'in_apple_unified_logs':'macos:unified_log','in_system_metrics':'macos:system:metrics','macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics','macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory','macmon':'macos:perf:macmon','in_macos_crashreports_sys':'macos:crashreport','in_macos_crashreports_user':'macos:crashreport'})[__inputId.split('.').pop()]
+            ({'in_macos_ul_stability':'macos:unified_log','in_macos_system_metrics':'macos:system:metrics',
+            'macos-thermal':'macos:system:thermal','macos-power-metrics':'macos:perf:powermetrics',
+            'macos-power-battery':'macos:power:battery','macos-wired-memory':'macos:perf:wired_memory',
+            'macmon':'macos:perf:macmon'})[__inputId.split('.').pop()]
         - name: host
           value: "host || C.os.hostname()"
   - id: eval
@@ -39,26 +46,6 @@ functions:
         # Perf/metric sourcetypes route to mac_perf; other telemetry stays in os.
         - name: index
           value: "['macos:system:metrics', 'macos:perf:powermetrics', 'macos:perf:wired_memory', 'macos:perf:macmon'].includes(sourcetype) ? 'mac_perf' : C.vars.vct_index_health"
-  - id: eval
-    description: Marks crash reports whose raw content contains a parseable report timestamp.
-    filter: "sourcetype === 'macos:crashreport'"
-    disabled: false
-    conf:
-      add:
-        # A claim about the bytes in front of the pipeline, not about
-        # provenance: true when the event's raw content itself carries a
-        # report timestamp the breaker could parse (the quoted-timestamp
-        # JSON header for .ips/.panic/.diag, or the Date/Time: line for
-        # .spin); false for .shutdownStall, a binary spindump report with no
-        # timestamp anywhere in the breaker's scan window, whose _time always
-        # falls back to break/arrival time. Deliberately never sets _time —
-        # this is one input to what the breaker already decided, not a
-        # second writer of it. false is not "missing"; it says arrival time
-        # was used, which is a stronger, more useful signal than a marker
-        # that only ever appears on the failure case.
-        - name: crash_time_in_band
-          value: >-
-            /^(?:\{[^\n]{0,119}"timestamp":"|Date\/Time:)/.test(_raw)
   - id: eval
     description: Calculates battery health percentage when design capacity is valid.
     filter: "sourcetype === 'macos:power:battery'"
@@ -175,23 +162,36 @@ functions:
             ? 'battery_health_degraded' : (sourcetype === 'macos:perf:powermetrics' && thermal != null
             && thermal.thermal_pressure !== undefined && thermal.thermal_pressure !== 'Nominal')
             ? 'thermal_pressure_elevated' : undefined
-  - id: comment
-    filter: "true"
-    disabled: true
-    conf:
-      comment: >-
-        Optional: hash the account component of the source path for per-user crash
-        reports. Set vct_hash_salt before enabling this group.
-    description: Explains the disabled account-path pseudonymization group.
-    groupId: uH4sh9
   - id: mask
-    filter: "__inputId.split('.').pop() === 'in_macos_crashreports_user' && C.vars.vct_hash_salt"
-    disabled: true
+    description: Hashes account components embedded in macOS home directory paths.
+    filter: >-
+      sourcetype === 'macos:unified_log'
+      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
+    disabled: false
+    groupId: hashHealthIdentity
     conf:
       rules:
-        - matchRegex: /\/Users\/([^/]+)/
+        - matchRegex: /\/Users\/(?!Shared(?:\/|["'\s]|$))([A-Za-z0-9._-]+)(?=\/|["'\s]|$)/g
           replaceExpr: "'/Users/' + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
       fields:
         - source
-    description: Replaces the per-user crash-report path account component with a salted SHA-256 value.
-    groupId: uH4sh9
+        - eventMessage
+        - _raw
+        - processImagePath
+        - senderImagePath
+  - id: mask
+    description: Hashes explicit account fields in stability events.
+    filter: >-
+      sourcetype === 'macos:unified_log'
+      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
+    disabled: false
+    groupId: hashHealthIdentity
+    conf:
+      rules:
+        - matchRegex: /^([A-Za-z0-9._-]+)$/
+          replaceExpr: "C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - user
+        - username
+        - userName
+        - accountName

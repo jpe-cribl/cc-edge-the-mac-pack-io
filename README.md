@@ -87,15 +87,16 @@ filters and verification status.
 
 | Source | Collects |
 | --- | --- |
-| `in_apple_unified_logs` | Stability, panic, and related Unified Log events |
-| `in_system_metrics` | Host and process metrics |
+| `in_macos_ul_stability` | Stability, panic, and related Unified Log events |
+| `in_macos_system_metrics` | Host and process metrics |
 | `macos-thermal` | Thermal, performance, and CPU power warnings |
 | `macos-power-metrics` | Processor power and energy impact |
 | `macos-power-battery` | Battery charge, capacity, and cycle count |
 | `macos-wired-memory` | Wired memory and its ceiling |
 | `macmon` | Apple Silicon power, temperature, and memory metrics |
-| `in_macos_crashreports_sys` | System diagnostic report files |
-| `in_macos_crashreports_user` | Per-user diagnostic report files |
+
+See the [stability predicate](docs/predicates/health.md#stability) for the
+exact filter and recorded evidence.
 
 ## Routing and privacy
 
@@ -114,7 +115,7 @@ Log files use the `macos_syslog_files` pipeline and its
 
 ## Installation
 
-Follow the [installation guide](docs/installation.md) for import commands
+Follow the [installation guide](docs/installation.md) for import steps
 and Source overrides. Commit and deploy the configuration after selecting
 the Sources you want to collect.
 
