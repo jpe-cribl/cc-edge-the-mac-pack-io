@@ -66,6 +66,23 @@ predicates match observed events.
 The [File Monitor guide](docs/file-sources.md) lists paths, filename
 allowlists, intervals, and prerequisites.
 
+### Vendor log files
+
+| Source | Collects |
+| --- | --- |
+| `in_macos_file_jamf_pro` | Jamf Pro and Jamf Protect client logs |
+| `in_macos_file_intune` | Intune management daemon logs |
+| `in_macos_file_defender` | Defender for Endpoint diagnostic logs |
+| `in_macos_file_munki` | Munki update and installation logs |
+| `in_macos_file_osquery` | osquery result and snapshot JSON |
+| `in_macos_file_santa` | Santa event logs |
+| `in_macos_file_okta_device_access` | Okta Device Access system log |
+
+See [vendor log paths and prerequisites](docs/file-sources.md#vendor-log-files).
+Jamf and CrowdStrike Unified Log Sources remain deferred pending matching
+events. The [vendor predicates](docs/predicates/vendor-agents.md) record the
+filters and verification status.
+
 ### Health and diagnostics
 
 | Source | Collects |
@@ -131,8 +148,14 @@ evidence is available.
 | --- | --- | --- |
 | `macmon.json` | Existing sample. Capture source unknown. | Unchanged. |
 | `pmset-thermal.json` | [Recorded `pmset -g therm` output][thermal-capture] | One event per line plus `__inputId` and `datatype`. |
+| `osquery-results.json` | [Splunk macOS capture][osquery-capture] | Field projection. |
 
 [thermal-capture]: https://github.com/steipete/CodexBar/issues/4208
+[osquery-capture]: https://github.com/splunk/attack_data/blob/1ab5319331778dda9070637eb5221225dfec853b/datasets/attack_techniques/T1136/osquery_account_creation/osquery.log
+
+The first osquery record is projected to its event name, action, epoch,
+event type, and platform-binary flag. The pack adds preview metadata and
+includes the source's [Apache 2.0 license](data/licenses/splunk-attack-data.txt).
 
 The synthetic regression cases under `tests/fixtures/` exercise pipeline
 behavior and stay outside the Sample Events catalog.

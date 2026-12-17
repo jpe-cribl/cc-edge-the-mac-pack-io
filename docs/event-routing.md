@@ -24,6 +24,14 @@ processed events over HTTP Event Collector. macmon also publishes
 | `macos:install_log` | `vct_index_security` | File |
 | `macos:sudo_log` | `vct_index_security` | File |
 | `macos:wifi_log` | `vct_index_security` | File |
+| `jamf:pro:log` | `vct_index_security` | File |
+| `microsoft:intune:log` | `vct_index_security` | File |
+| `microsoft:defender:log` | `vct_index_security` | File |
+| `munki:log` | `vct_index_security` | File |
+| `osquery:results` | `vct_index_security` | File |
+| `osquery:snapshots` | `vct_index_security` | File |
+| `santa:log` | `vct_index_security` | File |
+| `okta:device_access:log` | `vct_index_security` | File |
 
 Security Unified Log Sources use `datatype: macos_unified_logs`. The
 matching Pipeline preserves the Unified Log fields and sets the sourcetype
@@ -56,6 +64,13 @@ and sudo account formats, set a nonblank `vct_hash_salt` and enable
 **Optional account pseudonymization** in the `macos_syslog_files` Pipeline.
 The group ships disabled. Review the output before forwarding. Wi-Fi
 identifiers and other sensitive values can remain in the payload.
+
+Vendor text logs use `macos_agent_text_files` and select a sourcetype by
+Source ID. The `macos_json_files` Pipeline identifies osquery results and
+snapshots by filename. Both preserve the raw record by default. Set a
+nonblank `vct_hash_salt` and enable **Hash accounts** in the relevant
+Pipeline to pseudonymize supported account keys and home paths in `_raw`.
+See [vendor log files](file-sources.md#vendor-log-files) for collection.
 
 ## Anomaly Detection
 
