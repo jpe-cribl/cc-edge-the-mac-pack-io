@@ -24,15 +24,16 @@ processed events over HTTP Event Collector. macmon also publishes
 Security Unified Log Sources use `datatype: macos_unified_logs`. The
 matching Pipeline preserves the Unified Log fields and sets the sourcetype
 and security index. The `vct_index_security` variable defaults to
-`macos_security`. Use `vct_log_category` to filter identity and access or
-system integrity events by category. Health Sources route separately through
-`macos_health`.
+`macos_security`. Use `vct_log_category` to filter security events by category.
+Health Sources route separately through `macos_health`.
 
 Identity values pass through by default. Set a nonblank `vct_hash_salt` and
 enable **Hash account names** in the `macos_unified_logs` Pipeline to
-pseudonymize supported structured account fields, home paths, and account
-names in recognized authentication messages. Preview your events before
-enabling forwarding. Review any other identity or endpoint fields separately.
+pseudonymize supported structured account fields, home paths, recognized
+authentication messages, and explicit account labels in `eventMessage` and
+`_raw` such as `user=`, `username:`, and `account=`. Preview your events
+before enabling forwarding. Review other identity and endpoint fields
+separately.
 
 The `vct_index_health` variable defaults to `os`. The macmon command uses the
 Apple Silicon Homebrew path. Override the command with the absolute path to
