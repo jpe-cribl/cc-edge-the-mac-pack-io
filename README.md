@@ -148,8 +148,14 @@ evidence is available.
 | --- | --- | --- |
 | `macmon.json` | Existing sample. Capture source unknown. | Unchanged. |
 | `pmset-thermal.json` | [Recorded `pmset -g therm` output][thermal-capture] | One event per line plus `__inputId` and `datatype`. |
+| `osquery-results.json` | [Splunk macOS capture][osquery-capture] | Field projection. |
 
 [thermal-capture]: https://github.com/steipete/CodexBar/issues/4208
+[osquery-capture]: https://github.com/splunk/attack_data/blob/1ab5319331778dda9070637eb5221225dfec853b/datasets/attack_techniques/T1136/osquery_account_creation/osquery.log
+
+The first osquery record is projected to its event name, action, epoch,
+event type, and platform-binary flag. The pack adds preview metadata and
+includes the source's [Apache 2.0 license](data/licenses/splunk-attack-data.txt).
 
 The synthetic regression cases under `tests/fixtures/` exercise pipeline
 behavior and stay outside the Sample Events catalog.
