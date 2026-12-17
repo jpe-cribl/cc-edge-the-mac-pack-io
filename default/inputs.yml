@@ -251,6 +251,100 @@ inputs:
       - name: datatype
         value: "'macos_health'"
 
+  in_macos_file_system_log:
+    type: file
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Collects new messages from the macOS system log.
+    mode: manual
+    interval: 10
+    path: /private/var/log
+    depth: 0
+    filenames:
+      - "*/system.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_syslog_files'"
+      - name: vct_log_category
+        value: "'system_log'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1543.001', 'T1543.004']"
+
+  in_macos_file_install_log:
+    type: file
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Collects new installer and software update messages.
+    mode: manual
+    interval: 60
+    path: /var/log
+    depth: 0
+    filenames:
+      - "*/install.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_syslog_files'"
+      - name: vct_log_category
+        value: "'install_log'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1204.002']"
+
+  in_macos_file_sudo_log:
+    type: file
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Collects new sudo records when the host uses a dedicated sudo log.
+    mode: manual
+    interval: 60
+    path: /var/log
+    depth: 0
+    filenames:
+      - "*/sudo.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_syslog_files'"
+      - name: vct_log_category
+        value: "'sudo_log'"
+      - name: vct_log_class
+        value: "'security_event'"
+      - name: vct_mitre_coverage
+        value: "['T1548.003']"
+
+  in_macos_file_wifi_log:
+    type: file
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    description: Collects new macOS Wi-Fi diagnostic messages on hosts that write wifi.log.
+    mode: manual
+    interval: 60
+    path: /var/log
+    depth: 0
+    filenames:
+      - "*/wifi.log"
+    tailOnly: true
+    metadata:
+      - name: datatype
+        value: "'macos_syslog_files'"
+      - name: vct_log_category
+        value: "'wifi_log'"
+      - name: vct_log_class
+        value: "'agent_operational'"
+
   in_macos_crashreports_user:
     type: file
     disabled: true

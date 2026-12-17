@@ -54,6 +54,18 @@ record the exact filters, ATT&CK mappings, and observations. Network
 configuration changes and outbound file transfer remain deferred until their
 predicates match observed events.
 
+### System and installation log files
+
+| Source | Collects |
+| --- | --- |
+| `in_macos_file_system_log` | macOS system log messages |
+| `in_macos_file_install_log` | Installer and software update messages |
+| `in_macos_file_sudo_log` | Dedicated sudo audit log |
+| `in_macos_file_wifi_log` | Wi-Fi diagnostic log on hosts that write it |
+
+The [File Monitor guide](docs/file-sources.md) lists paths, filename
+allowlists, intervals, and prerequisites.
+
 ### Health and diagnostics
 
 | Source | Collects |
@@ -79,6 +91,9 @@ Identity values pass through by default. To pseudonymize supported account
 fields, paths, and message patterns, set a nonblank `vct_hash_salt` and enable
 **Hash account names**. Check the output in preview before forwarding. Other
 identifying values can remain in the payload.
+
+Log files use the `macos_syslog_files` pipeline and its
+[optional account masking](docs/event-routing.md#file-log-routing-and-privacy).
 
 ## Installation
 

@@ -1,0 +1,80 @@
+output: default
+streamtags: []
+groups:
+  account-hash:
+    name: Optional account pseudonymization
+    description: Set vct_hash_salt before enabling these functions.
+    disabled: true
+asyncFuncTimeout: 1000
+description: Adds per-file sourcetypes and the macOS security index to system, install, sudo, and Wi-Fi logs.
+functions:
+  - id: comment
+    filter: "true"
+    disabled: false
+    description: Describes log-file processing.
+    conf:
+      comment: >-
+        Preserve file log payloads and classify them by Source ID. Optional
+        hashing covers account fields and known username formats.
+  - id: eval
+    filter: "true"
+    disabled: false
+    description: Assigns the configured security index, Source-specific sourcetype, and host.
+    conf:
+      add:
+        - name: index
+          value: C.vars.vct_index_security
+        - name: sourcetype
+          value: >-
+            ({'in_macos_file_system_log':'macos:system_log','in_macos_file_install_log':'macos:install_log',
+            'in_macos_file_sudo_log':'macos:sudo_log','in_macos_file_wifi_log':'macos:wifi_log'})
+            [(typeof __inputId === 'string' ? __inputId : '').split('.').pop()]
+        - name: host
+          value: "host || C.os.hostname()"
+  - id: mask
+    groupId: account-hash
+    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
+    disabled: false
+    description: Hashes nonempty structured account names while preserving private placeholders.
+    conf:
+      rules:
+        - matchRegex: '/^([^\s<>]+)$/'
+          replaceExpr: "C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - user
+        - username
+        - target_user
+        - run_as_user
+  - id: mask
+    groupId: account-hash
+    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
+    disabled: false
+    description: Hashes accounts in home paths, session messages, and common sudo account fields.
+    conf:
+      rules:
+        - matchRegex: '/(\/Users\/)([^\/\s<>]+)(?=\/|\s|$)/g'
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: '/(\b(?:USER|LOGNAME)=)([^\s;<>]+)/g'
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: '/(\bsession (?:opened|closed) for (?:user )?)([^\s:;<>]+)/g'
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: '/((?:^|\s)sudo(?:\[\d+\])?:\s*)([^\s:<>]+)(?=\s*:)/g'
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+      fields:
+        - _raw
+        - eventMessage
+        - source
+  - id: mask
+    groupId: account-hash
+    filter: >-
+      sourcetype === 'macos:sudo_log' && typeof C.vars.vct_hash_salt === 'string'
+      && C.vars.vct_hash_salt.trim().length > 0
+    disabled: false
+    description: Hashes the actor in sudo records written with the dedicated logfile format.
+    conf:
+      rules:
+        - matchRegex: '/(^[A-Z][a-z]{2} +\d{1,2} \d{2}:\d{2}:\d{2}(?: \d{4})? +: +)([^\s:<>]+)(?=\s*:)/'
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+      fields:
+        - _raw
+        - eventMessage
