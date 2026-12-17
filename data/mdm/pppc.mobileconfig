@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadIdentifier</key>
+    <string>com.example.mac-pack.reference.pppc</string>
+    <key>PayloadUUID</key>
+    <string>D704B478-6D38-4A5E-97F8-E4ABC0F8E781</string>
+    <key>PayloadDisplayName</key>
+    <string>Cribl Edge PPPC Reference - Replace Placeholders</string>
+    <key>PayloadDescription</key>
+    <string>Reference only. Verify the need for all-files access and replace the binary path and code signing requirement before importing.</string>
+    <key>PayloadScope</key>
+    <string>System</string>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.TCC.configuration-profile-policy</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.example.mac-pack.reference.pppc.edge</string>
+            <key>PayloadUUID</key>
+            <string>0F87F89C-9CB0-4BB4-B337-C0C391BC00E8</string>
+            <key>PayloadDisplayName</key>
+            <string>Cribl Edge File Access Reference</string>
+            <key>Services</key>
+            <dict>
+                <key>SystemPolicyAllFiles</key>
+                <array>
+                    <dict>
+                        <key>IdentifierType</key>
+                        <string>path</string>
+                        <key>Identifier</key>
+                        <string>/path/to/replace-before-import/cribl</string>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.example.replace-before-import" and anchor apple generic</string>
+                        <key>Authorization</key>
+                        <string>Allow</string>
+                    </dict>
+                </array>
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>
