@@ -7,7 +7,7 @@ indexes, masking, and anomaly fields.
 - [Health Exec Sources](health-exec.md) cover thermal status, power and battery
   metrics, wired memory, and macmon.
 - [File Monitor Sources](file-sources.md) list access for system, installer,
-  sudo, and Wi-Fi logs.
+  sudo, Wi-Fi, and vendor agent logs.
 - [Crash Report Sources](crash-reports.md) explains File Monitor paths, access,
   report breaking, and timestamp behavior.
 

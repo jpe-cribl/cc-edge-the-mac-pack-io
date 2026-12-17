@@ -66,6 +66,23 @@ predicates match observed events.
 The [File Monitor guide](docs/file-sources.md) lists paths, filename
 allowlists, intervals, and prerequisites.
 
+### Vendor log files
+
+| Source | Collects |
+| --- | --- |
+| `in_macos_file_jamf_pro` | Jamf Pro and Jamf Protect client logs |
+| `in_macos_file_intune` | Intune management daemon logs |
+| `in_macos_file_defender` | Defender for Endpoint diagnostic logs |
+| `in_macos_file_munki` | Munki update and installation logs |
+| `in_macos_file_osquery` | osquery result and snapshot JSON |
+| `in_macos_file_santa` | Santa event logs |
+| `in_macos_file_okta_device_access` | Okta Device Access system log |
+
+See [vendor log paths and prerequisites](docs/file-sources.md#vendor-log-files).
+Jamf and CrowdStrike Unified Log Sources remain deferred pending matching
+events. The [vendor predicates](docs/predicates/vendor-agents.md) record the
+filters and verification status.
+
 ### Health and diagnostics
 
 | Source | Collects |
