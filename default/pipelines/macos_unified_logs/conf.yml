@@ -1,0 +1,76 @@
+output: default
+streamtags: []
+groups:
+  vctIdentityHash:
+    name: Hash account names
+    description: Pseudonymizes supported structured and embedded account values.
+    disabled: true
+asyncFuncTimeout: 1000
+description: Assigns security output metadata to macOS Unified Log events.
+functions:
+  - id: comment
+    description: Summarizes the Unified Log processing and opt-in identity masking.
+    filter: "true"
+    disabled: false
+    conf:
+      comment: >-
+        Preserves Apple Unified Log fields and assigns the security index and
+        sourcetype. Optional account masking requires a nonblank pack salt.
+  - id: eval
+    description: Assigns the shared Unified Log sourcetype and security index.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: sourcetype
+          value: "'macos:unified_log'"
+        - name: index
+          value: C.vars.vct_index_security
+        - name: host
+          value: host || C.os.hostname()
+  - id: mask
+    description: Pseudonymizes known structured account fields when enabled.
+    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
+    disabled: false
+    groupId: vctIdentityHash
+    conf:
+      rules:
+        - matchRegex: /^((?!\s*<private>\s*$)\s*\S[^\r\n]*)$/
+          replaceExpr: "C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
+      fields:
+        - username
+        - user
+        - account
+        - accountName
+  - id: mask
+    description: Pseudonymizes account names in macOS home paths when enabled.
+    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
+    disabled: false
+    groupId: vctIdentityHash
+    conf:
+      rules:
+        - matchRegex: /(\/Users\/)([A-Za-z0-9_.@\\-]+)(?=\/|[\s'",]|$)/g
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+      fields:
+        - processImagePath
+        - senderImagePath
+        - source
+        - eventMessage
+        - _raw
+  - id: mask
+    description: Pseudonymizes account names in supported Unified Log message formats when enabled.
+    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
+    disabled: false
+    groupId: vctIdentityHash
+    conf:
+      rules:
+        - matchRegex: >-
+            /((?:Accepted (?:publickey|password) for|Failed password for(?: invalid user)?|Invalid user)\s+)([A-Za-z0-9_.@\\-]+)(?=\s+from\b|$)/g
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: /(Local auth success, allowing login for user\s+)([A-Za-z0-9_.@\\-]+)(?=[\s'",]|$)/g
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+        - matchRegex: /(authentication (?:failed|succeeded) for user\s+)([A-Za-z0-9_.@\\-]+)(?=[\s'",]|$)/gi
+          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
+      fields:
+        - eventMessage
+        - _raw
