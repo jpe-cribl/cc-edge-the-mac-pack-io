@@ -58,9 +58,8 @@ the affected Sources.
    identity. Enable the intended Source and verify a matching new event in
    Edge Live Data. A read from an administrator's shell leaves the Edge
    process's privacy access unverified.
-3. Check representative Unified Log, File Monitor, and Exec events. Confirm
-   Source attribution, destination delivery, and any enabled masking on the
-   pilot before expanding rollout.
+3. Check representative Unified Log and File Monitor events. Confirm Source
+   attribution and destination delivery on the pilot before expanding rollout.
 4. Record unavailable products, paths, and event types as unverified. Repeat
    the checks after an Edge binary or macOS upgrade.
 5. To roll back, disable the affected Sources first. Remove the pilot

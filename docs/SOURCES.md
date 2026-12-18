@@ -2,7 +2,7 @@
 
 See the [pack overview](../README.md) for the full Source list and install
 guidance. The [routing and event fields guide](event-routing.md) describes
-indexes, masking, and anomaly fields.
+indexes and anomaly fields.
 Use the [Source permissions matrix](permissions.md) to check prerequisites
 under the deployed Edge service identity.
 

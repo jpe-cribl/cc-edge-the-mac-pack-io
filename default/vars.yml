@@ -8,8 +8,3 @@ vct_index_health:
   description: General health index; specialized performance Sources continue to use mac_perf.
   type: string
   value: "'os'"
-vct_hash_salt:
-  lib: custom
-  description: set before enabling a hash group
-  type: string
-  value: "''"
