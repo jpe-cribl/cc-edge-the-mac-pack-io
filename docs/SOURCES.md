@@ -6,8 +6,6 @@ indexes, masking, and anomaly fields.
 Use the [Source permissions matrix](permissions.md) to check prerequisites
 under the deployed Edge service identity.
 
-- [Health Exec Sources](health-exec.md) cover thermal status, power and battery
-  metrics, wired memory, and macmon.
 - [File Monitor Sources](file-sources.md) list access for system, installer,
   sudo, Wi-Fi, and vendor agent logs.
 

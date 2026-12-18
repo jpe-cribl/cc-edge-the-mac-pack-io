@@ -163,19 +163,6 @@ jobs:
           'any(.[]; .__inputId == $id and ($marker == "" or .edge_gate == $marker
           or (._raw | strings | contains($marker))))'
 
-      - name: Enable the Exec Source
-        shell: bash
-        env:
-          EDGE_SOURCE: macos-thermal
-        run: *enable-source
-
-      - name: Verify a live Exec event
-        shell: bash
-        env:
-          EDGE_INPUT_ID: exec:${{ env.EDGE_PACK_ID }}.macos-thermal
-          EDGE_CAPTURE_SECONDS: '150'
-        run: *verify-capture
-
       - name: Prepare the File Monitor log
         run: sudo -n touch /private/var/log/system.log
 
