@@ -1,10 +1,6 @@
 output: default
 streamtags: []
-groups:
-  hash_accounts:
-    name: Hash accounts
-    description: Optional salted account hashing.
-    disabled: true
+groups: {}
 asyncFuncTimeout: 1000
 description: Normalizes routing fields for local vendor agent logs.
 functions:
@@ -15,15 +11,13 @@ functions:
     conf:
       comment: Preserves vendor text while assigning a sourcetype from the File Source ID.
   - id: eval
-    description: Assigns the security index, original host, and file sourcetype.
+    description: Assigns the security index and file sourcetype.
     filter: "true"
     disabled: false
     conf:
       add:
         - name: index
           value: "C.vars.vct_index_security"
-        - name: host
-          value: "host || C.os.hostname()"
         - name: sourcetype
           value: >-
             typeof __inputId === 'string' ? ({
@@ -34,25 +28,3 @@ functions:
               in_macos_file_santa: 'santa:log',
               in_macos_file_okta_device_access: 'okta:device_access:log'
             })[__inputId.split('.').pop().replace(/^file:/, '')] : undefined
-  - id: comment
-    description: Describes optional account masking.
-    filter: "true"
-    disabled: false
-    groupId: hash_accounts
-    conf:
-      comment: >-
-        Set a nonblank vct_hash_salt before enabling this group.
-        Confirm the account values expected in your logs are covered.
-  - id: mask
-    description: Hashes supported account values in the raw record.
-    filter: "typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0"
-    disabled: false
-    groupId: hash_accounts
-    conf:
-      rules:
-        - matchRegex: /(\b(?:user(?:name)?|account|upn)\s*[:=]\s*["']?)([^"\s',;|<>]+)/gi
-          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
-        - matchRegex: /(\/Users\/)([^\/\s"'|<>]+)/g
-          replaceExpr: "g1 + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g2)"
-      fields:
-        - _raw

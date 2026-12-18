@@ -1,23 +1,15 @@
 output: default
 streamtags: []
-groups:
-  hashHealthIdentity:
-    name: Hash health account identifiers
-    description: Enable after configuring a nonblank vct_hash_salt.
-    disabled: true
+groups: {}
 asyncFuncTimeout: 1000
-description: >-
-  Stamps Splunk-canonical fields (index, sourcetype, host) on every event,
-  with optional identity masking for unified log events.
+description: Stamps Splunk-canonical fields (index, sourcetype) on macOS health events.
 functions:
   - id: comment
     filter: "true"
     disabled: false
     conf:
-      comment: >-
-        Maps health source IDs to canonical macOS sourcetypes and indexes, with
-        optional identity masking for unified log events.
-    description: Documents health source mappings and optional identity masking.
+      comment: Maps health source IDs to canonical macOS sourcetypes and indexes.
+    description: Documents health source mappings.
   - id: eval
     description: Maps source IDs to their canonical macOS sourcetypes.
     filter: "true"
@@ -34,8 +26,6 @@ functions:
             'in_macos_ul_stability': 'macos:unified_log',
             'in_macos_system_metrics': 'macos:system:metrics'
             })[__inputId.split('.').pop()]
-        - name: host
-          value: "host || C.os.hostname()"
   - id: eval
     description: Routes performance events to mac_perf and other events to os.
     filter: "true"
@@ -48,36 +38,3 @@ functions:
             ['macos:system:metrics'].includes(sourcetype)
             ? 'mac_perf'
             : C.vars.vct_index_health
-  - id: mask
-    description: Hashes account components embedded in macOS home directory paths.
-    filter: >-
-      sourcetype === 'macos:unified_log'
-      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
-    disabled: false
-    groupId: hashHealthIdentity
-    conf:
-      rules:
-        - matchRegex: /\/Users\/(?!Shared(?:\/|["'\s]|$))([A-Za-z0-9._-]+)(?=\/|["'\s]|$)/g
-          replaceExpr: "'/Users/' + C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
-      fields:
-        - source
-        - eventMessage
-        - _raw
-        - processImagePath
-        - senderImagePath
-  - id: mask
-    description: Hashes explicit account fields in stability events.
-    filter: >-
-      sourcetype === 'macos:unified_log'
-      && typeof C.vars.vct_hash_salt === 'string' && C.vars.vct_hash_salt.trim().length > 0
-    disabled: false
-    groupId: hashHealthIdentity
-    conf:
-      rules:
-        - matchRegex: /^([A-Za-z0-9._-]+)$/
-          replaceExpr: "C.Mask.sha256(C.vars.vct_hash_salt + ':' + g1)"
-      fields:
-        - user
-        - username
-        - userName
-        - accountName

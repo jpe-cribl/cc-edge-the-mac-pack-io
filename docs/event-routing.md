@@ -32,18 +32,10 @@ and security index. The `vct_index_security` variable defaults to
 `macos_security`. Use `vct_log_category` to filter security events by category.
 Health Sources route separately through `macos_health`.
 
-Identity values pass through by default. Set a nonblank `vct_hash_salt` and
-enable **Hash account names** in the `macos_unified_logs` Pipeline to
-pseudonymize supported structured account fields, home paths, recognized
-authentication messages, and explicit account labels in `eventMessage` and
-`_raw` such as `user=`, `username:`, and `account=`. Preview your events
-before enabling forwarding. Review other identity and endpoint fields
-separately.
+Event values pass through unchanged. macOS itself replaces private
+Unified Log values with `<private>`.
 
-The `vct_index_health` variable defaults to `os`. To pseudonymize supported
-account fields and home paths in stability events, set a nonblank
-`vct_hash_salt` and enable **Hash health account identifiers** in the
-`macos_health` Pipeline. The group ships disabled.
+The `vct_index_health` variable defaults to `os`.
 
 ## File log routing and privacy
 
@@ -51,17 +43,9 @@ System, installer, sudo, and Wi-Fi Sources use `macos_syslog_files`. The
 Pipeline preserves the file payload, sets the security index, and selects
 the sourcetype by Source ID. See [File Monitor access](file-sources.md).
 
-To pseudonymize supported account fields and common home path, session,
-and sudo account formats, set a nonblank `vct_hash_salt` and enable
-**Optional account pseudonymization** in the `macos_syslog_files` Pipeline.
-The group ships disabled. Review the output before forwarding. Wi-Fi
-identifiers and other sensitive values can remain in the payload.
-
 Vendor text logs use `macos_agent_text_files` and select a sourcetype by
 Source ID. The `macos_json_files` Pipeline identifies osquery results and
-snapshots by filename. Both preserve the raw record by default. Set a
-nonblank `vct_hash_salt` and enable **Hash accounts** in the relevant
-Pipeline to pseudonymize supported account keys and home paths in `_raw`.
+snapshots by filename. Both preserve the raw record.
 See [vendor log files](file-sources.md#vendor-log-files) for collection.
 
 ## Anomaly Detection

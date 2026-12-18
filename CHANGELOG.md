@@ -7,6 +7,8 @@ Release history for this pack. Newest first.
 - Removed `macos-thermal`, `macos-power-metrics`, `macos-power-battery`, and
   `macos-wired-memory`; use **The Mac Pack Extension (Power)**.
 - Removed `macmon`; use **The Mac Pack Extension (Detailed GPU)**.
+- Pipelines no longer hash account names or set `host`; `vct_hash_salt` is
+  gone. Event values pass through unchanged.
 
 ## v0.5.0 (2026-09-25)
 

@@ -20,7 +20,7 @@ different directory, override its Search path to that directory.
 | Wi-Fi | `/var/log` | `*/wifi.log` | 60 s | Host already writes this log |
 
 See [File log routing and privacy](event-routing.md#file-log-routing-and-privacy)
-for index, sourcetype, and account masking.
+for index and sourcetype.
 
 ## Vendor log files
 

@@ -105,13 +105,11 @@ Security Unified Logs use `macos_unified_logs` and the security index set by
 `macos_health`. See [Routing and event fields](docs/event-routing.md) for
 sourcetypes, index overrides, event fields, and Splunk anomaly searches.
 
-Identity values pass through by default. To pseudonymize supported account
-fields, paths, and message patterns, set a nonblank `vct_hash_salt` and enable
-**Hash account names**. Check the output in preview before forwarding. Other
-identifying values can remain in the payload.
+Event values pass through unchanged. macOS itself replaces private
+Unified Log values with `<private>`.
 
-Log files use the `macos_syslog_files` pipeline and its
-[optional account masking](docs/event-routing.md#file-log-routing-and-privacy).
+Log files use the `macos_syslog_files` pipeline; see
+[file log routing](docs/event-routing.md#file-log-routing-and-privacy).
 
 ## Installation
 
