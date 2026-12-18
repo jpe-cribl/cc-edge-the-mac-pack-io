@@ -109,7 +109,7 @@ itself writes `<private>` for private Unified Log values.
 | Route and Pipeline | Sources | `sourcetype` | `index` |
 | --- | --- | --- | --- |
 | `macos_unified_logs` | Security Unified Logs | `macos:unified_log` | `vct_index_security` |
-| `macos_syslog_files` | System, install, sudo, Wi-Fi logs | `macos:system_log`, `macos:install_log`, `macos:sudo_log`, `macos:wifi_log` | `vct_index_security` |
+| `macos_syslog_files` | System log files | `macos:system_log`, `macos:install_log`, `macos:sudo_log`, `macos:wifi_log` | `vct_index_security` |
 | `macos_agent_text_files` | Jamf, Intune, Defender, Munki, Santa, Okta | One per product, listed below | `vct_index_security` |
 | `macos_json_files` | osquery | `osquery:results`, `osquery:snapshots` | `vct_index_security` |
 | `macos_health` | Stability, System Metrics | `macos:unified_log`, `macos:system:metrics` | `vct_index_health`; System Metrics use `mac_perf` |
@@ -140,22 +140,19 @@ active file under that identity. Fix ordinary file permissions first. If the
 Edge process still hits a macOS privacy restriction, use a Privacy
 Preferences Policy Control (PPPC) profile.
 
-The Pack ships two reference profiles in `data/mdm/`:
+Two reference profiles ship in `data/mdm/`:
 
-- **`pppc.mobileconfig`** grants one named binary access through MDM.
-  Replace its binary path and code requirement with the installed Edge
-  binary's: run `codesign --display -r - "/path/to/cribl"` and copy the text
-  after `designated =>`. It grants `SystemPolicyAllFiles`, which is broad, so
-  use it only when narrower access cannot work. See [Apple PPPC][pppc].
-- **`system-logging.mobileconfig`** keeps system-wide private logging off.
-  Turning `Enable-Private-Data` on affects every app on the Mac, so leave it
-  off unless your organization approves it. See
+- **`pppc.mobileconfig`** grants one binary broad file access
+  (`SystemPolicyAllFiles`) through MDM. Set its path and code requirement to
+  the installed Edge binary's (`codesign --display -r -`, the text after
+  `designated =>`). See [Apple PPPC][pppc].
+- **`system-logging.mobileconfig`** keeps private logging off for the whole
+  Mac. Leave it off unless your organization approves it. See
   [Apple SystemLogging][system-logging].
 
-Replace the example identifiers and UUIDs, then check the profiles with
-`plutil -lint` before uploading. Pilot on one managed Mac per macOS version:
-enable a Source, confirm a new event in Live Data, then widen the rollout. To
-roll back, disable the Sources first, then remove the profiles through MDM.
+Replace the example identifiers and UUIDs and run `plutil -lint` before
+uploading. Pilot on one Mac per macOS version, and roll back by disabling the
+Sources before removing the profiles.
 
 ## Upgrades
 
@@ -209,33 +206,25 @@ export, and deploy.
 
 ### Version 0.5.0 - 2026-09-25
 
-- Added the `macmon` Exec Source for GPU and power metrics.
+- Added the `macmon` Exec Source.
 
 ### Version 0.4.0 - 2026-08-23
 
-- Fixed the Unified Log Source, which never started, and narrowed its
-  predicate.
-- Fixed powermetrics JSON conversion.
-- Added crash report Sources and a crash report event breaker.
-- Added the wired memory Exec Source.
-- Replaced the sourcetype fallback chain with an explicit map.
-- Removed the `mac-perf-snapshots` Source and its sourcetype.
+- Fixed the Unified Log and powermetrics Sources; added crash report and
+  wired memory Sources.
 
 ### Version 0.3.1 - 2026-07-08
 
-- Moved the Pipeline to Cribl's on-disk layout and corrected the Pack
-  manifest.
+- Moved the Pipeline to Cribl's on-disk layout.
 
 ### Version 0.3.0 - 2026-05-20
 
-- Added native Apple Unified Logs and System Metrics Sources and retired six
-  Exec Sources they replace.
-- Requires Cribl Edge 4.18.0 or later.
+- Replaced six Exec Sources with native Unified Log and System Metrics
+  Sources.
 
 ### Version 0.2.0 - 2026-04-29
 
-- Added the `mac-perf-snapshots` File Source and moved powermetrics to the
-  `mac_perf` index.
+- Added the `mac-perf-snapshots` File Source.
 
 ### Version 0.1.0 - 2026-04-18
 
@@ -243,20 +232,9 @@ export, and deploy.
 
 ## Sample Events
 
-New Sample Events use real output from public, independent sources. Prefer vendor
-documentation with confirmed capture provenance and terms that allow
-redistribution. Exclude data from our own environments, even if redacted.
-Keep identifying values out of the payload, including usernames, hostnames,
-addresses, and device IDs. Leave a Source without a sample until suitable
-evidence is available.
-
-| Sample | Origin | Packaging changes |
-| --- | --- | --- |
-| `osquery-results.json` | [Splunk macOS capture][osquery-capture] | Field projection. |
-
-The first osquery record is projected to its event name, action, epoch,
-event type, and platform-binary flag. The pack adds preview metadata and
-includes the source's Apache 2.0 license in `data/licenses/`.
+| Sample | Origin |
+| --- | --- |
+| `osquery-results.json` | One record from a [Splunk macOS capture][osquery-capture], projected to five fields (Apache 2.0; license in `data/licenses/`) |
 
 ## Contributing to the Pack
 
