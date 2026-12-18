@@ -56,24 +56,6 @@ Edge process on the target Mac. See [Cribl File Monitor][file-monitor].
 | `in_macos_file_santa` | Check access | Santa text event logging. |
 | `in_macos_file_okta_device_access` | Check access | Device Access log. |
 
-## Exec
-
-Exec runs commands with the deployed Edge service identity. Confirm the
-command and output on the target Mac. Keep power metrics disabled where
-Edge runs unprivileged. Verify privacy permissions independently of root
-privileges. See the [Health Exec guide](health-exec.md),
-[Cribl Exec Source][exec], and [Apple powermetrics guidance][power].
-
-| Source ID | Identity | Check before enabling |
-| --- | --- | --- |
-| `macos-thermal` | Existing | `pmset -g therm` returns output. |
-| `macos-power-metrics` | Root | Configured `powermetrics` samplers run. |
-| `macos-power-battery` | Existing | Usable `AppleSmartBattery` fields. |
-| `macos-wired-memory` | Existing | Required sysctls and memory counters. |
-| `macmon` | Existing | Working binary on supported Apple Silicon. |
-
 [unified-logs]: https://docs.cribl.io/edge/4.20/sources-apple-unified-logs/
 [system-metrics]: https://docs.cribl.io/edge/4.20/system-metrics-macos-output/
 [file-monitor]: https://docs.cribl.io/edge/4.20/sources-file-monitor/
-[exec]: https://docs.cribl.io/edge/4.20/sources-exec/
-[power]: https://developer.apple.com/library/archive/documentation/Performance/Conceptual/power_efficiency_guidelines_osx/PrioritizeWorkAtTheTaskLevel.html

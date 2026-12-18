@@ -2,7 +2,7 @@
 
 Collect macOS security and health telemetry on a native Cribl Edge Node.
 Unified Log predicates select events at collection time. System Metrics
-and Exec Sources cover host performance, power, battery, thermal, and memory.
+and Unified Log Sources cover host health, performance, and memory.
 Forward event output to Cribl Stream, Splunk, or another configured
 destination.
 
@@ -91,11 +91,9 @@ filters and verification status.
 | --- | --- |
 | `in_macos_ul_stability` | Stability, panic, and related Unified Log events |
 | `in_macos_system_metrics` | Host and process metrics |
-| `macos-thermal` | Thermal, performance, and CPU power warnings |
-| `macos-power-metrics` | Processor power and energy impact |
-| `macos-power-battery` | Battery charge, capacity, and cycle count |
-| `macos-wired-memory` | Wired memory and its ceiling |
-| `macmon` | Apple Silicon power, temperature, and memory metrics |
+
+Power and thermal metrics are in the separate “The Mac Pack Extension (Power)”
+pack; detailed GPU metrics are in “The Mac Pack Extension (Detailed GPU)”.
 
 See the [stability predicate](docs/predicates/health.md#stability) for the
 exact filter and recorded evidence.
@@ -157,11 +155,8 @@ evidence is available.
 
 | Sample | Origin | Packaging changes |
 | --- | --- | --- |
-| `macmon.json` | Existing sample. Capture source unknown. | Unchanged. |
-| `pmset-thermal.json` | [Recorded `pmset -g therm` output][thermal-capture] | One event per line plus `__inputId` and `datatype`. |
 | `osquery-results.json` | [Splunk macOS capture][osquery-capture] | Field projection. |
 
-[thermal-capture]: https://github.com/steipete/CodexBar/issues/4208
 [osquery-capture]: https://github.com/splunk/attack_data/blob/1ab5319331778dda9070637eb5221225dfec853b/datasets/attack_techniques/T1136/osquery_account_creation/osquery.log
 
 The first osquery record is projected to its event name, action, epoch,

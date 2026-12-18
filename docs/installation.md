@@ -37,15 +37,15 @@ Use the mapping below and update the pack segment in every fully qualified
 Source ID. For example, `apple_unified_logs:cc-edge-the-mac-pack-io.in_apple_unified_logs`
 becomes `apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability`.
 
-| v0.5.0 Source ID | Source ID in this pack |
+| v0.5.0 Source ID | New Source ID or migration action |
 | --- | --- |
 | `in_apple_unified_logs` | `in_macos_ul_stability` |
 | `in_system_metrics` | `in_macos_system_metrics` |
-| `macos-thermal` | `macos-thermal` |
-| `macos-power-metrics` | `macos-power-metrics` |
-| `macos-power-battery` | `macos-power-battery` |
-| `macos-wired-memory` | `macos-wired-memory` |
-| `macmon` | `macmon` |
+| `macos-thermal` | Use The Mac Pack Extension (Power) |
+| `macos-power-metrics` | Use The Mac Pack Extension (Power) |
+| `macos-power-battery` | Use The Mac Pack Extension (Power) |
+| `macos-wired-memory` | Use The Mac Pack Extension (Power) |
+| `macmon` | Use The Mac Pack Extension (Detailed GPU) |
 | `in_macos_crashreports_sys` | Retired |
 | `in_macos_crashreports_user` | Retired |
 
@@ -81,13 +81,7 @@ deployment.
   **Search path** and verify the filename allowlist matches the intended
   file. Keep manual discovery at depth `0` and tail new lines. The default
   polling interval is 10 seconds. See the [File Monitor Source guide][file-monitor].
-- **macmon**. The default command is `/opt/homebrew/bin/macmon pipe -s 1`.
-  Set **Command** to the literal absolute executable path followed by
-  `pipe -s 1`. Confirm the deployed Edge service account can run the binary
-  on the target Apple Silicon Mac. See the [Exec Source guide][exec-source].
 - **Host health** (`in_macos_system_metrics`). Adjust the polling interval
-  for the collection cadence you need. Leave `macos-power-metrics` disabled
-  when the Edge identity cannot run `powermetrics`.
+  for the collection cadence you need.
 
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
-[exec-source]: https://docs.cribl.io/edge/sources-exec/

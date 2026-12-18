@@ -2,6 +2,12 @@
 
 Release history for this pack. Newest first.
 
+## Unreleased
+
+- Removed `macos-thermal`, `macos-power-metrics`, `macos-power-battery`, and
+  `macos-wired-memory`; use **The Mac Pack Extension (Power)**.
+- Removed `macmon`; use **The Mac Pack Extension (Detailed GPU)**.
+
 ## v0.5.0 (2026-09-25)
 
 - **New `macmon` Exec input** — GPU frequency/utilization and per-rail
@@ -123,4 +129,5 @@ or incomplete, plus a new source for a metric that nothing tracked before.
 
 ---
 
-> Part of a [larger ecosystem of ~40 repos](https://docs.jacobpevans.com) — see how it all fits together.
+> Part of a [larger ecosystem of ~40 repos](https://docs.jacobpevans.com) —
+> see how it all fits together.
