@@ -140,16 +140,12 @@ active file under that identity. Fix ordinary file permissions first. If the
 Edge process still hits a macOS privacy restriction, use a Privacy
 Preferences Policy Control (PPPC) profile.
 
-Two reference profiles ship in `data/mdm/`:
+One reference profile ships in `data/mdm/`:
 
 - **`pppc.mobileconfig`** grants one binary broad file access
   (`SystemPolicyAllFiles`) through MDM. Set its path and code requirement to
   the installed Edge binary's (`codesign --display -r -`, the text after
   `designated =>`). See [Apple PPPC][pppc].
-- **`system-logging.mobileconfig`** keeps private logging off for the whole
-  Mac. Leave it off unless your organization approves it. See
-  [Apple SystemLogging][system-logging].
-
 Replace the example identifiers and UUIDs and run `plutil -lint` before
 uploading. Pilot on one Mac per macOS version, and roll back by disabling the
 Sources before removing the profiles.
@@ -251,7 +247,6 @@ This Pack uses the following license:
 [predicates]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/docs/predicates.md
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
 [pppc]: https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol
-[system-logging]: https://developer.apple.com/documentation/devicemanagement/systemlogging
 [osquery-capture]: https://github.com/splunk/attack_data/blob/1ab5319331778dda9070637eb5221225dfec853b/datasets/attack_techniques/T1136/osquery_account_creation/osquery.log
 [repo]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
 [slack]: https://cribl-community.slack.com/

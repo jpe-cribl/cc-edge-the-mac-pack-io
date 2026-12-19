@@ -1,0 +1,5 @@
+# Raises the org file-size gate limit for the pack README, the only document shipped in the pack.
+extended:
+  limit: 20480
+  files:
+    - README.md
