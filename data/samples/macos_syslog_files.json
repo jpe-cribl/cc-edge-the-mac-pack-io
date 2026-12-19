@@ -1,0 +1,2802 @@
+[
+  {
+    "_time": 1798731641.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:40:41 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731682.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:41:22 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731685.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:41:25 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731732.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:42:12 example-mac powerd[456]: [System: PrevIdle DeclUser IPushSrvc kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731737.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:42:17 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731741.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:42:21 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731768.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:42:48 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731787.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:07 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731791.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:11 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731793.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:13 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731793.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:13 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731835.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:55 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731835.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:43:55 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731845.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:05 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731845.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:05 example-mac syslogd[477]: ASL Sender Statistics",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731849.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:09 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731878.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:38 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731878.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:38 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731896.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:56 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct IPushSrvc kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731896.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:44:56 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731900.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:45:00 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731920.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:45:20 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731920.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:45:20 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731959.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:45:59 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731959.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:45:59 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731972.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:46:12 example-mac powerd[456]: [System: PrevIdle DeclUser BGTask kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731978.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:46:18 example-mac powerd[456]: [System: PrevIdle DeclUser SysAct kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731982.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:46:22 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731998.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:46:38 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798731998.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:46:38 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:47:19 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:47:19 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732079.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:47:59 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732079.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:47:59 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732121.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:48:41 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732121.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:48:41 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732167.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:49:27 example-mac powerd[456]: [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732167.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Dec 31 10:49:27 example-mac powerd[456]: [System: PrevIdle DeclUser kDisp]",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733708.242,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "Timestamp                       (process)[PID]    ",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733515.096225,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:55.096225+0000  localhost PowerUIAgent[167]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] CloudConfig: Activation record cache not found",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733515.09838,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:55.098380+0000  localhost ManagedClient[107]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] CPStoreSetup: DB: 1; Owner: (0:root); Perms: 448; Cre: 2026-11-05 07:31:08 +0000; Mod: 2026-12-31 04:24:17 +0000",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733515.413719,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:55.413719+0000  localhost pkd[166]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] NSExtension management: not found",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.078423,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.078423+0000  localhost ManagedClient[107]: [com.apple.ManagedClient:ManagedClient] Startup profiles are no longer supported by this system.",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086159,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086159+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] exited due to exit(0), ran for 2347ms",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086173,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086173+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] service only configured to run once, removing",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086177,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086177+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] service state: exited",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086182,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086182+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] internal event: EXITED, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086221,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086221+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] internal event: PETRIFIED, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086223,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086223+0000  localhost launchd[1]: [system/com.apple.ManagedClient.startup [107]:] service state: not running",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086236,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086236+0000  localhost launchd[1]: [pid/107 [ManagedClient]:] shutting down",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733516.086239,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:56.086239+0000  localhost launchd[1]: [pid/107 [ManagedClient]:] cleaning up",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733517.844979,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:57.844979+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon] Registering 'com.apple.alarm' handler",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733517.862887,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:57.862887+0000  localhost mdmclient[263]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] CPStoreSetup: DB: 1; Owner: (0:root); Perms: 448; Cre: 2026-11-05 07:31:08 +0000; Mod: 2026-12-31 04:24:17 +0000",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733517.867538,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:57.867538+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon] MDMServerConnections: Updating list of MDM connections",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733517.86873,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:57.868730+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon] === CPF_GetInstalledProfiles === (<Device>)",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.102623,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.102623+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon:<0x606>] ### XPC request: GetInstalledProfiles ### from: <airportd (pid: 171; uid: 0)>",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.102791,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.102791+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon:<0x62c>] ### XPC request: GetInstalledProfiles ### from: <self>",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.104331,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.104331+0000  localhost launchd[1]: [system/com.apple.ManagedClient:] internal event: WILL_SPAWN, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.104337,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.104337+0000  localhost launchd[1]: [system/com.apple.ManagedClient:] service state: spawn scheduled",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.104338,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.104338+0000  localhost launchd[1]: [system/com.apple.ManagedClient:] service state: spawning",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.104359,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.104359+0000  localhost launchd[1]: [system/com.apple.ManagedClient:] launching: ipc (mach)",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.105737,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.105737+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] xpcproxy spawned with pid 271",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.105742,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.105742+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] internal event: SPAWNED, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.105744,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.105744+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] service state: xpcproxy",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.105759,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.105759+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] internal event: SOURCE_ATTACH, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.111196,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.111196+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] service state: running",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.111198,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.111198+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] internal event: INIT, code = 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.111205,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.111205+0000  localhost launchd[1]: [system/com.apple.ManagedClient [271]:] Successfully spawned ManagedClient[271] because ipc (mach)",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.114897,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.114897+0000  localhost launchd[1]: [pid/271 [ManagedClient]:] uncorking exec source upfront",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.1149,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.114900+0000  localhost launchd[1]: [pid/271 [ManagedClient]:] created",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.127502,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.127502+0000  localhost ManagedClient[271]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] CPStoreSetup: DB: 1; Owner: (0:root); Perms: 448; Cre: 2026-11-05 07:31:08 +0000; Mod: 2026-12-31 04:24:17 +0000",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.131731,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.131731+0000  localhost ManagedClient[271]: [com.apple.ManagedClient:ManagedClient] MCX_ConfigCoreData.profilesForUserAsCPProfile COMPUTER profiles",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.131904,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.131904+0000  localhost ManagedClient[271]: [com.apple.ManagedClient:ManagedClient] MCX_ConfigCoreData.profilesForUserAsCPProfile return zero profiles.",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.132315,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.132315+0000  localhost ManagedClient[271]: [com.apple.ManagedClient:ManagedClient] MCX_ConfigCoreData.profilesForUserAsCPProfile COMPUTER profiles",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.132367,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.132367+0000  localhost ManagedClient[271]: [com.apple.ManagedClient:ManagedClient] MCX_ConfigCoreData.profilesForUserAsCPProfile return zero profiles.",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.132471,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.132471+0000  localhost mdmclient[263]: [com.apple.ManagedClient:MDMDaemon] [0:MDMDaemon] Number of <Device> profiles found: 0 (Filtered: 0)",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.614472,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.614472+0000  localhost loginwindow[150]: (ConfigurationProfiles) [com.apple.ManagedClient:ManagedClient] CP_MayHaveManagedComputerSettings returns NO",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.936309,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.936309+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] Starting Application Firewall.",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.936318,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.936318+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] CheckFWstate returning GLOBALALLOWALL as feature flag is enabled",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.93637,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.936370+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] firewall app calling startXPCServer",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.941483,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.941483+0000  localhost socketfilterfw[291]: (libxpc.dylib) [com.apple.xpc:connection] [0x1024794e0] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.951587,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.951587+0000  localhost socketfilterfw[291]: (CoreFoundation) Created Activity ID: 0xfb0, Description: Loading Preferences From System CFPrefsD",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.952234,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.952234+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] IsExpectedCFType(variableInQuestion) variable == NULL!",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.952234,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.952234+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] kFirewallKey does not return a CFDictionary",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.956893,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.956893+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] Adding SCDynamicStoreCreateRunLoopSource to runloop",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.957295,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.957295+0000  localhost socketfilterfw[291]: (libxpc.dylib) [com.apple.xpc:connection] [0x808050000] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@1v3",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.957422,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.957422+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] FilterMessageServer startXPCServer",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.957505,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.957505+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:message] FilterMessageHandler starting",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.957506,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.957506+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:fw] FilterMessageServer starting service com.apple.ALF.ApplicationFirewall.message",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.960887,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.960887+0000  localhost socketfilterfw[291]: (libsystem_info.dylib) Created Activity ID: 0xfb1, Description: Retrieve User by ID",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.963574,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.963574+0000  localhost socketfilterfw[291]: (libxpc.dylib) [com.apple.xpc:connection] [0x808050200] activating connection: mach=true listener=true peer=false name=com.apple.networkextension.provider.matching",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.96358,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.963580+0000  localhost socketfilterfw[291]: (libxpc.dylib) [com.apple.xpc:connection] [0x808050400] activating connection: mach=true listener=false peer=false name=com.apple.nehelper",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.967999,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.967999+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Sending load command to nehelper",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.968747,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.968747+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Clearing 00000000-0000-0000-0000-000000000000 from the loaded configurations",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.970103,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.970103+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Adding 00000000-0000-0000-0000-000000000000 to the loaded configurations",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.970153,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.970153+0000  localhost socketfilterfw[291]: [com.apple.ALF.ApplicationFirewall:message] Saving existing firewall configuration with global state: 0",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.971013,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.971013+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Current bundle (/usr/libexec/ApplicationFirewall) does not have a SystemExtensions directory",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.971033,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.971033+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Current bundle (/usr/libexec/ApplicationFirewall) does not have a PlugIns directory",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.971034,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.971034+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:] Did not find any extension in /usr/libexec/ApplicationFirewall that implements a provider for com.apple.networkextension.filter-data",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798733518.971181,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_system_log",
+    "_raw": "2026-12-31 16:11:58.971181+0000  localhost socketfilterfw[291]: (NetworkExtension) [com.apple.networkextension:]  Saving configuration com.apple.preferences.application-firewall with existing signature {length = 20, bytes = 0xa79ffe4c31d8a582fcc780c6aefe1a61e594bcb9}",
+    "source": "/private/var/log"
+  },
+  {
+    "_time": 1798732192.808448,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "\t)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Evaluating products to determine the latest qualifying MajorOS product",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: SUOSUShimController: Refreshed available updates; new updates: [142-28105, MSU_UPDATE_26C62_patch_27.3_minor]; new major updates: [142-81311, 142-52990, 142-50055, 142-27367, 142-15488, 142-74223, 142-54128, 142-50020, 142-28081, 142-16670, 140-93587, 142-73801, 142-54123, 142-50013, 142-27431, 142-16660, 140-85388]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Evaluating products to determine the latest qualifying MajorOS product",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-81311) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-52990) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50055) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-27367) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-81311) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-15488) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-74223) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-52990) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-54128) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50055) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50020) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-27367) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-28081) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-15488) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-16670) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-74223) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (140-93587) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-54128) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-73801) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50020) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-54123) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-28081) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50013) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-16670) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-27431) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (140-93587) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-16660) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-73801) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (140-85388) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-54123) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: SUPreferenceManager: Setting LastRecommendedMajorOSBundleIdentifier =",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-50013) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-27431) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (142-16660) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (140-85388) as qualifying because it is not MSU-based.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: SUPreferenceManager: Setting LastRecommendedMajorOSBundleIdentifier =",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac softwareupdated[74478]: Adding client SUUpdateServiceClient pid=20302, uid=501, installAuth=NO rights=(), transactions=0 (/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac softwareupdated[74478]: Client Pid:20302 tried to set an SU Preference but is not entitled!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac softwareupdated[74478]: Adding client SUUpdateServiceClient pid=20302, uid=501, installAuth=NO rights=(), transactions=0 (/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac softwareupdated[74478]: Client Pid:20302 tried to set an SU Preference but is not entitled!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: SUPreferenceManager: Failed to set object of class: __NSCFConstantString for key: LastRecommendedMajorOSBundleIdentifier with error: Error Domain=SUPreferenceManagerErrorDomain Code=1 \"(null)\"",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: SUPreferenceManager: Failed to set object of class: __NSCFConstantString for key: LastRecommendedMajorOSBundleIdentifier with error: Error Domain=SUPreferenceManagerErrorDomain Code=1 \"(null)\"",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-MSU update: 142-28105",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-recommended update: MSU_UPDATE_26C62_patch_27.3_minor",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: SUOSUSafariController: No product available, clearing content",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-MSU update: 142-28105",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-recommended update: MSU_UPDATE_26C62_patch_27.3_minor",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: SUOSUSafariController: No product available, clearing content",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac Safari[20302]: SUOSUShimController: Armed: 0, with mode: 0, date: (null), updates queued for later: (",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac Safari[20302]: SUOSUShimController: Armed: 0, with mode: 0, date: (null), updates queued for later: (",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:40:27-05 example-mac softwareupdated[74478]: Adding client SUUpdateServiceClient pid=88238, uid=501, installAuth=NO rights=(), transactions=0 (/System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728027.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:40:27 example-mac softwareupdated[74478]: Adding client SUUpdateServiceClient pid=88238, uid=501, installAuth=NO rights=(), transactions=0 (/System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:56:17-05 example-mac installd[25922]: installd: Starting",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:56:17 example-mac installd[25922]: installd: Starting",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:56:17-05 example-mac installd[25922]: installd: uid=0, euid=0",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:56:17-05 example-mac system_installd[25925]: installd: Starting",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:56:17-05 example-mac system_installd[25925]: installd: uid=0, euid=0",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:56:17 example-mac installd[25922]: installd: uid=0, euid=0",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:56:17 example-mac system_installd[25925]: installd: Starting",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798728977.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:56:17 example-mac system_installd[25925]: installd: uid=0, euid=0",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: SUAppStoreUpdateController: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: Releasing connection 0x755ff4aa80",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: SUAppStoreUpdateController: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: SUAppStoreUpdateController: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: Releasing connection 0x7986937d40",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: Releasing connection 0x755ff4aa80",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: SUAppStoreUpdateController: Observing SUSoftwareUpdateDaemonStarted",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: SUAppStoreUpdateController: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: SUAppStoreUpdateController: Observing SUSoftwareUpdateDaemonStarted",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: Releasing connection 0x7986937d40",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: SUAppStoreUpdateController: Observing SUSoftwareUpdateDaemonStarted",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: SUAppStoreUpdateController: Observing SUSoftwareUpdateDaemonStarted",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: SUOSUUpdateController: Service connection interrupted w/ scheduler!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: SUOSUUpdateController: Service connection interrupted w/ scheduler!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Safari[20302]: SUOSUShimController: Connection interrupted with softwareupdated",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: SUOSUUpdateController: Service connection interrupted w/ scheduler!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Safari[20302]: SUOSUShimController: Connection interrupted with softwareupdated",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac Web App[61257]: SUOSUShimController: Connection interrupted with softwareupdated",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: SUOSUUpdateController: Service connection interrupted w/ scheduler!",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac Web App[61257]: SUOSUShimController: Connection interrupted with softwareupdated",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac mobileassetd[87759]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac mobileassetd[87759]: SUPreferenceManager: Service connection interrupted.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac suhelperd[684]: DISPATCH_MACH_NO_SENDERS for client port.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac suhelperd[684]: DISPATCH_MACH_DISCONNECTED for client port.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac suhelperd[684]: DISPATCH_MACH_NO_SENDERS for client port.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac suhelperd[684]: DISPATCH_MACH_DISCONNECTED for client port.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 09:57:19-05 example-mac suhelperd[684]: Client(pid:74478) has disconnected.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798729039.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "Dec 31 09:57:19 example-mac suhelperd[684]: Client(pid:74478) has disconnected.",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733668.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 16:14:28+00 example installer[2712]: Referenced component packages (1) trustLevel=350",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733668.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 16:14:28+00 example installer[2712]: -[IFPKGDerivedDocument sortedPackageLocations]: result = (\n\t    \"file://localhost\"\n\t)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733668.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 16:14:28+00 example installer[2712]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: location = file://localhost",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733668.0,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_install_log",
+    "_raw": "2026-12-31 16:14:28+00 example installer[2712]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/opt/homebrew/Caskroom/osquery/5.24.1/osquery-5.24.1.pkg",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.071,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "Timestamp                       (process)[PID]    ",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.865988,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.865988+0000  localhost sudo[575]: (libsystem_info.dylib) Created Activity ID: 0x66e0, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.904994,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.904994+0000  localhost sudo[575]: (libsystem_info.dylib) Created Activity ID: 0x66e1, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.904997,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.904997+0000  localhost sudo[575]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.909259,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.909259+0000  localhost sudo[575]: (libsystem_info.dylib) Created Activity ID: 0x66e2, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.909801,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.909801+0000  localhost sudo[575]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.910647,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.910647+0000  localhost sudo[575]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.911911,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.911911+0000  localhost sudo[575]: (libsystem_info.dylib) Created Activity ID: 0x66e3, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733540.911913,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:20.911913+0000  localhost sudo[575]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.231017,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.231017+0000  localhost sudo[635]: (libsystem_info.dylib) Created Activity ID: 0x7870, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.234039,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.234039+0000  localhost sudo[635]: (libsystem_info.dylib) Created Activity ID: 0x7871, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.234041,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.234041+0000  localhost sudo[635]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.236061,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.236061+0000  localhost sudo[635]: (libsystem_info.dylib) Created Activity ID: 0x7872, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.23713,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.237130+0000  localhost sudo[635]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.23725,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.237250+0000  localhost sudo[635]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.237453,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.237453+0000  localhost sudo[635]: (libsystem_info.dylib) Created Activity ID: 0x7873, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.237454,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.237454+0000  localhost sudo[635]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.844564,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.844564+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a10, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.844894,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.844894+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a11, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.844894,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.844894+0000  localhost sudo[669]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.845087,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.845087+0000  localhost sudo[669]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.845364,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.845364+0000  localhost sudo[669]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.84552,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.845520+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a12, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.845521,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.845521+0000  localhost sudo[669]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.846274,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.846274+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a13, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.846369,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.846369+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a14, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.848422,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.848422+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a15, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.849532,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.849532+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a16, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.852637,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.852637+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a17, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.88276,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.882760+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a18, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.900139,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.900139+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a19, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.931289,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.931289+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1a, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.96827,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.968270+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1b, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.969458,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.969458+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1c, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.969797,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.969797+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1d, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.99138,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.991380+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1e, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.99591,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.995910+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a1f, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733544.996799,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:24.996799+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a30, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.009676,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.009676+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a31, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.017947,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.017947+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a32, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.023804,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.023804+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a33, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.028983,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.028983+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a34, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.034019,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.034019+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a35, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.037284,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.037284+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a36, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.038967,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.038967+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a37, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.041278,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.041278+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a38, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.057501,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.057501+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a39, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.062013,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.062013+0000  localhost sudo[669]: (libsystem_info.dylib) Created Activity ID: 0x7a3a, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.079455,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.079455+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a60, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.080163,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.080163+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a61, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.080165,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.080165+0000  localhost sudo[677]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.080891,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.080891+0000  localhost sudo[677]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.08107,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.081070+0000  localhost sudo[677]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.081225,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.081225+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a62, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.081226,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.081226+0000  localhost sudo[677]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.082622,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.082622+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a63, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.083095,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.083095+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a64, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.083471,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.083471+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a65, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.08365,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.083650+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a66, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.084156,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.084156+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a67, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.08479,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.084790+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a68, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085061,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085061+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a69, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085157,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085157+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6a, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085234,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085234+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6b, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085465,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085465+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6c, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085707,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085707+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6d, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085789,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085789+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6e, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085856,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085856+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a6f, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.085965,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.085965+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a70, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086016,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086016+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a71, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086083,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086083+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a72, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086141,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086141+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a73, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086243,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086243+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a74, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086369,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086369+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a75, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086616,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086616+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a76, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.08675,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086750+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a77, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086826,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086826+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a78, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.086923,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.086923+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a79, Description: Retrieve Group by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733545.091486,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:25.091486+0000  localhost sudo[677]: (libsystem_info.dylib) Created Activity ID: 0x7a7a, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.412525,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.412525+0000  localhost sudo[764]: (libsystem_info.dylib) Created Activity ID: 0xae00, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.413076,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.413076+0000  localhost sudo[764]: (libsystem_info.dylib) Created Activity ID: 0xae01, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.413076,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.413076+0000  localhost sudo[764]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.413433,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.413433+0000  localhost sudo[764]: (libsystem_info.dylib) Created Activity ID: 0xae02, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.413553,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.413553+0000  localhost sudo[764]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.413656,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.413656+0000  localhost sudo[764]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.414132,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.414132+0000  localhost sudo[764]: (libsystem_info.dylib) Created Activity ID: 0xae03, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.414132,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.414132+0000  localhost sudo[764]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.449995,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.449995+0000  localhost sudo[766]: (libsystem_info.dylib) Created Activity ID: 0xae20, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.450378,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.450378+0000  localhost sudo[766]: (libsystem_info.dylib) Created Activity ID: 0xae21, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.450379,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.450379+0000  localhost sudo[766]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.450672,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.450672+0000  localhost sudo[766]: (libsystem_info.dylib) Created Activity ID: 0xae22, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.450807,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.450807+0000  localhost sudo[766]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.450899,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.450899+0000  localhost sudo[766]: Using original path <private>",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.451088,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.451088+0000  localhost sudo[766]: (libsystem_info.dylib) Created Activity ID: 0xae23, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.451088,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.451088+0000  localhost sudo[766]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.599203,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.599203+0000  localhost sudo[773]: (libsystem_info.dylib) Created Activity ID: 0xae60, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.59959,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.599590+0000  localhost sudo[773]: (libsystem_info.dylib) Created Activity ID: 0xae61, Description: Performance impact - Resolve user group list (>17 groups)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.599591,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.599591+0000  localhost sudo[773]: (libsystem_info.dylib) Too many groups requested (2147483647).  Can cause performance issues when network directories are involved",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.599817,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.599817+0000  localhost sudo[773]: (libsystem_info.dylib) Created Activity ID: 0xae62, Description: Retrieve User by Name",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733555.599939,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_sudo_log",
+    "_raw": "2026-12-31 16:12:35.599939+0000  localhost sudo[773]: Reading config",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733665.649,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "Sat Dec 31 16:14:25.649 [airport]/171 @[156.103529] (airportdMain.m:1730) Health check alive, checkin@[156.103452], count[5] ",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733695.675,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "Sat Dec 31 16:14:55.675 [airport]/171 @[186.114488] (airportdMain.m:1730) Health check alive, checkin@[186.114341], count[6] ",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.297,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "Timestamp                       (process)[PID]    ",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.002838,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.002838+0000  localhost airportd[171]: ****** [airportd launched] ******",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.016383,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.016383+0000  localhost airportd[171]: (libsystem_containermanager.dylib) Created Activity ID: 0x390, Description: container_create_or_lookup_app_group_path_by_app_group_identifier",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.016488,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.016488+0000  localhost airportd[171]: (libsystem_containermanager.dylib) [com.apple.containermanager:xpc] Requesting app group container lookup; personaid = -1, type = NOPERSONA, name = <unknown>, origin [pid = 0, personaid = 0], proximate [pid = 0, personaid = 0], identifier = <private>, euid = 0, uid = 0, platform = 1",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.392085,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.392085+0000  localhost airportd[171]: (libsystem_containermanager.dylib) [com.apple.containermanager:sandbox] Consumed sandbox extension; path = [<private>], handle = 0",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.392098,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.392098+0000  localhost airportd[171]: (libsystem_containermanager.dylib) [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: success",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.430803,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.430803+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130000] activating connection: mach=true listener=true peer=false name=com.apple.iokit.matching",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.43111,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.431110+0000  localhost airportd[171]: NOT running install environment (RecoveryOS)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.431111,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.431111+0000  localhost airportd[171]: OS boot mode: ''",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.433971,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.433971+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x105000f50] activating connection: mach=true listener=false peer=false name=com.apple.airportd",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.435723,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.435723+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] AutoJoin: <airport[171]> no user logged in",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.440864,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.440864+0000  localhost airportd[171]: (WiFiPolicy) -[WiFiLocationManager registerCallbackFunctionPtr:withContext:]: Adding client: 0x8e75000104b6e790",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.440927,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.440927+0000  localhost airportd[171]: <_initCommandService> Configuring WiFi auth right",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.440943,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.440943+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130400] activating connection: mach=false listener=false peer=false name=com.apple.authd",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445162,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445162+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: Data was not found for key '00000000-0000-0000-0000-000000000000:current-network'",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445167,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445167+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: FAILED to delete 00000000-0000-0000-0000-000000000000:current-network",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445197,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445197+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: Data was not found for key '00000000-0000-0000-0000-000000000000:preferred-networks'",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445201,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445201+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: FAILED to delete 00000000-0000-0000-0000-000000000000:preferred-networks",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445225,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445225+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: Data was not found for key '00000000-0000-0000-0000-000000000000:preferred-count'",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445232,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445232+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Network List: <airport[171]> deleteFromNVRAM: FAILED to delete 00000000-0000-0000-0000-000000000000:preferred-count",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.445904,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.445904+0000  localhost airportd[171]: (CoreLocation) Created Activity ID: 0x391, Description: CL: CLLocationManager",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.451349,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.451349+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Client] {\"msg\":\"CLLocationManager\", \"event\":\"activity\", \"_cmd\":\"initWithEffectiveBundleIdentifier:bundlePath:delegate:silo:\", \"self\":\"0x95813d100\", \"identifier\":\"\", \"bundlePath\":\"\\/System\\/Library\\/Frameworks\\/CoreWLAN.framework\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.455554,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.455554+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"init\", \"new\":{\"trackRunInfoEnabled\":false,\"previousAuthorizationStatusValid\":false,\"paused\":false,\"requestingLocation\":false,\"updatingVehicleSpeed\":false,\"desiredAccuracy\":100,\"allowsBackgroundLocationUpdates\":false,\"dynamicAccuracyReductionEnabled\":false,\"distanceFilter\":-1,\"allowsLocationPrompts\":true,\"activityType\":0,\"groundAltitudeEnabled\":false,\"pausesLocationUpdatesAutomatically\":1,\"fusionInfoEnabled\":false,\"isAuthorizedForWidgetUpdates\":false,\"updatingVehicleHeading\":false,\"batchingLocation\":false,\"showsBackgroundLocationIndicator\":false,\"updatingLocation\":false,\"updatingHeading\":false,\"previousAuthorizationStatus\":0,\"allowsMapCorrection\":true,\"matchInfoEnabled\":false,\"allowsAlteredAccessoryLocations\":false,\"limitsPrecision\":false,\"courtesyPromptNeeded\":false,\"headingFilter\":1}}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.455554,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.455554+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"lifecycle\", \"old\":\"0x0\", \"new\":\"0x105004f00\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.457418,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.457418+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Client] {\"msg\":\"client allocated\", \"client\":\"0x105005a80\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.45853,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.458530+0000  localhost airportd[171]: (libsystem_info.dylib) Created Activity ID: 0x392, Parent ID: 0x8000000000000391, Description: Retrieve User by ID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.460743,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.460743+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130600] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.468078,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.468078+0000  localhost airportd[171]: (CoreLocation) Created Activity ID: 0x393, Parent ID: 0x8000000000000391, Description: CL: _CLClientCreateConnection",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.468088,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.468088+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Client] {\"msg\":\"_CLClientCreateConnection\", \"event\":\"activity\", \"client\":\"0x105005a80\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.475163,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.475163+0000  localhost airportd[171]: (LocationSupport) Created Activity ID: 0x394, Parent ID: 0x8000000000000393, Description: CL: Sending cached messages to daemon",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.475165,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.475165+0000  localhost airportd[171]: (LocationSupport) [com.apple.LocationSupport:Connection] {\"msg\":\"Sending cached messages to daemon\", \"event\":\"activity\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.475181,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.475181+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x9581ac000] activating connection: mach=true listener=false peer=false name=com.apple.locationd.desktop.registration",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.485762,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.485762+0000  localhost airportd[171]: (LocationSupport) Created Activity ID: 0x395, Parent ID: 0x8000000000000391, Description: CL: CLConnectionClient2001:db8::10sendMessage(cache)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.485793,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.485793+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130500] activating connection: mach=true listener=true peer=false name=com.apple.locationd-events",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486142,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486142+0000  localhost airportd[171]: (LocationSupport) Created Activity ID: 0x396, Parent ID: 0x8000000000000395, Description: CL: CLConnection2001:db8::10sendMessage",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486203,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486203+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"distanceFilter\", \"old\":\"-1.000000\", \"new\":\"-1.000000\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486204,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486204+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"desiredAccuracy\", \"old\":\"100.000000\", \"new\":\"-1.000000\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486204,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486204+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"updatingLocation\", \"old\":0, \"new\":0}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486205,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486205+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"updatingHeading\", \"old\":0, \"new\":0}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486205,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486205+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"headingFilter\", \"old\":\"1.000000\", \"new\":\"1.000000\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486206,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486206+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"allowsLocationPrompts\", \"old\":1, \"new\":1}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486213,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486213+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"dynamicAccuracyReductionEnabled\", \"old\":0, \"new\":0}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486214,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486214+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"paused\", \"old\":0, \"new\":0}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486214,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486214+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"allowsMapCorrection\", \"old\":1, \"new\":1}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486215,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486215+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Core] {\"msg\":\"state transition\", \"event\":\"state_transition\", \"state\":\"LocationManager\", \"id\":\"0x95813d100\", \"property\":\"batchingLocation\", \"old\":0, \"new\":0}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486417,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486417+0000  localhost airportd[171]: (CoreLocation) Created Activity ID: 0x397, Description: CL: CLInternalGetAuthorizationStatus",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.486418,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.486418+0000  localhost airportd[171]: (CoreLocation) [com.apple.locationd.Core:Client] {\"msg\":\"CLInternalGetAuthorizationStatus\", \"event\":\"activity\"}",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.490683,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.490683+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x9581ac140] activating connection: mach=true listener=false peer=false name=com.apple.locationd.desktop.synchronous",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.50593,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.505930+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Info: <airport[171]> CWAddWiFiAuthRight: WiFi auth right already exists, no authDB update required",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.505943,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.505943+0000  localhost airportd[171]: <_initCommandService> Checking if WiFi preferences need to be updated",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.506215,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.506215+0000  localhost airportd[171]: <_initCommandService> Adding NVRAM networks to PNL",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.50622,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.506220+0000  localhost airportd[171]: <_initCommandService:1604> Checking for DEXT Core boot-arg over-rides",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.50627,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.506270+0000  localhost airportd[171]: <_initCommandService:1675> Enabling DEXT Core purging, age[86400] count[4] refresh[1800]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.506284,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.506284+0000  localhost airportd[171]: <_initCommandService:1684> Enabling DEXT Core Compressed purging, age[604800] count[64] refesh[1800]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.509985,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.509985+0000  localhost airportd[171]: (IO80211) Apple80211GetWithIOCTL:12118 @[6.036267] ifname[''] IOCTL type 96/'APPLE80211_IOC_VIRTUAL_IF_ROLE' return -3900/0xfffff0c4",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.512611,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.512612+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [OTA] OTA update of PT is disabled",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.512655,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.512655+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.038929] -[CWFXPCRequestProxy init] (CWFXPCRequestProxy.m:243) mobileAssetManager could not be initialized",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513289,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513290+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.039596] -[CWFXPCRequestProxy init] (CWFXPCRequestProxy.m:251) Started keventMonitor [0x95814f8d0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513355,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513355+0000  localhost airportd[171]: (RunningBoardServices) [com.apple.runningboard:connection] Initializing connection",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513413,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513413+0000  localhost airportd[171]: (RunningBoardServices) [com.apple.runningboard:process] Removing all cached process handles",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513749,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513749+0000  localhost airportd[171]: (IO80211) Apple80211GetIfListCopy: @[6.040057] enter",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513751,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513751+0000  localhost airportd[171]: (IO80211) _getIfListCopy: enter @[6.040058]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513777,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513777+0000  localhost airportd[171]: (IO80211) _getIfListCopy/  7909: @[6.040085] getifaddrs nInterfaces[  9], count[  0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513778,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513778+0000  localhost airportd[171]: (IO80211) _getIfListCopy: @[6.040086] exit -3903/0xfffff0c1, total time [0.000027], ifCount[0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513778,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513778+0000  localhost airportd[171]: (IO80211) Apple80211GetIfListCopy: @[6.040086] exit -3903/0xfffff0c1, ifCount[0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.51378,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513780+0000  localhost airportd[171]: (IO80211) Apple80211GetVirtualIfListCopy: @[6.040089] enter",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.51378,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513781+0000  localhost airportd[171]: (IO80211) _getIfListCopy: enter @[6.040089]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513788,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513788+0000  localhost airportd[171]: (IO80211) _getIfListCopy/  7909: @[6.040097] getifaddrs nInterfaces[  9], count[  0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513788,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513788+0000  localhost airportd[171]: (IO80211) _getIfListCopy: @[6.040097] exit -3903/0xfffff0c1, total time [0.000007], ifCount[0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.513789,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.513789+0000  localhost airportd[171]: (IO80211) Apple80211GetVirtualIfListCopy: @[6.040097] exit -3903/0xfffff0c1, ifCount[0]",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515308,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515308+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.040258] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515344,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515344+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041628] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515366,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515366+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041653] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515371,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515372+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041677] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515373,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515373+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041681] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515375,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515375+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041682] [iflist] <private> is a valid network interface, but was not a valid 80211 interface (non80211=<private>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515429,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515430+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041684] [iflist] Updating Apple80211 interfaces took [0.002073], waited [0.000034], reason: (init), scnet: [0.000214] ((\n    lo0,\n    gif0,\n    stf0,\n    anpi0,\n    XHC12,\n    en1",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.297,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": ")), ifnames: [0.000227] ((null)), vifnames: [0.000010] ((null)), apple80211Map: ((\n    \"\"",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.297,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": ")), eligibleForRemoval: ({(",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.297,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": ")})",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515486,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515486+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] @[6.041780] [iflist] (SCNetConfig) Updating SystemConfiguration interfaces took [0.000038], waited [0.000028], reason=init, apple80211IntfNames: ((",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733718.297,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "))",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.515928,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.515928+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] RECV START MONITORING EVENT [INTERFACE ADDED] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc intf=(null))",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.520866,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.520867+0000  localhost airportd[171]: (RunningBoardServices) [com.apple.runningboard:connection] Sending handshake request attempt #1 to server",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.52088,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.520880+0000  localhost airportd[171]: (RunningBoardServices) [com.apple.runningboard:connection] Creating connection to com.apple.runningboard",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.528697,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.528697+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130d00] activating connection: mach=true listener=false peer=false name=com.apple.runningboard",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.541128,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.541128+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE ADDED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=37777 info=<redacted>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.541748,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.541748+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] END REQ [INTERFACE ADDED EVENT] took 0.000610583s (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=37777 err=0 reply=(null)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.542827,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.542827+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] RECV START MONITORING EVENT [INTERFACE REMOVED] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc intf=(null))",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.543031,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.543031+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE REMOVED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=C9F8E info=<redacted>)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.543184,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.543184+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] END REQ [INTERFACE REMOVED EVENT] took 0.000140041s (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=C9F8E err=0 reply=(null)",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.544,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.544000+0000  localhost airportd[171]: <_initCommandService> Configuring per-boot WiFi device UUID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.544141,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.544141+0000  localhost airportd[171]: (IO80211) [com.apple.WiFiManager:] Info: <airport[171]> __addDeviceUUID: Adding WiFi-specific device UUID",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.55003,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.550030+0000  localhost airportd[171]: <_initCommandService> Enabling temporarily disabled known networks",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.550032,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.550032+0000  localhost airportd[171]: Initialized XPC service",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.551132,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.551132+0000  localhost airportd[171]: (libxpc.dylib) [com.apple.xpc:connection] [0x958130f00] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@1v3",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.55212,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.552120+0000  localhost airportd[171]: (IO80211) Apple80211GetIfListCopy: @[6.078428] enter",
+    "source": "/var/log"
+  },
+  {
+    "_time": 1798733515.552121,
+    "datatype": "macos_syslog_files",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
+    "_raw": "2026-12-31 16:11:55.552121+0000  localhost airportd[171]: (IO80211) _getIfListCopy: enter @[6.078429]",
+    "source": "/var/log"
+  }
+]
