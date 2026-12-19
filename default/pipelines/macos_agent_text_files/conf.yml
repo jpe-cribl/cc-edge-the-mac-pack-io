@@ -2,16 +2,16 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Normalizes routing fields for local vendor agent logs.
+description: Defaults sourcetype to datatype and assigns the security index from Pack variables for local vendor agent logs.
 functions:
   - id: comment
-    description: Summarizes vendor file normalization.
+    description: Documents that sourcetype defaults to datatype and index comes from Pack variables.
     filter: "true"
     disabled: false
     conf:
-      comment: Preserves vendor text while assigning a sourcetype from the File Source ID.
+      comment: Sourcetype defaults to datatype; index comes from Pack variables.
   - id: eval
-    description: Assigns the security index and file sourcetype.
+    description: Defaults sourcetype to datatype and assigns the security index from Pack variables.
     filter: "true"
     disabled: false
     conf:
@@ -19,12 +19,4 @@ functions:
         - name: index
           value: "C.vars.vct_index_security"
         - name: sourcetype
-          value: >-
-            typeof __inputId === 'string' ? ({
-              in_macos_file_jamf_pro: 'jamf:pro:log',
-              in_macos_file_intune: 'microsoft:intune:log',
-              in_macos_file_defender: 'microsoft:defender:log',
-              in_macos_file_munki: 'munki:log',
-              in_macos_file_santa: 'santa:log',
-              in_macos_file_okta_device_access: 'okta:device_access:log'
-            })[__inputId.split('.').pop().replace(/^file:/, '')] : undefined
+          value: sourcetype || datatype
