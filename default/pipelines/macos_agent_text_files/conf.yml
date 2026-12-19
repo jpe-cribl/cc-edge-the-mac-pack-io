@@ -2,29 +2,15 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Normalizes routing fields for local vendor agent logs.
+description: >-
+  Receives vendor management and security agent text events from the Pack's
+  macos_agent_text_files Sources. Events pass through unchanged.
 functions:
   - id: comment
-    description: Summarizes vendor file normalization.
+    description: Documents unchanged passthrough for vendor agent text events.
     filter: "true"
     disabled: false
     conf:
-      comment: Preserves vendor text while assigning a sourcetype from the File Source ID.
-  - id: eval
-    description: Assigns the security index and file sourcetype.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        - name: index
-          value: "C.vars.vct_index_security"
-        - name: sourcetype
-          value: >-
-            typeof __inputId === 'string' ? ({
-              in_macos_file_jamf_pro: 'jamf:pro:log',
-              in_macos_file_intune: 'microsoft:intune:log',
-              in_macos_file_defender: 'microsoft:defender:log',
-              in_macos_file_munki: 'munki:log',
-              in_macos_file_santa: 'santa:log',
-              in_macos_file_okta_device_access: 'okta:device_access:log'
-            })[__inputId.split('.').pop().replace(/^file:/, '')] : undefined
+      comment: >-
+        Receives vendor management and security agent text events from the Pack's
+        macos_agent_text_files Sources. Events pass through unchanged.

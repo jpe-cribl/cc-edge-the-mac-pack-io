@@ -2,21 +2,15 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Assigns security output metadata to macOS Unified Log events.
+description: >-
+  Receives macOS Unified Log events from the Pack's macos_unified_logs Sources.
+  Events pass through unchanged.
 functions:
   - id: comment
-    description: Summarizes the Unified Log processing.
+    description: Documents unchanged passthrough for Unified Log events.
     filter: "true"
     disabled: false
     conf:
-      comment: Preserves Apple Unified Log fields and assigns the security index and sourcetype.
-  - id: eval
-    description: Assigns the shared Unified Log sourcetype and security index.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        - name: sourcetype
-          value: "'macos:unified_log'"
-        - name: index
-          value: C.vars.vct_index_security
+      comment: >-
+        Receives macOS Unified Log events from the Pack's macos_unified_logs Sources.
+        Events pass through unchanged.

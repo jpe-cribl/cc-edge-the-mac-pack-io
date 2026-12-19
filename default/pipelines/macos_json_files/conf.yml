@@ -2,26 +2,15 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Labels osquery results and snapshot JSON lines by filename.
+description: >-
+  Receives osquery result and snapshot events from the Pack's macos_json_files
+  Sources. Events pass through unchanged.
 functions:
   - id: comment
-    description: Summarizes vendor file normalization.
+    description: Documents unchanged passthrough for osquery events.
     filter: "true"
     disabled: false
     conf:
-      comment: Preserves the original JSON record and identifies the osquery result type.
-  - id: eval
-    description: Assigns the security index and file sourcetype.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        - name: index
-          value: "C.vars.vct_index_security"
-        - name: sourcetype
-          value: >-
-            ({
-              'osqueryd.results.log': 'osquery:results',
-              'osqueryd.snapshots.log': 'osquery:snapshots'
-            })[typeof __baseFilename === 'string' ? __baseFilename
-            : (typeof source === 'string' ? source.split('/').pop() : '')]
+      comment: >-
+        Receives osquery result and snapshot events from the Pack's macos_json_files
+        Sources. Events pass through unchanged.

@@ -2,24 +2,15 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds per-file sourcetypes and the macOS security index to system, install, sudo, and Wi-Fi logs.
+description: >-
+  Receives macOS system, install, sudo, and Wi-Fi log events from the Pack's
+  macos_syslog_files Sources. Events pass through unchanged.
 functions:
   - id: comment
     filter: "true"
     disabled: false
-    description: Describes log-file processing.
+    description: Documents unchanged passthrough for file logs.
     conf:
-      comment: Preserve file log payloads and classify them by Source ID.
-  - id: eval
-    filter: "true"
-    disabled: false
-    description: Assigns the configured security index and Source-specific sourcetype.
-    conf:
-      add:
-        - name: index
-          value: C.vars.vct_index_security
-        - name: sourcetype
-          value: >-
-            ({'in_macos_file_system_log':'macos:system_log','in_macos_file_install_log':'macos:install_log',
-            'in_macos_file_sudo_log':'macos:sudo_log','in_macos_file_wifi_log':'macos:wifi_log'})
-            [(typeof __inputId === 'string' ? __inputId : '').split('.').pop()]
+      comment: >-
+        Receives macOS system, install, sudo, and Wi-Fi log events from the Pack's
+        macos_syslog_files Sources. Events pass through unchanged.

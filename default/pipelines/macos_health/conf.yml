@@ -2,39 +2,15 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Stamps Splunk-canonical fields (index, sourcetype) on macOS health events.
+description: >-
+  Receives macOS health and system metrics events from the Pack's macos_health Sources.
+  Events pass through unchanged.
 functions:
   - id: comment
     filter: "true"
     disabled: false
     conf:
-      comment: Maps health source IDs to canonical macOS sourcetypes and indexes.
-    description: Documents health source mappings.
-  - id: eval
-    description: Maps source IDs to their canonical macOS sourcetypes.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        # Explicit per-source-ID map, not a fallback chain: an unmatched source
-        # (e.g. a new input added without updating this map) is left with
-        # sourcetype undefined so it is visibly wrong rather than guessed. Keep
-        # these names canonical for the downstream Splunk TA props stanzas.
-        - name: sourcetype
-          value: >-
-            ({
-            'in_macos_ul_stability': 'macos:unified_log',
-            'in_macos_system_metrics': 'macos:system:metrics'
-            })[__inputId.split('.').pop()]
-  - id: eval
-    description: Routes performance events to mac_perf and other events to os.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        # System Metrics events route to mac_perf; other telemetry stays in os.
-        - name: index
-          value: >-
-            ['macos:system:metrics'].includes(sourcetype)
-            ? 'mac_perf'
-            : C.vars.vct_index_health
+      comment: >-
+        Receives macOS health and system metrics events from the Pack's macos_health Sources.
+        Events pass through unchanged.
+    description: Documents unchanged passthrough for health and system metrics events.
