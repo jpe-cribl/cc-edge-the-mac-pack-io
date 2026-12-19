@@ -34,3 +34,5 @@ functions:
           value: "C.vars.vct_index_security"
         - name: sourcetype
           value: sourcetype || datatype
+      remove:
+        - __ocsf
