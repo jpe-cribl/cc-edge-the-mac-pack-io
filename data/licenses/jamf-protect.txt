@@ -1,4 +1,4 @@
-Source: https://github.com/jamf/jamfprotect/blob/999823472492eab1f82bee26d0f4d7be773ca8a3/LICENSE | SHA256: 0e7bba30b0636ecfe452e58d6a3b40343ce8ffdeb584d8b3605bc09b10c1ff68
+Source: https://github.com/jamf/jamfprotect/blob/999823472492eab1f82bee26d0f4d7be773ca8a3/LICENSE
 
 MIT License
 
