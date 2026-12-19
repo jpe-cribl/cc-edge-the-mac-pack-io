@@ -2,20 +2,30 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Defaults sourcetype to datatype and assigns indexes from Pack variables for macOS health events.
+description: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns health or mac_perf indexes.
 functions:
   - id: comment
+    description: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns health or mac_perf indexes.
     filter: "true"
     disabled: false
     conf:
-      comment: Sourcetype defaults to datatype; index comes from Pack variables, with mac_perf retained for performance events.
-    description: Documents that sourcetype defaults to datatype and index comes from Pack variables, with mac_perf retained for performance events.
+      comment: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns health or mac_perf indexes.
   - id: eval
-    description: Defaults sourcetype to datatype and assigns index from Pack variables, with mac_perf retained for performance events.
+    description: Adds OCSF constants and macOS/Apple product defaults while preserving sourcetype and health-index routing.
     filter: "true"
     disabled: false
     conf:
       add:
+        - name: metadata.version
+          value: "'1.10.0'"
+        - name: device.os.name
+          value: "'macOS'"
+        - name: device.os.type_id
+          value: 300
+        - name: metadata.product.name
+          value: "'macOS'"
+        - name: metadata.product.vendor_name
+          value: "'Apple'"
         - name: sourcetype
           value: sourcetype || datatype
         # System Metrics events route to mac_perf; other telemetry stays in os.
