@@ -1,0 +1,3 @@
+[
+  {"_raw":"{\"caid\":\"example\",\"eventType\":\"GPProcessEvent\",\"host\":{\"hostname\":\"sample-mac\"}}","source":"/var/log/JamfProtect.log","datatype":"macos_json_files","vct_log_category":"jamf_protect","vct_log_class":"agent_operational","host":"sample-mac","sourcetype":"macos_json_files","index":"macos_security"}
+]
