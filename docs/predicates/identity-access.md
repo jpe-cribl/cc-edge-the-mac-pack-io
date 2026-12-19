@@ -83,8 +83,3 @@ CONTAINS[c] "authenticated"))
 - T1021.005 — VNC
 
 `Verification: syntax ok · 3d matches 4 · status observed`
-
-## Deferred categories
-
-See the [privilege escalation and account management predicates](identity-access-deferred.md)
-for syntax, attribution, and verification history.
