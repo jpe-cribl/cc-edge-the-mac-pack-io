@@ -9,6 +9,8 @@ inputs:
     streamtags: []
     readMode: newest
     predicate: >-
+      (process == "loginwindow" AND subsystem == "com.apple.loginwindow.logging"
+      AND eventMessage CONTAINS[c] "Screen unlock succeeded") OR
       (processImagePath BEGINSWITH "/System/Library/CoreServices" AND process ==
       "loginwindow" AND eventMessage CONTAINS[c] "INCORRECT") OR (process ==
       "Jamf Connect" AND eventMessage CONTAINS[c] "Authentication failed") OR
