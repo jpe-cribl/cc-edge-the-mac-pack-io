@@ -11,6 +11,8 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 **Initial research:** documented before local verification
 
 ```text
+(process == "loginwindow" AND subsystem == "com.apple.loginwindow.logging"
+AND eventMessage CONTAINS[c] "Screen unlock succeeded") OR
 (processImagePath BEGINSWITH "/System/Library/CoreServices" AND process ==
 "loginwindow" AND eventMessage CONTAINS[c] "INCORRECT") OR (process ==
 "Jamf Connect" AND eventMessage CONTAINS[c] "Authentication failed") OR
@@ -39,6 +41,9 @@ eventMessage CONTAINS[c] "authentication succeeded"))
   - `cloud_idp_authentication_bypass_and_local_user_authentication.yaml`
   - `mfa_through_jc_login_window_failure.yaml`
 - The exact Jamf MFA failure predicate is included in the predicate block.
+- Observed on a reference Mac (macOS 27.2): `loginwindow` logs
+  `Screen unlock succeeded` once for each successful screen unlock. The
+  `authd`, `coreauthd` and AppSSO clauses matched no events there in 30 days.
 
 **ATT&CK:**
 
