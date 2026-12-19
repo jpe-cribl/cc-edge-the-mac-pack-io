@@ -1,9 +1,9 @@
 [
-  {"sourcetype":"macos:unified_log","index":"os","process":"kernel"},
-  {"sourcetype":"macos:unified_log","index":"os","process":"modelmanagerd"},
-  {"sourcetype":"macos:system:metrics","index":"mac_perf","_value":0.42},
-  {"sourcetype":"macos:system:metrics","index":"mac_perf","_value":2147483648},
-  {"sourcetype":"macos:unified_log","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"ReportCrash","eventMessage":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports","user":"example_user","_raw":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports"},
-  {"sourcetype":"macos:unified_log","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"thermalmonitord","subsystem":"com.apple.thermalmonitord","eventMessage":"Thermal state changed","user":"<private>","_raw":"Thermal state changed for <private>"},
-  {"sourcetype":"macos:unified_log","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"DumpPanic","eventMessage":"Diagnostic output: /Users/Shared/report","_raw":"Diagnostic output: /Users/Shared/report"}
+  {"sourcetype":"macos_health","index":"os","process":"kernel"},
+  {"sourcetype":"macos_health","index":"os","process":"modelmanagerd"},
+  {"sourcetype":"macos_health","index":"mac_perf","_value":0.42},
+  {"sourcetype":"macos_health","index":"mac_perf","_value":2147483648},
+  {"sourcetype":"macos_health","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"ReportCrash","eventMessage":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports","user":"example_user","_raw":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports"},
+  {"sourcetype":"macos_health","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"thermalmonitord","subsystem":"com.apple.thermalmonitord","eventMessage":"Thermal state changed","user":"<private>","_raw":"Thermal state changed for <private>"},
+  {"sourcetype":"macos_health","index":"os","datatype":"macos_health","vct_log_category":"stability","vct_log_class":"health","process":"DumpPanic","eventMessage":"Diagnostic output: /Users/Shared/report","_raw":"Diagnostic output: /Users/Shared/report"}
 ]
