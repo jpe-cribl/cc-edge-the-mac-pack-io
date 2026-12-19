@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF 1.10.0 macOS constants and Jamf Pro, Munki, and Santa product metadata, defaults sourcetype to datatype, and assigns the security index.
+description: Adds OCSF 1.10.0 macOS constants and Jamf Pro and Munki product metadata, defaults sourcetype to datatype, and assigns the security index.
 functions:
   - id: comment
-    description: Adds OCSF 1.10.0 macOS constants and Jamf Pro, Munki, and Santa product metadata, defaults sourcetype to datatype, and assigns the security index.
+    description: Adds OCSF 1.10.0 macOS constants and Jamf Pro and Munki product metadata, defaults sourcetype to datatype, and assigns the security index.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF 1.10.0 macOS constants and Jamf Pro, Munki, and Santa product metadata, defaults sourcetype to datatype, and assigns the security index.
+      comment: Adds OCSF 1.10.0 macOS constants and Jamf Pro and Munki product metadata, defaults sourcetype to datatype, and assigns the security index.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"
@@ -17,7 +17,7 @@ functions:
     conf:
       add:
         - name: __ocsf
-          value: "({ in_macos_file_jamf_pro: { product: 'Jamf Pro', vendor: 'Jamf' }, in_macos_file_munki: { product: 'Munki', vendor: 'Munki' }, in_macos_file_santa: { product: 'Santa', vendor: 'North Pole Security' } }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})"
+          value: "({ in_macos_file_jamf_pro: { product: 'Jamf Pro', vendor: 'Jamf' }, in_macos_file_munki: { product: 'Munki', vendor: 'Munki' } }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})"
   - id: eval
     description: Adds OCSF 1.10.0 defaults without overwriting existing values.
     filter: "true"

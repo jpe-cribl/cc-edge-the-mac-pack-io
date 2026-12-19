@@ -12,7 +12,7 @@ need without writing predicates or file paths yourself.
   a narrow predicate, so Edge collects only matching events.
 - **System and vendor log files**: `system.log`, `install.log`, `sudo.log`,
   `wifi.log`, and the local logs of Jamf Pro, Microsoft Intune, Microsoft
-  Defender for Endpoint, Munki, osquery, Santa, and Okta Device Access.
+  Defender for Endpoint, Munki, osquery, and Okta Device Access.
 - **Host health**: stability events (panics, jetsam, memory pressure,
   thermal, GPU hangs) and native macOS System Metrics.
 
@@ -71,12 +71,11 @@ end of existing files.
 | `in_macos_file_defender` | `/Library/Logs/Microsoft/mdatp` | `*.log` | 60 s |
 | `in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
 | `in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
-| `in_macos_file_santa` | `/var/db/santa` | `santa.log*` | 60 s |
 | `in_macos_file_okta_device_access` | `/var/log/com.okta.deviceaccess` | `OktaDeviceAccess.log` | 60 s |
 
 A vendor Source collects only when that product is installed and writes the
 file: Jamf Protect needs a file log endpoint, osquery its filesystem logger,
-Santa file logging, and `sudo.log` a dedicated sudo log file.
+and `sudo.log` a dedicated sudo log file.
 
 ### Health
 
@@ -112,12 +111,12 @@ itself writes `<private>` for private Unified Log values.
 | --- | --- | --- | --- |
 | `macos_unified_logs` | Security Unified Logs | `macos:unified_log` | `vct_index_security` |
 | `macos_syslog_files` | System log files | `macos:system_log`, `macos:install_log`, `macos:sudo_log`, `macos:wifi_log` | `vct_index_security` |
-| `macos_agent_text_files` | Jamf, Intune, Defender, Munki, Santa, Okta | One per product, listed below | `vct_index_security` |
+| `macos_agent_text_files` | Jamf, Intune, Defender, Munki, Okta | One per product, listed below | `vct_index_security` |
 | `macos_json_files` | osquery | `osquery:results`, `osquery:snapshots` | `vct_index_security` |
 | `macos_health` | Stability, System Metrics | `macos:unified_log`, `macos:system:metrics` | `vct_index_health`; System Metrics use `mac_perf` |
 
 Vendor sourcetypes: `jamf:pro:log`, `microsoft:intune:log`,
-`microsoft:defender:log`, `munki:log`, `santa:log`, and
+`microsoft:defender:log`, `munki:log`, and
 `okta:device_access:log`.
 
 | Variable | Default | Sets |
@@ -195,7 +194,7 @@ export, and deploy.
   remote access, login items, XProtect, TCC, system extensions, log
   tampering, Application Firewall, disk image mounts, and MDM profiles.
 - New File Monitor Sources for system, installer, sudo, and Wi-Fi logs and
-  for Jamf Pro, Intune, Defender, Munki, osquery, Santa, and Okta Device
+  for Jamf Pro, Intune, Defender, Munki, osquery, and Okta Device
   Access.
 - Removed every Exec Source. Power and thermal metrics moved to The Mac Pack
   Extension (Power); `macmon` moved to The Mac Pack Extension (Detailed GPU).
