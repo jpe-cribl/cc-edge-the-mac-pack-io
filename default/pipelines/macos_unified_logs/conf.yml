@@ -28,29 +28,26 @@ functions:
               in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
-    description: Adds OCSF fields and Source-specific class and Sigma values while preserving routing defaults.
+    description: Adds OCSF 1.10.0 defaults without overwriting existing values, plus Source class and Sigma values where mapped.
     filter: "true"
     disabled: false
     conf:
       add:
-        - name: metadata.version
-          value: "'1.10.0'"
-        - name: device.os.name
-          value: "'macOS'"
-        - name: device.os.type_id
-          value: 300
-        - name: metadata.product.name
+        - name: metadata
           value: >-
-            (metadata && metadata.product && metadata.product.name) || __ocsf.product || 'macOS'
-        - name: metadata.product.vendor_name
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: __ocsf.product || 'macOS', vendor_name: __ocsf.vendor || 'Apple' }, metadata && metadata.product) })
+        - name: device
           value: >-
-            (metadata && metadata.product && metadata.product.vendor_name) || __ocsf.vendor || 'Apple'
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
         - name: category_uid
-          value: category_uid || __ocsf.category_uid
+          value: >-
+            (category_uid === null || typeof category_uid === 'undefined') ? __ocsf.category_uid : category_uid
         - name: class_uid
-          value: class_uid || __ocsf.class_uid
+          value: >-
+            (class_uid === null || typeof class_uid === 'undefined') ? __ocsf.class_uid : class_uid
         - name: vct_sigma_category
-          value: vct_sigma_category || __ocsf.sigma
+          value: >-
+            (vct_sigma_category === null || typeof vct_sigma_category === 'undefined') ? __ocsf.sigma : vct_sigma_category
         - name: sourcetype
           value: sourcetype || datatype
         - name: index

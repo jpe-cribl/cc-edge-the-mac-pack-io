@@ -36,8 +36,8 @@ Extension (Detailed GPU)**.
 
 | Source | Collects |
 | --- | --- |
-| `in_macos_ul_authentication` | OS and agent logins (ATT&CK T1078, T1110) |
-| `in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins (T1021.004, T1021.005) |
+| `in_macos_ul_authentication` | OS and agent logins |
+| `in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
 | `in_macos_ul_login_items_persistence` | Login item and launch item changes |
 | `in_macos_ul_xprotect` | XProtect detections and remediation |
 | `in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
@@ -47,10 +47,12 @@ Extension (Detailed GPU)**.
 | `in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
 | `in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
 
-Each Source tags its events with `vct_log_category`, `vct_log_class`, and,
-where it applies, `vct_mitre_coverage`. ATT&CK tags describe telemetry
-coverage, not detections. The exact predicates, their sources, and the
-events observed on a reference Mac are in the
+Each Pipeline adds OCSF 1.10.0 defaults for `metadata.version`,
+`metadata.product.name`, `metadata.product.vendor_name`, `device.os.name`, and
+`device.os.type_id`. `category_uid` and `class_uid` are added only for mapped
+Sources. `vct_sigma_category` is added only for XProtect and Jamf Protect
+(antivirus) and Application Firewall (firewall). The exact predicates, their
+sources, and the events observed on a reference Mac are in the
 [predicate reference][predicates].
 
 ### System and vendor log files

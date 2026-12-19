@@ -19,23 +19,17 @@ functions:
         - name: __ocsf
           value: "({ in_macos_file_jamf_pro: { product: 'Jamf Pro', vendor: 'Jamf' }, in_macos_file_munki: { product: 'Munki', vendor: 'Munki' }, in_macos_file_santa: { product: 'Santa', vendor: 'North Pole Security' } }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})"
   - id: eval
-    description: Adds OCSF constants and Source-specific product metadata while preserving routing defaults.
+    description: Adds OCSF 1.10.0 defaults without overwriting existing values.
     filter: "true"
     disabled: false
     conf:
       add:
-        - name: metadata.version
-          value: "'1.10.0'"
-        - name: device.os.name
-          value: "'macOS'"
-        - name: device.os.type_id
-          value: 300
-        - name: metadata.product.name
+        - name: metadata
           value: >-
-            (metadata && metadata.product && metadata.product.name) || __ocsf.product || 'macOS'
-        - name: metadata.product.vendor_name
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: __ocsf.product || 'macOS', vendor_name: __ocsf.vendor || 'Apple' }, metadata && metadata.product) })
+        - name: device
           value: >-
-            (metadata && metadata.product && metadata.product.vendor_name) || __ocsf.vendor || 'Apple'
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
         - name: index
           value: "C.vars.vct_index_security"
         - name: sourcetype

@@ -11,21 +11,17 @@ functions:
     conf:
       comment: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns health or mac_perf indexes.
   - id: eval
-    description: Adds OCSF constants and macOS/Apple product defaults while preserving sourcetype and health-index routing.
+    description: Adds OCSF 1.10.0 defaults without overwriting existing values.
     filter: "true"
     disabled: false
     conf:
       add:
-        - name: metadata.version
-          value: "'1.10.0'"
-        - name: device.os.name
-          value: "'macOS'"
-        - name: device.os.type_id
-          value: 300
-        - name: metadata.product.name
-          value: "'macOS'"
-        - name: metadata.product.vendor_name
-          value: "'Apple'"
+        - name: metadata
+          value: >-
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: 'macOS', vendor_name: 'Apple' }, metadata && metadata.product) })
+        - name: device
+          value: >-
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
         - name: sourcetype
           value: sourcetype || datatype
         # System Metrics events route to mac_perf; other telemetry stays in os.
