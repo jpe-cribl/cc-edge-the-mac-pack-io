@@ -83,5 +83,3 @@ CONTAINS[c] "authenticated"))
 - T1021.005 — VNC
 
 `Verification: syntax ok · 3d matches 4 · status observed`
-
-## Deferred categories

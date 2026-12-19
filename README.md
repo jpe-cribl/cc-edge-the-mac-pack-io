@@ -146,9 +146,10 @@ One reference profile ships in `data/mdm/`:
   (`SystemPolicyAllFiles`) through MDM. Set its path and code requirement to
   the installed Edge binary's (`codesign --display -r -`, the text after
   `designated =>`). See [Apple PPPC][pppc].
+
 Replace the example identifiers and UUIDs and run `plutil -lint` before
 uploading. Pilot on one Mac per macOS version, and roll back by disabling the
-Sources before removing the profiles.
+Sources before removing the profile.
 
 ## Upgrades
 
