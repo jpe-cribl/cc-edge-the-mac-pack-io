@@ -27,12 +27,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'authentication'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1078', 'T1110']"
 
   in_macos_ul_remote_access:
     type: apple_unified_logs
@@ -55,12 +49,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'remote_access'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1021.004', 'T1021.005']"
 
   in_macos_ul_stability:
     type: apple_unified_logs
@@ -84,10 +72,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_health'"
-      - name: vct_log_category
-        value: "'stability'"
-      - name: vct_log_class
-        value: "'health'"
 
   # Native 4.18 Source: collects host CPU/memory/network/disk metrics.
   # Replaces the v0.2 exec sources: macos-memory-pressure, macos-vm-stat,
@@ -103,10 +87,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_health'"
-      - name: vct_log_category
-        value: "'system_metrics'"
-      - name: vct_log_class
-        value: "'health'"
 
   in_macos_file_system_log:
     type: file
@@ -125,12 +105,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_syslog_files'"
-      - name: vct_log_category
-        value: "'system_log'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1543.001', 'T1543.004']"
 
   in_macos_file_install_log:
     type: file
@@ -149,12 +123,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_syslog_files'"
-      - name: vct_log_category
-        value: "'install_log'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1204.002']"
 
   in_macos_file_sudo_log:
     type: file
@@ -173,12 +141,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_syslog_files'"
-      - name: vct_log_category
-        value: "'sudo_log'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1548.003']"
 
   in_macos_file_wifi_log:
     type: file
@@ -197,10 +159,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_syslog_files'"
-      - name: vct_log_category
-        value: "'wifi_log'"
-      - name: vct_log_class
-        value: "'agent_operational'"
 
   in_macos_ul_login_items_persistence:
     type: apple_unified_logs
@@ -217,12 +175,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'login_items_persistence'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1547.015','T1543.001','T1543.004']"
 
   in_macos_ul_xprotect:
     type: apple_unified_logs
@@ -237,12 +189,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'xprotect'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1204','T1685']"
 
   in_macos_ul_tcc_privacy:
     type: apple_unified_logs
@@ -259,12 +205,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'tcc_privacy'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1548.006']"
 
   in_macos_ul_system_extensions:
     type: apple_unified_logs
@@ -282,12 +222,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'system_extensions'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1547.006','T1685']"
 
   in_macos_ul_log_tampering:
     type: apple_unified_logs
@@ -304,12 +238,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'log_tampering'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1685.006']"
 
   in_macos_ul_application_firewall:
     type: apple_unified_logs
@@ -330,12 +258,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'application_firewall'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1686']"
   in_macos_ul_volume_mounts:
     type: apple_unified_logs
     description: Collects disk image mount, unmount, and detach events.
@@ -351,12 +273,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'volume_mounts'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1052.001','T1553.001']"
   in_macos_ul_mdm_profiles:
     type: apple_unified_logs
     description: Collects configuration profile installation and manual MDM removal events.
@@ -374,12 +290,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-      - name: vct_log_category
-        value: "'mdm_profiles'"
-      - name: vct_log_class
-        value: "'security_event'"
-      - name: vct_mitre_coverage
-        value: "['T1072','T1685']"
 
   in_macos_file_jamf_pro:
     type: file
@@ -398,10 +308,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_agent_text_files'"
-      - name: vct_log_category
-        value: "'jamf_pro'"
-      - name: vct_log_class
-        value: "'agent_operational'"
 
   in_macos_file_jamf_protect:
     type: file
@@ -420,10 +326,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_json_files'"
-      - name: vct_log_category
-        value: "'jamf_protect'"
-      - name: vct_log_class
-        value: "'agent_operational'"
 
   in_macos_file_munki:
     type: file
@@ -443,10 +345,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_agent_text_files'"
-      - name: vct_log_category
-        value: "'munki'"
-      - name: vct_log_class
-        value: "'agent_operational'"
 
   in_macos_file_osquery:
     type: file
@@ -466,10 +364,6 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_json_files'"
-      - name: vct_log_category
-        value: "'osquery'"
-      - name: vct_log_class
-        value: "'agent_operational'"
 
   in_macos_file_santa:
     type: file
@@ -488,7 +382,3 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_agent_text_files'"
-      - name: vct_log_category
-        value: "'santa'"
-      - name: vct_log_class
-        value: "'agent_operational'"

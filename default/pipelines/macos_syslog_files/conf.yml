@@ -2,20 +2,26 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Defaults sourcetype to datatype and assigns the security index from Pack variables to system, install, sudo, and Wi-Fi logs.
+description: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
 functions:
   - id: comment
+    description: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
     filter: "true"
     disabled: false
-    description: Documents that sourcetype defaults to datatype and index comes from Pack variables.
     conf:
-      comment: Sourcetype defaults to datatype; index comes from Pack variables.
+      comment: Adds OCSF 1.10.0 macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
   - id: eval
+    description: Adds OCSF 1.10.0 defaults without overwriting existing values.
     filter: "true"
     disabled: false
-    description: Defaults sourcetype to datatype and assigns the configured security index from Pack variables.
     conf:
       add:
+        - name: metadata
+          value: >-
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: 'macOS', vendor_name: 'Apple' }, metadata && metadata.product) })
+        - name: device
+          value: >-
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
         - name: index
           value: C.vars.vct_index_security
         - name: sourcetype
