@@ -366,21 +366,3 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_json_files'"
-
-  in_macos_file_santa:
-    type: file
-    description: Collects Santa event log files with the configured file logger.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    mode: manual
-    interval: 60
-    path: "/var/db/santa"
-    depth: 0
-    filenames:
-      - "*/santa.log*"
-    tailOnly: true
-    metadata:
-      - name: datatype
-        value: "'macos_agent_text_files'"
