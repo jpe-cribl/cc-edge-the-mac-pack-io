@@ -2719,7 +2719,7 @@
     "_time": 1798733515.541128,
     "datatype": "macos_syslog_files",
     "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
-    "_raw": "2026-12-31 16:11:55.541128+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE ADDED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=37777 info=<redacted>)",
+    "_raw": "2026-12-31 16:11:55.541128+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE ADDED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=37777 info=ExampleWiFi)",
     "source": "/var/log"
   },
   {
@@ -2740,7 +2740,7 @@
     "_time": 1798733515.543031,
     "datatype": "macos_syslog_files",
     "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_wifi_log",
-    "_raw": "2026-12-31 16:11:55.543031+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE REMOVED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=C9F8E info=<redacted>)",
+    "_raw": "2026-12-31 16:11:55.543031+0000  localhost airportd[171]: (CoreWiFi) [com.apple.WiFiManager:] [corewifi] BEGIN REQ [INTERFACE REMOVED EVENT] (pid=0 proc=airportd bundleID=(null) codesignID=(null) service=com.apple.private.corewifi.internal-xpc qos=21 intf=(null) uuid=C9F8E info=ExampleWiFi)",
     "source": "/var/log"
   },
   {
