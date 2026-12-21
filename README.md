@@ -190,8 +190,9 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 | --- | --- |
 | `in_apple_unified_logs` | `in_macos_ul_stability` |
 | `in_system_metrics` | `in_macos_system_metrics` |
-| `macos-thermal`, `macos-power-metrics`, `macos-power-battery` | [Power extension][power] |
-| `macos-wired-memory`, `macmon` | [Power extension][power] |
+| `macos-thermal`, `macos-power-battery` | [Power extension][power] |
+| `macos-wired-memory`, `macmon` | [GPU extension][gpu] |
+| `macos-power-metrics` | Removed; `macmon` reports the same power rails |
 | `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Removed; `in_macos_ul_stability` covers `ReportCrash` |
 
 To roll back, remove this Pack, restore the old Pack from your export, and
@@ -201,7 +202,7 @@ deploy.
 
 | Version | Changes |
 | --- | --- |
-| 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power moved to an [extension][power]. |
+| 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
 | 0.5.0 | Added the `macmon` Exec Source. |
 | 0.4.0 | Fixed the Unified Log and powermetrics Sources. Added crash report and wired memory Sources. |
 | 0.3.1 | Moved the Pipeline to Cribl's on-disk layout. |
@@ -256,6 +257,7 @@ This pack is licensed under the
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
 [pppc]: https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol
 [power]: https://github.com/jpe-cribl/cc-edge-macos-power-thermal-io/releases
+[gpu]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
 [repo]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
 [slack]: https://cribl-community.slack.com
 [badge-ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml/badge.svg?branch=main
