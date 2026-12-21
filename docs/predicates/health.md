@@ -4,7 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Stability
 
-**Source id:** `in_macos_ul_stability`
+**Source id:** `vct_in_macos_ul_stability`
 
 **Class:** `health`
 

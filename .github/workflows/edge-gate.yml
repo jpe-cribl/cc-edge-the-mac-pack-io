@@ -135,7 +135,7 @@ jobs:
       - name: Enable the Unified Log Source
         shell: bash
         env:
-          EDGE_SOURCE: in_macos_ul_stability
+          EDGE_SOURCE: vct_in_macos_ul_stability
         run: &enable-source >-
           jq -ec --arg id "$EDGE_SOURCE"
           '.items[] | select(.id == $id) | del(.criblSourceProvenance) | .disabled = false'
@@ -147,7 +147,7 @@ jobs:
       - name: Verify a live Unified Log event
         shell: bash
         env:
-          EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.in_macos_ul_stability
+          EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.vct_in_macos_ul_stability
           EDGE_CAPTURE_SECONDS: '60'
         run: &verify-capture >-
           jq -nc --arg id "$EDGE_INPUT_ID" --arg marker "${EDGE_MARKER:-}"
@@ -172,7 +172,7 @@ jobs:
       - name: Enable the File Monitor Source
         shell: bash
         env:
-          EDGE_SOURCE: in_macos_file_system_log
+          EDGE_SOURCE: vct_in_macos_file_system_log
         run: *enable-source
 
       - name: Generate a File Monitor marker
@@ -188,7 +188,7 @@ jobs:
       - name: Verify the live File Monitor marker
         shell: bash
         env:
-          EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_system_log
+          EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.vct_in_macos_file_system_log
           EDGE_CAPTURE_SECONDS: '50'
         run: *verify-capture
 

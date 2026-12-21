@@ -1,25 +1,25 @@
-macos_health:
-  id: macos_health
-  sampleName: macos_health.json
+vct_macos_health:
+  id: vct_macos_health
+  sampleName: vct_macos_health.json
   description: Events from a reference Mac and a GitHub-hosted macOS runner.
   numEvents: 200
-macos_unified_logs:
-  id: macos_unified_logs
-  sampleName: macos_unified_logs.json
+vct_macos_unified_logs:
+  id: vct_macos_unified_logs
+  sampleName: vct_macos_unified_logs.json
   description: Events from a reference Mac and a GitHub-hosted macOS runner.
   numEvents: 214
-macos_syslog_files:
-  id: macos_syslog_files
-  sampleName: macos_syslog_files.json
+vct_macos_syslog_files:
+  id: vct_macos_syslog_files
+  sampleName: vct_macos_syslog_files.json
   description: Events from a reference Mac and a GitHub-hosted macOS runner.
   numEvents: 400
-macos_agent_text_files:
-  id: macos_agent_text_files
-  sampleName: macos_agent_text_files.json
+vct_macos_agent_text_files:
+  id: vct_macos_agent_text_files
+  sampleName: vct_macos_agent_text_files.json
   description: Events from a GitHub-hosted macOS runner.
   numEvents: 38
-macos_json_files:
-  id: macos_json_files
-  sampleName: macos_json_files.json
+vct_macos_json_files:
+  id: vct_macos_json_files
+  sampleName: vct_macos_json_files.json
   description: Includes Jamf's public samples (MIT) and a public osquery capture.
   numEvents: 7

@@ -2,266 +2,266 @@
   {
     "_time": 1798733698.346,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.346Z ### Starting managedsoftwareupdate run: custom ###",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.348,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.348Z Starting...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.357,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.357Z WARNING: Client is configured to use the default repo (http://munki/repo), which is insecure. Client could be trivially compromised when off your organization's network. Consider using a non-default URL, and preferably an https:// URL.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.405,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.405Z Looking for local Munki repo server...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.406,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.406Z Using insecure default URL: http://munki/repo",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.823,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.823Z ### Beginning managed software check ###",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.824,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.824Z Checking for available updates...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.825,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.825Z No client identifier specified. Trying default manifest resolution...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.825,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.825Z Requesting manifest example...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733698.826,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:58.826Z Getting manifest example...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.003,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.003Z Download error -1003: A server with the specified hostname could not be found.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.011,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.011Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.011,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.011Z Headers: [:]",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.012,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.012Z Manifest example not found...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.012,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.012Z Requesting manifest example...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.012,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.012Z Getting manifest example...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.031,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.031Z Download error -1003: A server with the specified hostname could not be found.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.034,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.034Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.034,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.034Z Headers: [:]",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.034,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.034Z Manifest example not found...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.035,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.035Z Requesting manifest ZT6GQYMVNL...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.037,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.037Z Getting manifest ZT6GQYMVNL...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.07,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.070Z Download error -1003: A server with the specified hostname could not be found.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.083,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.083Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.083,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.083Z Headers: [:]",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.085,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.085Z Manifest ZT6GQYMVNL not found...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.086,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.086Z Requesting manifest site_default...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.087,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.087Z Getting manifest site_default...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.101,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.101Z Download error -1003: A server with the specified hostname could not be found.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.102,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.102Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.103,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.103Z Headers: [:]",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.104,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.104Z ERROR: Could not retrieve managed install primary manifest: There was a connection error: -1003: A server with the specified hostname could not be found.",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.105,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.105Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.106,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.106Z Finishing...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.107,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.107Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.108,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.108Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733699.109,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:14:59.109Z Saving application inventory...",
     "source": "/Library/Managed Installs/Logs"
   },
   {
     "_time": 1798733700.459,
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.in_macos_file_munki",
+    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki",
     "_raw": "2026-12-31 16:15:00.459Z ### Ending managedsoftwareupdate run ###",
     "source": "/Library/Managed Installs/Logs"
   }

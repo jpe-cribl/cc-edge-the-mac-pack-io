@@ -4,7 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Jamf agents
 
-**Source id:** `in_macos_ul_jamf_agents`
+**Source id:** `vct_in_macos_ul_jamf_agents`
 
 **Class:** `agent_operational`
 
@@ -69,7 +69,7 @@ installed)`
 
 ## CrowdStrike Falcon
 
-**Source id:** `in_macos_ul_crowdstrike_falcon`
+**Source id:** `vct_in_macos_ul_crowdstrike_falcon`
 
 **Class:** `agent_operational`
 

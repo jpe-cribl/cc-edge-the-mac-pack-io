@@ -4,7 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Application firewall
 
-**Source id:** `in_macos_ul_application_firewall`
+**Source id:** `vct_in_macos_ul_application_firewall`
 
 **Class:** `security_event`
 
@@ -37,7 +37,7 @@ eventMessage CONTAINS[c]
 
 ## Network configuration changes
 
-**Source id:** `in_macos_ul_network_config_changes`
+**Source id:** `vct_in_macos_ul_network_config_changes`
 
 **Class:** `security_event`
 
@@ -68,7 +68,7 @@ configuration change)`
 
 ## Outbound file transfer
 
-**Source id:** `in_macos_ul_file_transfer_outbound`
+**Source id:** `vct_in_macos_ul_file_transfer_outbound`
 
 **Class:** `security_event`
 
@@ -99,7 +99,7 @@ transfer)`
 
 ## Volume mounts
 
-**Source id:** `in_macos_ul_volume_mounts`
+**Source id:** `vct_in_macos_ul_volume_mounts`
 
 **Class:** `security_event`
 
@@ -129,7 +129,7 @@ category == "Default" AND (eventMessage CONTAINS
 
 ## MDM profiles
 
-**Source id:** `in_macos_ul_mdm_profiles`
+**Source id:** `vct_in_macos_ul_mdm_profiles`
 
 **Class:** `security_event`
 

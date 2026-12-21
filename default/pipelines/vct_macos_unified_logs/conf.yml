@@ -19,13 +19,13 @@ functions:
         - name: __ocsf
           value: >-
             ({
-              in_macos_ul_authentication: { category_uid: 3, class_uid: 3002 },
-              in_macos_ul_remote_access: { category_uid: 3, class_uid: 3002 },
-              in_macos_ul_log_tampering: { category_uid: 1, class_uid: 1008 },
-              in_macos_ul_mdm_profiles: { category_uid: 5, class_uid: 5019 },
-              in_macos_ul_login_items_persistence: { category_uid: 1, class_uid: 1006 },
-              in_macos_ul_xprotect: { category_uid: 2, class_uid: 2004, sigma: 'antivirus' },
-              in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
+              vct_in_macos_ul_authentication: { category_uid: 3, class_uid: 3002 },
+              vct_in_macos_ul_remote_access: { category_uid: 3, class_uid: 3002 },
+              vct_in_macos_ul_log_tampering: { category_uid: 1, class_uid: 1008 },
+              vct_in_macos_ul_mdm_profiles: { category_uid: 5, class_uid: 5019 },
+              vct_in_macos_ul_login_items_persistence: { category_uid: 1, class_uid: 1006 },
+              vct_in_macos_ul_xprotect: { category_uid: 2, class_uid: 2004, sigma: 'antivirus' },
+              vct_in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
     description: Adds OCSF 1.10.0 defaults without overwriting existing values, plus Source class and Sigma values where mapped.
