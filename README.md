@@ -76,7 +76,7 @@ the end of existing files, so it collects only new lines.
 
 | Source | Folder | Files | Checks every |
 | --- | --- | --- | --- |
-| `vct_in_macos_file_system_log` | `/private/var/log` | `system.log` | 10 s |
+| `vct_in_macos_file_system_log` | `/var/log` | `system.log` | 10 s |
 | `vct_in_macos_file_install_log` | `/var/log` | `install.log` | 60 s |
 | `vct_in_macos_file_sudo_log` | `/var/log` | `sudo.log` | 60 s |
 | `vct_in_macos_file_wifi_log` | `/var/log` | `wifi.log` | 60 s |

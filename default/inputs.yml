@@ -99,7 +99,7 @@ inputs:
     description: Collects new messages from the macOS system log.
     mode: manual
     interval: 10
-    path: /private/var/log
+    path: /var/log
     depth: 0
     filenames:
       - "*/system.log"
