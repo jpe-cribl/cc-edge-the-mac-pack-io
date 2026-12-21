@@ -2,7 +2,7 @@
   {
     "_time": 1798731112.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:31:52.862647-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 240713728/240664576/-49152, res+swap = 1138986296/1138937144/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:31:52.862647-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 240713728/240664576/-49152, res+swap = 1138986296/1138937144/-49152",
@@ -17,7 +17,7 @@
   {
     "_time": 1798731115.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:31:55.650429-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25493504/25509888/16384, res+swap = 1298877296/1298877296/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:31:55.650429-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25493504/25509888/16384, res+swap = 1298877296/1298877296/0",
@@ -32,7 +32,7 @@
   {
     "_time": 1798731142.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:32:22.692998-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 238682112/238632960/-49152, res+swap = 1138675000/1138625848/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:32:22.692998-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 238682112/238632960/-49152, res+swap = 1138675000/1138625848/-49152",
@@ -47,7 +47,7 @@
   {
     "_time": 1798731145.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:32:25.651033-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 21856256/22282240/425984, res+swap = 1298959216/1298959216/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:32:25.651033-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 21856256/22282240/425984, res+swap = 1298959216/1298959216/0",
@@ -62,7 +62,7 @@
   {
     "_time": 1798731172.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:32:52.770739-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 131497984/137674752/6176768, res+swap = 1139510584/1139445048/-65536\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:32:52.770739-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 131497984/137674752/6176768, res+swap = 1139510584/1139445048/-65536",
@@ -77,7 +77,7 @@
   {
     "_time": 1798731175.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:32:55.551145-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 23609344/23609344/0, res+swap = 1298959216/1298959216/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:32:55.551145-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 23609344/23609344/0, res+swap = 1298959216/1298959216/0",
@@ -92,7 +92,7 @@
   {
     "_time": 1798731202.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:33:22.760982-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 157351936/157302784/-49152, res+swap = 1139215672/1139150136/-65536\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:33:22.760982-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 157351936/157302784/-49152, res+swap = 1139215672/1139150136/-65536",
@@ -107,7 +107,7 @@
   {
     "_time": 1798731205.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:33:25.549127-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 24412160/24412160/0, res+swap = 1298959216/1298959216/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:33:25.549127-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 24412160/24412160/0, res+swap = 1298959216/1298959216/0",
@@ -122,7 +122,7 @@
   {
     "_time": 1798731232.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:33:52.718982-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 157974528/157941760/-32768, res+swap = 1139248440/1139199288/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:33:52.718982-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 157974528/157941760/-32768, res+swap = 1139248440/1139199288/-49152",
@@ -137,7 +137,7 @@
   {
     "_time": 1798731235.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:33:55.550805-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 24363008/24363008/0, res+swap = 1297812336/1297812336/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:33:55.550805-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 24363008/24363008/0, res+swap = 1297812336/1297812336/0",
@@ -152,7 +152,7 @@
   {
     "_time": 1798731262.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:34:22.681972-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 158613504/158564352/-49152, res+swap = 1139281208/1139232056/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:34:22.681972-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 158613504/158564352/-49152, res+swap = 1139281208/1139232056/-49152",
@@ -167,7 +167,7 @@
   {
     "_time": 1798731265.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:34:25.550755-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 24395776/24395776/0, res+swap = 1297812336/1297812336/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:34:25.550755-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 24395776/24395776/0, res+swap = 1297812336/1297812336/0",
@@ -182,7 +182,7 @@
   {
     "_time": 1798731292.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:34:52.764088-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 160858112/160808960/-49152, res+swap = 1139379512/1139330360/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:34:52.764088-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 160858112/160808960/-49152, res+swap = 1139379512/1139330360/-49152",
@@ -197,7 +197,7 @@
   {
     "_time": 1798731295.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:34:55.551048-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 24428544/24428544/0, res+swap = 1297812336/1297812336/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:34:55.551048-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 24428544/24428544/0, res+swap = 1297812336/1297812336/0",
@@ -212,7 +212,7 @@
   {
     "_time": 1798731322.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:22.763225-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 161021952/160972800/-49152, res+swap = 1139445048/1139395896/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:22.763225-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 161021952/160972800/-49152, res+swap = 1139445048/1139395896/-49152",
@@ -227,7 +227,7 @@
   {
     "_time": 1798731325.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:25.550083-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 24461312/24461312/0, res+swap = 1297812336/1297812336/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:25.550083-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 24461312/24461312/0, res+swap = 1297812336/1297812336/0",
@@ -242,7 +242,7 @@
   {
     "_time": 1798731345.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:45.762933-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 381222912/381239296/16384, res+swap = 1486902264/1486902264/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:45.762933-0500",
     "eventMessage": "Memory pressure relief: Total: res = 381222912/381239296/16384, res+swap = 1486902264/1486902264/0",
@@ -257,7 +257,7 @@
   {
     "_time": 1798731345.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:45.762933-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:45.762933-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -272,7 +272,7 @@
   {
     "_time": 1798731352.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:52.680824-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 161120256/161071104/-49152, res+swap = 1139477816/1139428664/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:52.680824-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 161120256/161071104/-49152, res+swap = 1139477816/1139428664/-49152",
@@ -287,7 +287,7 @@
   {
     "_time": 1798731353.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:53.416643-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 426917888/426901504/-16384, res+swap = 1592104000/1592104000/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:53.416643-0500",
     "eventMessage": "Memory pressure relief: Total: res = 426917888/426901504/-16384, res+swap = 1592104000/1592104000/0",
@@ -302,7 +302,7 @@
   {
     "_time": 1798731353.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:53.416644-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:53.416644-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -317,7 +317,7 @@
   {
     "_time": 1798731355.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:55.451615-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25313280/25313280/0, res+swap = 1242303344/1242303344/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:55.451615-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25313280/25313280/0, res+swap = 1242303344/1242303344/0",
@@ -332,7 +332,7 @@
   {
     "_time": 1798731355.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:35:55.862501-0500\",\"eventMessage\":\"WebContent[8060] Memory pressure relief: Total: res = 95748096/148766720/53018624, res+swap = 240436592/171050328/-69386264\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:35:55.862501-0500",
     "eventMessage": "WebContent[8060] Memory pressure relief: Total: res = 95748096/148766720/53018624, res+swap = 240436592/171050328/-69386264",
@@ -347,7 +347,7 @@
   {
     "_time": 1798731361.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:01.362387-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 428228608/428212224/-16384, res+swap = 1591841856/1591841856/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:01.362387-0500",
     "eventMessage": "Memory pressure relief: Total: res = 428228608/428212224/-16384, res+swap = 1591841856/1591841856/0",
@@ -362,7 +362,7 @@
   {
     "_time": 1798731361.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:01.362388-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:01.362388-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -377,7 +377,7 @@
   {
     "_time": 1798731371.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:11.332838-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 431734784/431718400/-16384, res+swap = 1592153176/1592153176/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:11.332838-0500",
     "eventMessage": "Memory pressure relief: Total: res = 431734784/431718400/-16384, res+swap = 1592153176/1592153176/0",
@@ -392,7 +392,7 @@
   {
     "_time": 1798731371.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:11.332839-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:11.332839-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -407,7 +407,7 @@
   {
     "_time": 1798731373.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:13.718063-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 161054720/155336704/-5718016, res+swap = 503713728/502484064/-1229664\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":22357,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:13.718063-0500",
     "eventMessage": "Memory pressure relief: Total: res = 161054720/155336704/-5718016, res+swap = 503713728/502484064/-1229664",
@@ -422,7 +422,7 @@
   {
     "_time": 1798731373.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:13.718064-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":22357,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:13.718064-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -437,7 +437,7 @@
   {
     "_time": 1798731382.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:22.762725-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 162283520/162234368/-49152, res+swap = 1139363128/1139313976/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:22.762725-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 162283520/162234368/-49152, res+swap = 1139363128/1139313976/-49152",
@@ -452,7 +452,7 @@
   {
     "_time": 1798731385.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:25.451335-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25804800/25804800/0, res+swap = 1242336112/1242336112/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:25.451335-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25804800/25804800/0, res+swap = 1242336112/1242336112/0",
@@ -467,7 +467,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.514394-0500\",\"eventMessage\":\"[0x100cf07d0] Session created.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.514394-0500",
     "eventMessage": "[0x100cf07d0] Session created.",
@@ -482,7 +482,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.514395-0500\",\"eventMessage\":\"[0x100cf07d0] Session created with XPC Service: com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.514395-0500",
     "eventMessage": "[0x100cf07d0] Session created with XPC Service: com.apple.ReportCrashService",
@@ -497,7 +497,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.514416-0500\",\"eventMessage\":\"[0x7b3b0ec000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.514416-0500",
     "eventMessage": "[0x7b3b0ec000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService",
@@ -512,7 +512,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.514573-0500\",\"eventMessage\":\"[0x100cf07d0] Session activated\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.514573-0500",
     "eventMessage": "[0x100cf07d0] Session activated",
@@ -527,7 +527,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736241-0500\",\"eventMessage\":\"post-RCS thread qos drop 21 -> 17\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736241-0500",
     "eventMessage": "post-RCS thread qos drop 21 -> 17",
@@ -542,7 +542,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736242-0500\",\"eventMessage\":\"No post reporting operations data found in XPC reply (result=5)\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83757,\"messageType\":\"Error\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736242-0500",
     "eventMessage": "No post reporting operations data found in XPC reply (result=5)",
@@ -557,7 +557,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736257-0500\",\"eventMessage\":\"[0x7b3b0ec000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736257-0500",
     "eventMessage": "[0x7b3b0ec000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()",
@@ -572,7 +572,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736257-0500\",\"eventMessage\":\"[0x100cf07d0] Session canceled.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736257-0500",
     "eventMessage": "[0x100cf07d0] Session canceled.",
@@ -587,7 +587,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736285-0500\",\"eventMessage\":\"[0x100cf07d0] Disposing of session\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736285-0500",
     "eventMessage": "[0x100cf07d0] Disposing of session",
@@ -602,7 +602,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736503-0500\",\"eventMessage\":\"[0x10421b3c0] Session created.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736503-0500",
     "eventMessage": "[0x10421b3c0] Session created.",
@@ -617,7 +617,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736504-0500\",\"eventMessage\":\"[0x10421b3c0] Session created with XPC Service: com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736504-0500",
     "eventMessage": "[0x10421b3c0] Session created with XPC Service: com.apple.ReportCrashService",
@@ -632,7 +632,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736536-0500\",\"eventMessage\":\"[0x10421b630] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736536-0500",
     "eventMessage": "[0x10421b630] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService",
@@ -647,7 +647,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.736697-0500\",\"eventMessage\":\"[0x10421b3c0] Session activated\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.736697-0500",
     "eventMessage": "[0x10421b3c0] Session activated",
@@ -662,7 +662,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.864060-0500\",\"eventMessage\":\"post-RCS thread qos drop 21 -> 17\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.864060-0500",
     "eventMessage": "post-RCS thread qos drop 21 -> 17",
@@ -677,7 +677,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.864062-0500\",\"eventMessage\":\"No post reporting operations data found in XPC reply (result=5)\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83768,\"messageType\":\"Error\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.864062-0500",
     "eventMessage": "No post reporting operations data found in XPC reply (result=5)",
@@ -692,7 +692,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.864077-0500\",\"eventMessage\":\"[0x10421b630] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.864077-0500",
     "eventMessage": "[0x10421b630] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()",
@@ -707,7 +707,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.864077-0500\",\"eventMessage\":\"[0x10421b3c0] Session canceled.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.864077-0500",
     "eventMessage": "[0x10421b3c0] Session canceled.",
@@ -722,7 +722,7 @@
   {
     "_time": 1798731401.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:41.865416-0500\",\"eventMessage\":\"[0x10421b3c0] Disposing of session\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:41.865416-0500",
     "eventMessage": "[0x10421b3c0] Disposing of session",
@@ -737,7 +737,7 @@
   {
     "_time": 1798731412.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:52.722457-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 162906112/162856960/-49152, res+swap = 1139412280/1139363128/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:52.722457-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 162906112/162856960/-49152, res+swap = 1139412280/1139363128/-49152",
@@ -752,7 +752,7 @@
   {
     "_time": 1798731415.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:36:55.550671-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25804800/25804800/0, res+swap = 1242303344/1242303344/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:36:55.550671-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25804800/25804800/0, res+swap = 1242303344/1242303344/0",
@@ -767,7 +767,7 @@
   {
     "_time": 1798731442.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:37:22.762720-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 163446784/163397632/-49152, res+swap = 1139330360/1139281208/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:37:22.762720-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 163446784/163397632/-49152, res+swap = 1139330360/1139281208/-49152",
@@ -782,7 +782,7 @@
   {
     "_time": 1798731445.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:37:25.550910-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25853952/25853952/0, res+swap = 1297369968/1297369968/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:37:25.550910-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25853952/25853952/0, res+swap = 1297369968/1297369968/0",
@@ -797,7 +797,7 @@
   {
     "_time": 1798731472.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:37:52.761677-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 165429248/165380096/-49152, res+swap = 1139395896/1139346744/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:37:52.761677-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 165429248/165380096/-49152, res+swap = 1139395896/1139346744/-49152",
@@ -812,7 +812,7 @@
   {
     "_time": 1798731475.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:37:55.522096-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25886720/25886720/0, res+swap = 1297369968/1297369968/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:37:55.522096-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25886720/25886720/0, res+swap = 1297369968/1297369968/0",
@@ -827,7 +827,7 @@
   {
     "_time": 1798731502.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:22.762503-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 165724160/165675008/-49152, res+swap = 1139461432/1139412280/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:22.762503-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 165724160/165675008/-49152, res+swap = 1139461432/1139412280/-49152",
@@ -842,7 +842,7 @@
   {
     "_time": 1798731505.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:25.451334-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25919488/25919488/0, res+swap = 1242319728/1242319728/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:25.451334-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25919488/25919488/0, res+swap = 1242319728/1242319728/0",
@@ -857,7 +857,7 @@
   {
     "_time": 1798731515.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:35.992544-0500\",\"eventMessage\":\"Memory pressure relief: Total: res = 464093184/464093184/0, res+swap = 1351750792/1351750792/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:35.992544-0500",
     "eventMessage": "Memory pressure relief: Total: res = 464093184/464093184/0, res+swap = 1351750792/1351750792/0",
@@ -872,7 +872,7 @@
   {
     "_time": 1798731515.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:35.992544-0500\",\"eventMessage\":\"Received memory pressure event: 16, system vm pressure critical: 0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:35.992544-0500",
     "eventMessage": "Received memory pressure event: 16, system vm pressure critical: 0",
@@ -887,7 +887,7 @@
   {
     "_time": 1798731532.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:52.761901-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 164642816/164610048/-32768, res+swap = 1139494200/1139445048/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:52.761901-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 164642816/164610048/-32768, res+swap = 1139494200/1139445048/-49152",
@@ -902,7 +902,7 @@
   {
     "_time": 1798731535.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:38:55.451921-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 22560768/23134208/573440, res+swap = 1242434416/1242434416/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:38:55.451921-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 22560768/23134208/573440, res+swap = 1242434416/1242434416/0",
@@ -917,7 +917,7 @@
   {
     "_time": 1798731554.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:14.966433-0500\",\"eventMessage\":\"[0x100cf07d0] Session created.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:14.966433-0500",
     "eventMessage": "[0x100cf07d0] Session created.",
@@ -932,7 +932,7 @@
   {
     "_time": 1798731554.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:14.966434-0500\",\"eventMessage\":\"[0x100cf07d0] Session created with XPC Service: com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:14.966434-0500",
     "eventMessage": "[0x100cf07d0] Session created with XPC Service: com.apple.ReportCrashService",
@@ -947,7 +947,7 @@
   {
     "_time": 1798731554.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:14.966454-0500\",\"eventMessage\":\"[0x7b3b0ec000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:14.966454-0500",
     "eventMessage": "[0x7b3b0ec000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService",
@@ -962,7 +962,7 @@
   {
     "_time": 1798731554.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:14.966644-0500\",\"eventMessage\":\"[0x100cf07d0] Session activated\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:14.966644-0500",
     "eventMessage": "[0x100cf07d0] Session activated",
@@ -977,7 +977,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.241974-0500\",\"eventMessage\":\"post-RCS thread qos drop 21 -> 17\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.241974-0500",
     "eventMessage": "post-RCS thread qos drop 21 -> 17",
@@ -992,7 +992,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.241976-0500\",\"eventMessage\":\"No post reporting operations data found in XPC reply (result=5)\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83757,\"messageType\":\"Error\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.241976-0500",
     "eventMessage": "No post reporting operations data found in XPC reply (result=5)",
@@ -1007,7 +1007,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242002-0500\",\"eventMessage\":\"[0x7b3b0ec000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242002-0500",
     "eventMessage": "[0x7b3b0ec000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()",
@@ -1022,7 +1022,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242003-0500\",\"eventMessage\":\"[0x100cf07d0] Session canceled.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242003-0500",
     "eventMessage": "[0x100cf07d0] Session canceled.",
@@ -1037,7 +1037,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242196-0500\",\"eventMessage\":\"[0x10421b950] Session created.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242196-0500",
     "eventMessage": "[0x10421b950] Session created.",
@@ -1052,7 +1052,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242197-0500\",\"eventMessage\":\"[0x10421b950] Session created with XPC Service: com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242197-0500",
     "eventMessage": "[0x10421b950] Session created with XPC Service: com.apple.ReportCrashService",
@@ -1067,7 +1067,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242213-0500\",\"eventMessage\":\"[0x7b050c8000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242213-0500",
     "eventMessage": "[0x7b050c8000] activating connection: mach=false listener=false peer=false name=com.apple.ReportCrashService",
@@ -1082,7 +1082,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242224-0500\",\"eventMessage\":\"[0x100cf07d0] Disposing of session\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83757,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242224-0500",
     "eventMessage": "[0x100cf07d0] Disposing of session",
@@ -1097,7 +1097,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.242500-0500\",\"eventMessage\":\"[0x10421b950] Session activated\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.242500-0500",
     "eventMessage": "[0x10421b950] Session activated",
@@ -1112,7 +1112,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.360425-0500\",\"eventMessage\":\"post-RCS thread qos drop 21 -> 17\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.360425-0500",
     "eventMessage": "post-RCS thread qos drop 21 -> 17",
@@ -1127,7 +1127,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.360426-0500\",\"eventMessage\":\"No post reporting operations data found in XPC reply (result=5)\",\"subsystem\":\"\",\"category\":\"\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"processID\":83768,\"messageType\":\"Error\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.360426-0500",
     "eventMessage": "No post reporting operations data found in XPC reply (result=5)",
@@ -1142,7 +1142,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.360457-0500\",\"eventMessage\":\"[0x7b050c8000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()\",\"subsystem\":\"com.apple.xpc\",\"category\":\"connection\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.360457-0500",
     "eventMessage": "[0x7b050c8000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()",
@@ -1157,7 +1157,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.360457-0500\",\"eventMessage\":\"[0x10421b950] Session canceled.\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.360457-0500",
     "eventMessage": "[0x10421b950] Session canceled.",
@@ -1172,7 +1172,7 @@
   {
     "_time": 1798731555.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:15.360773-0500\",\"eventMessage\":\"[0x10421b950] Disposing of session\",\"subsystem\":\"com.apple.xpc\",\"category\":\"session\",\"processImagePath\":\"/System/Library/CoreServices/ReportCrash\",\"senderImagePath\":\"/usr/lib/system/libxpc.dylib\",\"processID\":83768,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:15.360773-0500",
     "eventMessage": "[0x10421b950] Disposing of session",
@@ -1187,7 +1187,7 @@
   {
     "_time": 1798731562.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:22.766688-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 124469248/129449984/4980736, res+swap = 1139707192/1139641656/-65536\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:22.766688-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 124469248/129449984/4980736, res+swap = 1139707192/1139641656/-65536",
@@ -1202,7 +1202,7 @@
   {
     "_time": 1798731565.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:25.551026-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25329664/25329664/0, res+swap = 1242303344/1242303344/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:25.551026-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25329664/25329664/0, res+swap = 1242303344/1242303344/0",
@@ -1217,7 +1217,7 @@
   {
     "_time": 1798731577.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:37.581729-0500\",\"eventMessage\":\"0x7958b12308 - WebProcessPool::checkMemoryPressureStatus: System is at warning memory pressure level. WebContent processes will continue suspending aggressively.\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:37.581729-0500",
     "eventMessage": "0x7958b12308 - WebProcessPool::checkMemoryPressureStatus: System is at warning memory pressure level. WebContent processes will continue suspending aggressively.",
@@ -1232,7 +1232,7 @@
   {
     "_time": 1798731577.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:37.836047-0500\",\"eventMessage\":\"0x102dd2d78 - WebProcessPool::checkMemoryPressureStatus: System is at warning memory pressure level. WebContent processes will continue suspending aggressively.\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:37.836047-0500",
     "eventMessage": "0x102dd2d78 - WebProcessPool::checkMemoryPressureStatus: System is at warning memory pressure level. WebContent processes will continue suspending aggressively.",
@@ -1247,7 +1247,7 @@
   {
     "_time": 1798731592.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:52.715102-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 163282944/163233792/-49152, res+swap = 1139936568/1139871032/-65536\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:52.715102-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 163282944/163233792/-49152, res+swap = 1139936568/1139871032/-65536",
@@ -1262,7 +1262,7 @@
   {
     "_time": 1798731595.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:39:55.550011-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25247744/25247744/0, res+swap = 1242352496/1242352496/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:39:55.550011-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25247744/25247744/0, res+swap = 1242352496/1242352496/0",
@@ -1277,7 +1277,7 @@
   {
     "_time": 1798731622.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:40:22.681210-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 165822464/165789696/-32768, res+swap = 1139608888/1139559736/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:40:22.681210-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 165822464/165789696/-32768, res+swap = 1139608888/1139559736/-49152",
@@ -1292,7 +1292,7 @@
   {
     "_time": 1798731625.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:40:25.537252-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25296896/25296896/0, res+swap = 1297369968/1297369968/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:40:25.537252-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25296896/25296896/0, res+swap = 1297369968/1297369968/0",
@@ -1307,7 +1307,7 @@
   {
     "_time": 1798731652.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:40:52.747039-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 166625280/166592512/-32768, res+swap = 1139625272/1139576120/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:40:52.747039-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 166625280/166592512/-32768, res+swap = 1139625272/1139576120/-49152",
@@ -1322,7 +1322,7 @@
   {
     "_time": 1798731655.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:40:55.551683-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25329664/25362432/32768, res+swap = 1242286960/1242303344/16384\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:40:55.551683-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25329664/25362432/32768, res+swap = 1242286960/1242303344/16384",
@@ -1337,7 +1337,7 @@
   {
     "_time": 1798731682.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:41:22.674056-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 167051264/167018496/-32768, res+swap = 1139658040/1139608888/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:41:22.674056-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 167051264/167018496/-32768, res+swap = 1139658040/1139608888/-49152",
@@ -1352,7 +1352,7 @@
   {
     "_time": 1798731685.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:41:25.550933-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25395200/25411584/16384, res+swap = 1242286960/1242303344/16384\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:41:25.550933-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25395200/25411584/16384, res+swap = 1242286960/1242303344/16384",
@@ -1367,7 +1367,7 @@
   {
     "_time": 1798731712.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:41:52.761479-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 167329792/167280640/-49152, res+swap = 1139739960/1139690808/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:41:52.761479-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 167329792/167280640/-49152, res+swap = 1139739960/1139690808/-49152",
@@ -1382,7 +1382,7 @@
   {
     "_time": 1798731715.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:41:55.550557-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25444352/25444352/0, res+swap = 1297369968/1297369968/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:41:55.550557-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25444352/25444352/0, res+swap = 1297369968/1297369968/0",
@@ -1397,7 +1397,7 @@
   {
     "_time": 1798731742.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:22.763398-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 167395328/167346176/-49152, res+swap = 1139772728/1139723576/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:22.763398-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 167395328/167346176/-49152, res+swap = 1139772728/1139723576/-49152",
@@ -1412,7 +1412,7 @@
   {
     "_time": 1798731745.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:25.451733-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25526272/25526272/0, res+swap = 1242319728/1242319728/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:25.451733-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25526272/25526272/0, res+swap = 1242319728/1242319728/0",
@@ -1427,7 +1427,7 @@
   {
     "_time": 1798731765.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:45.064250-0500\",\"eventMessage\":\"WebContent[4133] Memory pressure relief: Total: res = 457785344/313655296/-144130048, res+swap = 472451088/320964624/-151486464\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:45.064250-0500",
     "eventMessage": "WebContent[4133] Memory pressure relief: Total: res = 457785344/313655296/-144130048, res+swap = 472451088/320964624/-151486464",
@@ -1442,7 +1442,7 @@
   {
     "_time": 1798731772.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:52.761214-0500\",\"eventMessage\":\"WebContent[61298] Memory pressure relief: Total: res = 167854080/167821312/-32768, res+swap = 1139854648/1139805496/-49152\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Library/CoreServices/Web App.app/Contents/MacOS/Web App\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":61257,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:52.761214-0500",
     "eventMessage": "WebContent[61298] Memory pressure relief: Total: res = 167854080/167821312/-32768, res+swap = 1139854648/1139805496/-49152",
@@ -1457,7 +1457,7 @@
   {
     "_time": 1798731775.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:55.451862-0500\",\"eventMessage\":\"WebContent[66386] Memory pressure relief: Total: res = 25542656/25542656/0, res+swap = 1242319728/1242319728/0\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:55.451862-0500",
     "eventMessage": "WebContent[66386] Memory pressure relief: Total: res = 25542656/25542656/0, res+swap = 1242319728/1242319728/0",
@@ -1472,7 +1472,7 @@
   {
     "_time": 1798731778.0,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "{\"timestamp\":\"2026-12-31 10:42:58.749049-0500\",\"eventMessage\":\"WebContent[4133] Memory pressure relief: Total: res = 312000512/310788096/-1212416, res+swap = 318687200/317474784/-1212416\",\"subsystem\":\"com.apple.WebKit\",\"category\":\"MemoryPressure\",\"processImagePath\":\"/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari\",\"senderImagePath\":\"/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit\",\"processID\":20302,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
     "timestamp": "2026-12-31 10:42:58.749049-0500",
     "eventMessage": "WebContent[4133] Memory pressure relief: Total: res = 312000512/310788096/-1212416, res+swap = 318687200/317474784/-1212416",
@@ -1487,7 +1487,7 @@
   {
     "_time": 1798733687.332,
     "datatype": "macos_health",
-    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_stability",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability",
     "_raw": "Couldn't connect to smc! error: 0xe00002f0",
     "eventMessage": "Couldn't connect to smc! error: 0xe00002f0",
     "processID": 119,
@@ -1497,14 +1497,14 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 52.2
   },
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 28.4,
     "mode": "user"
@@ -1512,7 +1512,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 23.7,
     "mode": "system"
@@ -1520,7 +1520,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 47.8,
     "mode": "idle"
@@ -1528,7 +1528,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4430692352,
@@ -1543,7 +1543,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 58.9,
     "node_memory_available_percent": 41.1
@@ -1551,7 +1551,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 315705,
     "node_vmstat_pgpgout": 2035,
@@ -1562,7 +1562,7 @@
   {
     "_time": 1798733698.32,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 244068352,
     "node_network_receive_errs_all_total": 0,
@@ -1576,7 +1576,7 @@
   {
     "_time": 1798733698.323,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 180666,
     "node_disk_read_bytes_all_total": 3949981184,
@@ -1586,7 +1586,7 @@
   {
     "_time": 1798733698.323,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -1594,7 +1594,7 @@
   {
     "_time": 1798733698.324,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -1606,7 +1606,7 @@
   {
     "_time": 1798733698.324,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 188,
     "node_boot_time_seconds": 1797696710,
@@ -1615,7 +1615,7 @@
   {
     "_time": 1798733698.324,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 22.32470703125,
     "node_load5": 23.3271484375,
@@ -1624,7 +1624,7 @@
   {
     "_time": 1798733698.324,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 502,
     "node_processes_threads": 1846
@@ -1632,14 +1632,14 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 54.1
   },
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 37.5,
     "mode": "user"
@@ -1647,7 +1647,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 16.5,
     "mode": "system"
@@ -1655,7 +1655,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 45.9,
     "mode": "idle"
@@ -1663,7 +1663,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4481368064,
@@ -1678,7 +1678,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 59.6,
     "node_memory_available_percent": 40.4
@@ -1686,7 +1686,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 316641,
     "node_vmstat_pgpgout": 2035,
@@ -1697,7 +1697,7 @@
   {
     "_time": 1798733708.325,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 244069376,
     "node_network_receive_errs_all_total": 0,
@@ -1711,7 +1711,7 @@
   {
     "_time": 1798733708.327,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 182737,
     "node_disk_read_bytes_all_total": 3971636736,
@@ -1721,7 +1721,7 @@
   {
     "_time": 1798733708.327,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -1729,7 +1729,7 @@
   {
     "_time": 1798733708.339,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -1741,7 +1741,7 @@
   {
     "_time": 1798733708.339,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 198,
     "node_boot_time_seconds": 1797696710,
@@ -1750,7 +1750,7 @@
   {
     "_time": 1798733708.339,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 19.27294921875,
     "node_load5": 22.640625,
@@ -1759,7 +1759,7 @@
   {
     "_time": 1798733708.339,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 501,
     "node_processes_threads": 1423
@@ -1767,14 +1767,14 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 32.6
   },
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 21.6,
     "mode": "user"
@@ -1782,7 +1782,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 11.1,
     "mode": "system"
@@ -1790,7 +1790,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 67.4,
     "mode": "idle"
@@ -1798,7 +1798,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4519346176,
@@ -1813,7 +1813,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 60.1,
     "node_memory_available_percent": 39.9
@@ -1821,7 +1821,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 318936,
     "node_vmstat_pgpgout": 2048,
@@ -1832,7 +1832,7 @@
   {
     "_time": 1798733718.331,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 244071424,
     "node_network_receive_errs_all_total": 0,
@@ -1846,7 +1846,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -1858,7 +1858,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 208,
     "node_boot_time_seconds": 1797696710,
@@ -1867,7 +1867,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 18.2119140625,
     "node_load5": 22.29248046875,
@@ -1876,7 +1876,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 507,
     "node_processes_threads": 1477
@@ -1884,7 +1884,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 184294,
     "node_disk_read_bytes_all_total": 4007362048,
@@ -1894,7 +1894,7 @@
   {
     "_time": 1798733718.333,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -1902,14 +1902,14 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 41.2
   },
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 26.4,
     "mode": "user"
@@ -1917,7 +1917,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 14.8,
     "mode": "system"
@@ -1925,7 +1925,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 58.8,
     "mode": "idle"
@@ -1933,7 +1933,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4437655552,
@@ -1948,7 +1948,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 59,
     "node_memory_available_percent": 41
@@ -1956,7 +1956,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 319579,
     "node_vmstat_pgpgout": 2048,
@@ -1967,7 +1967,7 @@
   {
     "_time": 1798733728.336,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 244092928,
     "node_network_receive_errs_all_total": 0,
@@ -1981,7 +1981,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -1993,7 +1993,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 218,
     "node_boot_time_seconds": 1797696710,
@@ -2002,7 +2002,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 17.32080078125,
     "node_load5": 21.9560546875,
@@ -2011,7 +2011,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 506,
     "node_processes_threads": 1435
@@ -2019,7 +2019,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 187043,
     "node_disk_read_bytes_all_total": 4028149248,
@@ -2029,7 +2029,7 @@
   {
     "_time": 1798733728.337,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -2037,14 +2037,14 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 56.1
   },
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 40,
     "mode": "user"
@@ -2052,7 +2052,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 16.1,
     "mode": "system"
@@ -2060,7 +2060,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 43.9,
     "mode": "idle"
@@ -2068,7 +2068,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4311236608,
@@ -2083,7 +2083,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 57.4,
     "node_memory_available_percent": 42.6
@@ -2091,7 +2091,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 320106,
     "node_vmstat_pgpgout": 2066,
@@ -2102,7 +2102,7 @@
   {
     "_time": 1798733738.343,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 244104192,
     "node_network_receive_errs_all_total": 0,
@@ -2116,7 +2116,7 @@
   {
     "_time": 1798733738.344,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 190449,
     "node_disk_read_bytes_all_total": 4079328768,
@@ -2126,7 +2126,7 @@
   {
     "_time": 1798733738.344,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -2134,7 +2134,7 @@
   {
     "_time": 1798733738.345,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -2146,7 +2146,7 @@
   {
     "_time": 1798733738.345,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 228,
     "node_boot_time_seconds": 1797696710,
@@ -2155,7 +2155,7 @@
   {
     "_time": 1798733738.345,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 15.43896484375,
     "node_load5": 21.39794921875,
@@ -2164,7 +2164,7 @@
   {
     "_time": 1798733738.345,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 508,
     "node_processes_threads": 1442
@@ -2172,14 +2172,14 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 34.4
   },
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 21.1,
     "mode": "user"
@@ -2187,7 +2187,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 13.3,
     "mode": "system"
@@ -2195,7 +2195,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 65.6,
     "mode": "idle"
@@ -2203,7 +2203,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4324016128,
@@ -2218,7 +2218,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 57.5,
     "node_memory_available_percent": 42.5
@@ -2226,7 +2226,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 321712,
     "node_vmstat_pgpgout": 2137,
@@ -2237,7 +2237,7 @@
   {
     "_time": 1798733748.348,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 245467136,
     "node_network_receive_errs_all_total": 0,
@@ -2251,7 +2251,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 193554,
     "node_disk_read_bytes_all_total": 4115708416,
@@ -2261,7 +2261,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -2269,7 +2269,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -2281,7 +2281,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 238,
     "node_boot_time_seconds": 1797696710,
@@ -2290,7 +2290,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 13.37890625,
     "node_load5": 20.7587890625,
@@ -2299,7 +2299,7 @@
   {
     "_time": 1798733748.349,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 517,
     "node_processes_threads": 1487
@@ -2307,14 +2307,14 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 31.3
   },
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 19.2,
     "mode": "user"
@@ -2322,7 +2322,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 12.1,
     "mode": "system"
@@ -2330,7 +2330,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 68.7,
     "mode": "idle"
@@ -2338,7 +2338,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_total_bytes": 7516192768,
     "node_memory_used_bytes": 4318855168,
@@ -2353,7 +2353,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_memory_used_percent": 57.5,
     "node_memory_available_percent": 42.5
@@ -2361,7 +2361,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_vmstat_pgpgin": 323007,
     "node_vmstat_pgpgout": 2167,
@@ -2372,7 +2372,7 @@
   {
     "_time": 1798733758.355,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_network_receive_bytes_all_total": 257200128,
     "node_network_receive_errs_all_total": 0,
@@ -2386,7 +2386,7 @@
   {
     "_time": 1798733758.356,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "nodename": "example",
     "release": "24.6.0",
@@ -2398,7 +2398,7 @@
   {
     "_time": 1798733758.356,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_uptime_seconds": 248,
     "node_boot_time_seconds": 1797696710,
@@ -2407,7 +2407,7 @@
   {
     "_time": 1798733758.356,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_load1": 12.109375,
     "node_load5": 20.240234375,
@@ -2416,7 +2416,7 @@
   {
     "_time": 1798733758.356,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_processes_state_all": 514,
     "node_processes_threads": 1461
@@ -2424,7 +2424,7 @@
   {
     "_time": 1798733758.357,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_disk_reads_completed_all_total": 195035,
     "node_disk_read_bytes_all_total": 4151556608,
@@ -2434,7 +2434,7 @@
   {
     "_time": 1798733758.357,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_filesystem_size_bytes_all": 343601577984,
     "node_filesystem_used_percent_all": 86.3
@@ -2442,14 +2442,14 @@
   {
     "_time": 1798733768.362,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_active_all": 34.1
   },
   {
     "_time": 1798733768.362,
     "datatype": "macos_health",
-    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.in_macos_system_metrics",
+    "__inputId": "system_metrics:visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics",
     "host": "example",
     "node_cpu_percent_all": 22.5,
     "mode": "user"

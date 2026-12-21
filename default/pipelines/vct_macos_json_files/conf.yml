@@ -19,8 +19,8 @@ functions:
         - name: __ocsf
           value: >-
             ({
-              in_macos_file_jamf_protect: { product: 'Jamf Protect', vendor: 'Jamf', category_uid: 2, class_uid: 2004, sigma: 'antivirus' },
-              in_macos_file_osquery: { product: 'osquery', vendor: 'osquery' },
+              vct_in_macos_file_jamf_protect: { product: 'Jamf Protect', vendor: 'Jamf', category_uid: 2, class_uid: 2004, sigma: 'antivirus' },
+              vct_in_macos_file_osquery: { product: 'osquery', vendor: 'osquery' },
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
     description: Adds OCSF 1.10.0 defaults without overwriting existing values, plus Source class and Sigma values where mapped.

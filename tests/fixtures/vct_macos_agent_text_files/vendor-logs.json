@@ -1,0 +1,7 @@
+[
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.vct_in_macos_file_jamf_pro","__baseFilename":"jamf.log","source":"/var/log/jamf.log","datatype":"macos_agent_text_files","host":"sample-mac","_raw":"jamf[700]: Checking for policies available to this computer"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.vct_in_macos_file_jamf_pro","__baseFilename":"jamf.log","source":"/var/log/jamf.log","datatype":"macos_agent_text_files","host":"sample-mac","_raw":"jamf[701]: Inventory submission completed"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki","__baseFilename":"ManagedSoftwareUpdate.log","source":"/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log","datatype":"macos_agent_text_files","host":"sample-mac","_raw":"Jan 12 2026 10:00:00 +0000 Starting managedsoftwareupdate run"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki","__baseFilename":"ManagedSoftwareUpdate.log","source":"/Library/Managed Installs/Logs/ManagedSoftwareUpdate.log","datatype":"macos_agent_text_files","host":"sample-mac","_raw":"Jan 12 2026 10:00:30 +0000 No pending items"},
+  {"__inputId":"file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki","__baseFilename":"Install.log","source":"/Library/Managed Installs/Logs/Install.log","datatype":"macos_agent_text_files","host":"sample-mac","_raw":"Jan 12 2026 10:01:05 +0000 Install of Example Package: SUCCESS"}
+]

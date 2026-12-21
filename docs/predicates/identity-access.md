@@ -4,9 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Authentication
 
-**Source id:** `in_macos_ul_authentication`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_authentication`
 
 **Initial research:** documented before local verification
 
@@ -55,9 +53,7 @@ eventMessage CONTAINS[c] "authentication succeeded"))
 
 ## Remote access
 
-**Source id:** `in_macos_ul_remote_access`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_remote_access`
 
 **Initial research:** observed sshd, 4 events/3d
 

@@ -3,8 +3,10 @@
 This corpus defines one focused macOS Unified Log Source per concern. It reuses
 local Jamf Protect predicate text where a source supplies a sound event clause.
 Predicate blocks wrap only between tokens outside quoted strings. Join wrapped
-lines with one space to reconstruct each one-line TSV predicate. A `TBD`
-predicate marks a category without a sound local clause.
+lines with one space to reconstruct each one-line predicate. A `TBD`
+predicate marks a category without a sound local clause. A block labeled
+"Candidate Source id (not shipped)" is research only; the Pack has no such
+Source.
 
 Pinned Jamf Protect commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`.
 Technique references use ATT&CK v20.1.
@@ -33,24 +35,24 @@ Retain earlier observations even when the latest window has no matches.
 
 ## Summary
 
-|category|class|ATT&CK v20.1|3d|24h|status|
-|---|---|---|---:|---:|---|
-|authentication|security_event|T1078,T1110|1|0|observed|
-|privilege_escalation|security_event|T1548.003,T1548.004|0|0|Later (syntax only)|
-|remote_access|security_event|T1021.004,T1021.005|4|0|observed|
-|account_management|security_event|T1136.001,T1098,T1564.002|0|0|Later (syntax only)|
-|login_items_persistence|security_event|T1547.015,T1543.001,T1543.004|110|84|observed|
-|gatekeeper|security_event|T1553.001|0|0|Later (syntax only)|
-|xprotect|security_event|T1204,T1685|8|54|observed|
-|tcc_privacy|security_event|T1548.006|1|0|observed|
-|mdm_profiles|security_event|T1072,T1685|80|76|observed|
-|application_firewall|security_event|T1686|203|0|observed|
-|network_config_changes|security_event|T1090|0|0|Later (syntax only)|
-|file_transfer_outbound|security_event|T1048,T1011|0|0|Later (syntax only)|
-|log_tampering|security_event|T1685.006|2|0|observed|
-|system_extensions|security_event|T1547.006,T1685|13|4|observed|
-|volume_mounts|security_event|T1052.001,T1553.001|15|6|observed|
-|filevault|security_event|T1685|0|0|Later (syntax only)|
-|jamf_agents|agent_operational|—|0|0|Later (syntax only)|
-|crowdstrike_falcon|agent_operational|—|0|0|Later (syntax only)|
-|stability|health|—|1224|2128|observed|
+|category|ATT&CK v20.1|3d|24h|status|
+|---|---|---:|---:|---|
+|authentication|T1078,T1110|1|0|observed|
+|privilege_escalation|T1548.003,T1548.004|0|0|Later (syntax only)|
+|remote_access|T1021.004,T1021.005|4|0|observed|
+|account_management|T1136.001,T1098,T1564.002|0|0|Later (syntax only)|
+|login_items_persistence|T1547.015,T1543.001,T1543.004|110|84|observed|
+|gatekeeper|T1553.001|0|0|Later (syntax only)|
+|xprotect|T1204,T1685|8|54|observed|
+|tcc_privacy|T1548.006|1|0|observed|
+|mdm_profiles|T1072,T1685|80|76|observed|
+|application_firewall|T1686|203|0|observed|
+|network_config_changes|T1090|0|0|Later (syntax only)|
+|file_transfer_outbound|T1048,T1011|0|0|Later (syntax only)|
+|log_tampering|T1685.006|2|0|observed|
+|system_extensions|T1547.006,T1685|13|4|observed|
+|volume_mounts|T1052.001,T1553.001|15|6|observed|
+|filevault|T1685|0|0|Later (syntax only)|
+|jamf_agents|—|0|0|Later (syntax only)|
+|crowdstrike_falcon|—|0|0|Later (syntax only)|
+|stability|—|1224|2128|observed|

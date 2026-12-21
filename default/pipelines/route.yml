@@ -2,55 +2,55 @@ id: default
 groups: {}
 comments: []
 routes:
-  - id: macos_health
-    name: macos_health
+  - id: vct_macos_health
+    name: vct_macos_health
     final: true
     disabled: false
-    pipeline: macos_health
+    pipeline: vct_macos_health
     description: macOS health telemetry Sources
     enableOutputExpression: false
     filter: "datatype=='macos_health'"
     clones: []
     output: __group
     targetContext: group
-  - id: macos_unified_logs
-    name: macos_unified_logs
+  - id: vct_macos_unified_logs
+    name: vct_macos_unified_logs
     final: true
     disabled: false
-    pipeline: macos_unified_logs
+    pipeline: vct_macos_unified_logs
     description: Security and agent telemetry from macOS Unified Logs.
     enableOutputExpression: false
     filter: "datatype=='macos_unified_logs'"
     clones: []
     output: __group
     targetContext: group
-  - id: macos_syslog_files
-    name: macos_syslog_files
+  - id: vct_macos_syslog_files
+    name: vct_macos_syslog_files
     final: true
     disabled: false
-    pipeline: macos_syslog_files
+    pipeline: vct_macos_syslog_files
     description: macOS system, install, sudo, and Wi-Fi file logs
     enableOutputExpression: false
     filter: "datatype=='macos_syslog_files'"
     clones: []
     output: __group
     targetContext: group
-  - id: macos_agent_text_files
-    name: macos_agent_text_files
+  - id: vct_macos_agent_text_files
+    name: vct_macos_agent_text_files
     final: true
     disabled: false
-    pipeline: macos_agent_text_files
+    pipeline: vct_macos_agent_text_files
     description: Vendor management and security agent text logs
     enableOutputExpression: false
     filter: "datatype=='macos_agent_text_files'"
     clones: []
     output: __group
     targetContext: group
-  - id: macos_json_files
-    name: macos_json_files
+  - id: vct_macos_json_files
+    name: vct_macos_json_files
     final: true
     disabled: false
-    pipeline: macos_json_files
+    pipeline: vct_macos_json_files
     description: osquery results and snapshots
     enableOutputExpression: false
     filter: "datatype=='macos_json_files'"
