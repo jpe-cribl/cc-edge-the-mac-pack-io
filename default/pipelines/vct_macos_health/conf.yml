@@ -22,6 +22,8 @@ functions:
         - name: device
           value: >-
             Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
+        - name: eventMessage
+          value: eventMessage || _raw
         - name: sourcetype
           value: sourcetype || datatype
         # System Metrics events go to the metrics index; other events go to the health index.
@@ -30,3 +32,32 @@ functions:
             (typeof __inputId === 'string' && __inputId.split('.').pop() === 'vct_in_macos_system_metrics')
             ? C.vars.vct_index_metrics
             : C.vars.vct_index_health
+  - id: serialize
+    description: Writes every collected and added field into _raw as JSON, so Destinations that send only _raw keep them
+    filter: "String(__inputId).startsWith('apple_unified_logs:')"
+    disabled: false
+    conf:
+      type: json
+      dstField: _raw
+      fields:
+        - "!_*"
+        - "!host"
+        - "!source"
+        - "!sourcetype"
+        - "!index"
+        - "!datatype"
+        - "*"
+  - id: eval
+    description: Removes the top-level copies of the fields now in _raw
+    filter: "String(__inputId).startsWith('apple_unified_logs:')"
+    disabled: false
+    conf:
+      keep:
+        - _*
+        - host
+        - source
+        - sourcetype
+        - index
+        - datatype
+      remove:
+        - "*"

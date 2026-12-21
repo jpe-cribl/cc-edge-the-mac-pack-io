@@ -34,7 +34,7 @@ events. It also suits IT teams who want Mac health data.
    **More > Packs**.
 2. Select **Add Pack**. Choose **Add from Dispensary**, or choose **Import
    from File** and upload the `.crbl` from the
-   [latest release](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases/latest).
+   [latest release][latest].
 3. Commit and deploy.
 
 Do not add this Pack as a Pipeline in the global Routes table. Its Sources
@@ -140,6 +140,12 @@ Each Pipeline adds these fields:
 - `vct_sigma_category`: `antivirus` for XProtect and Jamf Protect, and
   `firewall` for Application Firewall.
 
+Unified Log Pipelines then write every field into `_raw` as JSON, so
+Destinations that send only `_raw` keep `subsystem`, `process`, and the rest.
+The message is in `eventMessage`. Only `_time`, `host`, `source`,
+`sourcetype`, `index`, and `datatype` stay outside `_raw`. Log file events
+keep their original line.
+
 The Pack changes no collected values. macOS writes `<private>` in place of
 private Unified Log values.
 
@@ -170,6 +176,8 @@ back, turn off the Sources before you remove the profile.
   the file. Jamf Protect needs a file log endpoint. osquery needs its
   filesystem logger. `sudo.log` needs a dedicated sudo log file.
 - Jamf Pro ships without a sample event.
+- Raw-format file Destinations write only `_raw`, without the event time or
+  host. Use the JSON format there.
 
 ## Upgrades
 
@@ -207,8 +215,7 @@ deploy.
 | 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
 | 0.5.0 | Added the `macmon` Exec Source. |
 
-Full notes for each release are on the
-[releases page](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases).
+Full notes for each release are on the [releases page][latest].
 
 ## Sample events
 
@@ -247,8 +254,7 @@ issue or pull request in the [GitHub repository][repo], or connect with
 
 ## License
 
-This pack is licensed under the
-[Apache License 2.0](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE).
+This pack is licensed under the [Apache License 2.0][license].
 
 [predicates]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/docs/predicates.md
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/

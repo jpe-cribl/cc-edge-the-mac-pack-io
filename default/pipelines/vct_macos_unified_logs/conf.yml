@@ -48,9 +48,40 @@ functions:
         - name: vct_sigma_category
           value: >-
             (vct_sigma_category === null || typeof vct_sigma_category === 'undefined') ? __ocsf.sigma : vct_sigma_category
+        - name: eventMessage
+          value: eventMessage || _raw
         - name: sourcetype
           value: sourcetype || datatype
         - name: index
           value: C.vars.vct_index_security
       remove:
         - __ocsf
+  - id: serialize
+    description: Writes every collected and added field into _raw as JSON, so Destinations that send only _raw keep them
+    filter: "true"
+    disabled: false
+    conf:
+      type: json
+      dstField: _raw
+      fields:
+        - "!_*"
+        - "!host"
+        - "!source"
+        - "!sourcetype"
+        - "!index"
+        - "!datatype"
+        - "*"
+  - id: eval
+    description: Removes the top-level copies of the fields now in _raw
+    filter: "true"
+    disabled: false
+    conf:
+      keep:
+        - _*
+        - host
+        - source
+        - sourcetype
+        - index
+        - datatype
+      remove:
+        - "*"
