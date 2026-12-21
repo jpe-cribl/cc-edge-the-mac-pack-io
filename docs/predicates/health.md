@@ -6,8 +6,6 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 **Source id:** `vct_in_macos_ul_stability`
 
-**Class:** `health`
-
 **Initial research:** documented before local verification
 
 ```text

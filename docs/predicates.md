@@ -3,8 +3,10 @@
 This corpus defines one focused macOS Unified Log Source per concern. It reuses
 local Jamf Protect predicate text where a source supplies a sound event clause.
 Predicate blocks wrap only between tokens outside quoted strings. Join wrapped
-lines with one space to reconstruct each one-line TSV predicate. A `TBD`
-predicate marks a category without a sound local clause.
+lines with one space to reconstruct each one-line predicate. A `TBD`
+predicate marks a category without a sound local clause. A block labeled
+"Candidate Source id (not shipped)" is research only; the Pack has no such
+Source.
 
 Pinned Jamf Protect commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`.
 Technique references use ATT&CK v20.1.
