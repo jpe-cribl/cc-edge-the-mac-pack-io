@@ -58,7 +58,7 @@ The exact predicates are in the [predicate reference][predicates].
 
 | Source | Collects |
 | --- | --- |
-| `in_macos_ul_authentication` | Screen unlocks, successful and failed |
+| `in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
 | `in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
 | `in_macos_ul_login_items_persistence` | Login item and launch item changes |
 | `in_macos_ul_xprotect` | XProtect detections and remediation |
@@ -119,7 +119,7 @@ Each Pipeline adds these fields:
 - `sourcetype`: kept if the event already has one. Otherwise it is set to
   the `datatype` value. To use your own sourcetype, add it to the Source's
   **Fields**.
-- `index`: from the variables above.
+- `index`: from the variables above. System Metrics always use `mac_perf`.
 - OCSF 1.10.0 fields: `metadata.version`, `metadata.product.name`,
   `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
   The Pack fills these only when the event does not already have them.
