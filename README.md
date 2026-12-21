@@ -205,11 +205,6 @@ deploy.
 | --- | --- |
 | 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
 | 0.5.0 | Added the `macmon` Exec Source. |
-| 0.4.0 | Fixed the Unified Log and powermetrics Sources. Added crash report and wired memory Sources. |
-| 0.3.1 | Moved the Pipeline to Cribl's on-disk layout. |
-| 0.3.0 | Replaced six Exec Sources with native Unified Log and System Metrics Sources. |
-| 0.2.0 | Added the `mac-perf-snapshots` File Source. |
-| 0.1.0 | First release. |
 
 Full notes for each release are on the
 [releases page](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases).
