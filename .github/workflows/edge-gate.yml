@@ -11,7 +11,7 @@ jobs:
   edge-gate:
     name: Verify Mac Pack Sources on Cribl Edge
     runs-on: macos-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     env:
       CRIBL_HOST: http://127.0.0.1:9420
     steps:
@@ -148,20 +148,24 @@ jobs:
         shell: bash
         env:
           EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.in_macos_ul_stability
+          EDGE_DATATYPE: macos_health
           EDGE_CAPTURE_SECONDS: '60'
         run: &verify-capture >-
           jq -nc --arg id "$EDGE_INPUT_ID" --arg marker "${EDGE_MARKER:-}"
           --argjson duration "$EDGE_CAPTURE_SECONDS"
-          '{duration: $duration, level: 0, maxEvents: 1,
+          '{duration: $duration, level: 3, maxEvents: 1,
           filter: ("__inputId === " + ($id | @json) +
           (if $marker == "" then "" else " && (edge_gate === " + ($marker | @json)
           + " || (typeof _raw === \"string\" && _raw.includes(" + ($marker | @json) + ")))" end))}'
           | curl -fsS --noproxy '*' --max-time "$((EDGE_CAPTURE_SECONDS + 30))"
           --header "@$RUNNER_TEMP/edge-authorization" --header 'Content-Type: application/json'
           --header 'Accept: application/x-ndjson' --data-binary @- "$CRIBL_HOST/api/v1/system/capture"
-          | jq -es --arg id "$EDGE_INPUT_ID" --arg marker "${EDGE_MARKER:-}"
+          | jq -es --arg id "$EDGE_INPUT_ID" --arg marker "${EDGE_MARKER:-}" --arg datatype "$EDGE_DATATYPE"
           'any(.[]; .__inputId == $id and ($marker == "" or .edge_gate == $marker
-          or (._raw | strings | contains($marker))))'
+          or (._raw | strings | contains($marker)))
+          and .datatype == $datatype and (.sourcetype | strings | length > 0)
+          and (.index | strings | length > 0) and .metadata.version == "1.10.0"
+          and .device.os.name == "macOS")'
 
       - name: Prepare the File Monitor log
         run: sudo -n touch /private/var/log/system.log
@@ -181,15 +185,95 @@ jobs:
       # Pace six lines across the capture window so tail-only discovery can see a later append.
       - name: Seed the File Monitor log
         shell: bash
-        run: >-
+        env:
+          EDGE_LOG_FILE: /private/var/log/system.log
+        run: &seed-log >-
           (seq 6 | sed "s/.*/{\"edge_gate\":\"$EDGE_MARKER\"}/" | pv -q -L 6
-          | sudo -n tee -a /private/var/log/system.log) </dev/null >/dev/null 2>&1 &
+          | sudo -n tee -a "$EDGE_LOG_FILE") </dev/null >/dev/null 2>&1 &
 
       - name: Verify the live File Monitor marker
         shell: bash
         env:
           EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_system_log
+          EDGE_DATATYPE: macos_syslog_files
           EDGE_CAPTURE_SECONDS: '50'
+        run: *verify-capture
+
+      - name: Prepare the Jamf Pro and osquery logs
+        run: >-
+          sudo -n mkdir -p /var/log/osquery
+          && sudo -n touch /var/log/jamf.log /var/log/osquery/osqueryd.results.log
+
+      - name: Enable the Jamf Pro Source
+        shell: bash
+        env:
+          EDGE_SOURCE: in_macos_file_jamf_pro
+        run: *enable-source
+
+      - name: Generate a Jamf Pro marker
+        run: printf 'EDGE_MARKER=%s\n' "$(uuidgen)" >> "$GITHUB_ENV"
+
+      - name: Seed the Jamf Pro log
+        shell: bash
+        env:
+          EDGE_LOG_FILE: /var/log/jamf.log
+        run: *seed-log
+
+      - name: Verify the live Jamf Pro marker
+        shell: bash
+        env:
+          EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_jamf_pro
+          EDGE_DATATYPE: macos_agent_text_files
+          EDGE_CAPTURE_SECONDS: '80'
+        run: *verify-capture
+
+      - name: Enable the osquery Source
+        shell: bash
+        env:
+          EDGE_SOURCE: in_macos_file_osquery
+        run: *enable-source
+
+      - name: Generate an osquery marker
+        run: printf 'EDGE_MARKER=%s\n' "$(uuidgen)" >> "$GITHUB_ENV"
+
+      - name: Seed the osquery log
+        shell: bash
+        env:
+          EDGE_LOG_FILE: /var/log/osquery/osqueryd.results.log
+        run: *seed-log
+
+      - name: Verify the live osquery marker
+        shell: bash
+        env:
+          EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_osquery
+          EDGE_DATATYPE: macos_json_files
+          EDGE_CAPTURE_SECONDS: '80'
+        run: *verify-capture
+
+      - name: Enable the disk image mount Source
+        shell: bash
+        env:
+          EDGE_SOURCE: in_macos_ul_volume_mounts
+        run: *enable-source
+
+      - name: Create a test disk image
+        run: hdiutil create -quiet -size 2m -fs HFS+ -volname EdgeGate "$RUNNER_TEMP/edge-gate.dmg"
+
+      # Mount and detach the image every few seconds while the capture runs.
+      - name: Mount the test disk image in the background
+        shell: bash
+        run: >-
+          (for _ in $(seq 12); do hdiutil attach -quiet -nobrowse -mountpoint "$RUNNER_TEMP/edge-gate-mnt"
+          "$RUNNER_TEMP/edge-gate.dmg" && hdiutil detach -quiet "$RUNNER_TEMP/edge-gate-mnt"; sleep 4; done)
+          </dev/null >/dev/null 2>&1 &
+
+      - name: Verify a live disk image mount event
+        shell: bash
+        env:
+          EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.in_macos_ul_volume_mounts
+          EDGE_DATATYPE: macos_unified_logs
+          EDGE_MARKER: ''
+          EDGE_CAPTURE_SECONDS: '60'
         run: *verify-capture
 
       - name: Remove temporary authentication and pack files
