@@ -5,6 +5,11 @@ vct_index_security:
   value: "'macos_security'"
 vct_index_health:
   lib: custom
-  description: General health index; specialized performance Sources continue to use mac_perf.
+  description: Default index for macOS health telemetry.
   type: string
   value: "'os'"
+vct_index_metrics:
+  lib: custom
+  description: Default index for System Metrics events.
+  type: string
+  value: "'mac_perf'"

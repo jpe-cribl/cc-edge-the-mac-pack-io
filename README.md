@@ -109,19 +109,20 @@ Every Source sets a `datatype` field. The Pack's Routes match on
 | `macos_syslog_files` | System, install, sudo, and Wi-Fi logs | `vct_index_security` |
 | `macos_agent_text_files` | Jamf Pro, Munki | `vct_index_security` |
 | `macos_json_files` | Jamf Protect, osquery | `vct_index_security` |
-| `macos_health` | Stability, System Metrics | `vct_index_health`; System Metrics use `mac_perf` |
+| `macos_health` | Stability, System Metrics | `vct_index_health`; System Metrics use `vct_index_metrics` |
 
 | Variable | Default | Sets |
 | --- | --- | --- |
 | `vct_index_security` | `macos_security` | Index for security events and log files |
 | `vct_index_health` | `os` | Index for stability events |
+| `vct_index_metrics` | `mac_perf` | Index for System Metrics |
 
 Each Pipeline adds these fields:
 
 - `sourcetype`: kept if the event already has one. Otherwise it is set to
   the `datatype` value. To use your own sourcetype, add it to the Source's
   **Fields**.
-- `index`: from the variables above. System Metrics always use `mac_perf`.
+- `index`: from the variables above.
 - OCSF 1.10.0 fields: `metadata.version`, `metadata.product.name`,
   `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
   The Pack fills these only when the event does not already have them.
@@ -169,7 +170,6 @@ back, turn off the Sources before you remove the profile.
   the file. Jamf Protect needs a file log endpoint. osquery needs its
   filesystem logger. `sudo.log` needs a dedicated sudo log file.
 - Jamf Pro ships without a sample event.
-- System Metrics always use the `mac_perf` index.
 
 ## Upgrades
 
