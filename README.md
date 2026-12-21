@@ -1,42 +1,64 @@
 # VisiCore - The Mac Pack
 
-## About This Pack
+[![PR checks][badge-ci]][ci] [![Release][badge-release]][release-wf]
+[![Latest release][badge-latest]][latest] [![License][badge-license]][license]
 
-The Mac Pack gives a Cribl Edge Node on macOS a ready set of security and
-health Sources, so you can collect the macOS telemetry most organizations
-need without writing predicates or file paths yourself.
+**macOS security and health telemetry for Cribl Edge, ready to turn on.**
 
-- **Security events from Apple Unified Logs**: logins, remote access, login
-  items, XProtect, TCC privacy decisions, system extensions, log tampering,
-  Application Firewall, disk image mounts, and MDM profiles. Each Source uses
-  a narrow predicate, so Edge collects only matching events.
-- **System and vendor log files**: `system.log`, `install.log`, `sudo.log`,
-  `wifi.log`, and the local logs of Jamf Pro, Microsoft Intune, Microsoft
-  Defender for Endpoint, Munki, osquery, and Okta Device Access.
-- **Host health**: stability events (panics, jetsam, memory pressure,
-  thermal, GPU hangs) and native macOS System Metrics.
+The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
+They collect security events, system and vendor logs, and host health. You
+do not write predicates or file paths yourself.
 
 The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
-Monitor, and System Metrics. It runs no scripts or external commands. Every
-Source ships disabled, so you enable only what you need.
+Monitor, and System Metrics. It runs no scripts or commands. Every Source
+ships turned off, so you turn on only what you need.
 
-The Pack sets `sourcetype` and `index` on each event and forwards it to the
-Edge Node's default Destination, such as Cribl Stream or Splunk. It contains
-Sources and Routes but no Destination. Do not add this Pack as a Pipeline in
-the global Routes table: its Sources already send events through the Pack's
-own Routes.
+## Who should use it
 
-Power, thermal, and detailed GPU metrics are in two companion Packs:
-**VisiCore - The Mac Pack Extension (Power)** and **VisiCore - The Mac Pack
-Extension (Detailed GPU)**.
+Cribl Edge administrators who run Edge on Macs. It suits security teams who
+want macOS logins, privacy decisions, malware detections, and firewall
+events. It also suits IT teams who want Mac health data.
 
-## Data Sources
+## Before you install
 
-### Security Unified Logs
+- Run Cribl Edge 4.20.4 or later on macOS.
+- Give the Edge Node a default Destination, such as Cribl Stream or Splunk.
+  The Pack has Sources and Routes, but no Destination.
+- File Monitor Sources must be able to read their log files. Some macOS
+  paths need Full Disk Access. See [Permissions](#permissions).
+
+## Install
+
+1. On a single Edge Node, open **Processing > Packs**. In a Fleet, open
+   **More > Packs**.
+2. Select **Add Pack**. Choose **Add from Dispensary**, or choose **Import
+   from File** and upload the `.crbl` from the
+   [latest release](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases/latest).
+3. Commit and deploy.
+
+Do not add this Pack as a Pipeline in the global Routes table. Its Sources
+already send events through the Pack's own Routes.
+
+## How to use
+
+1. Open the Pack's **Sources** and turn on the ones you need.
+2. Optional: change the indexes under the Pack's **Knowledge > Variables**.
+   See [Routes and fields](#routes-and-fields).
+3. Commit and deploy.
+4. Open **Live Data** for each Source you turned on. Check that new events
+   arrive with `datatype`, `sourcetype`, and `index`.
+5. Check that the events reach your Destination.
+
+## What you get
+
+### Security events from Apple Unified Logs
+
+Each Source uses a narrow predicate, so Edge collects only matching events.
+The exact predicates are in the [predicate reference][predicates].
 
 | Source | Collects |
 | --- | --- |
-| `in_macos_ul_authentication` | OS and agent logins |
+| `in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
 | `in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
 | `in_macos_ul_login_items_persistence` | Login item and launch item changes |
 | `in_macos_ul_xprotect` | XProtect detections and remediation |
@@ -47,110 +69,105 @@ Extension (Detailed GPU)**.
 | `in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
 | `in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
 
-Each Pipeline adds OCSF 1.10.0 defaults for `metadata.version`,
-`metadata.product.name`, `metadata.product.vendor_name`, `device.os.name`, and
-`device.os.type_id`. `category_uid` and `class_uid` are added only for mapped
-Sources. `vct_sigma_category` is added only for XProtect and Jamf Protect
-(antivirus) and Application Firewall (firewall). The exact predicates, their
-sources, and the events observed on a reference Mac are in the
-[predicate reference][predicates].
-
 ### System and vendor log files
 
-Each File Monitor Source scans one directory at depth zero and starts at the
-end of existing files.
+Each File Monitor Source reads one folder, not its subfolders. It starts at
+the end of existing files, so it collects only new lines.
 
-| Source | Path | Files | Interval |
+| Source | Folder | Files | Checks every |
 | --- | --- | --- | --- |
 | `in_macos_file_system_log` | `/private/var/log` | `system.log` | 10 s |
 | `in_macos_file_install_log` | `/var/log` | `install.log` | 60 s |
 | `in_macos_file_sudo_log` | `/var/log` | `sudo.log` | 60 s |
 | `in_macos_file_wifi_log` | `/var/log` | `wifi.log` | 60 s |
-| `in_macos_file_jamf_pro` | `/var/log` | `jamf.log`, `JamfProtect.log` | 60 s |
-| `in_macos_file_intune` | `/Library/Logs/Microsoft/Intune` | `IntuneMDMDaemon*.log` | 60 s |
-| `in_macos_file_defender` | `/Library/Logs/Microsoft/mdatp` | `*.log` | 60 s |
+| `in_macos_file_jamf_pro` | `/var/log` | `jamf.log` | 60 s |
+| `in_macos_file_jamf_protect` | `/var/log` | `JamfProtect.log` | 60 s |
 | `in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
 | `in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
-| `in_macos_file_okta_device_access` | `/var/log/com.okta.deviceaccess` | `OktaDeviceAccess.log` | 60 s |
 
-A vendor Source collects only when that product is installed and writes the
-file: Jamf Protect needs a file log endpoint, osquery its filesystem logger,
-and `sudo.log` a dedicated sudo log file.
+If a log file lives elsewhere on your Macs, edit that Source. Enter the
+folder in **Search path** and keep the file name list. See
+[Cribl File Monitor][file-monitor].
 
-### Health
+### Host health
 
 | Source | Collects |
 | --- | --- |
 | `in_macos_ul_stability` | Panics, jetsam, memory pressure, thermal, GPU hangs, watchdog timeouts, and `ReportCrash` |
 | `in_macos_system_metrics` | Host and process CPU, memory, disk, and network metrics |
 
-## Deployment
+## Routes and fields
 
-### Install and enable Sources
+Every Source sets a `datatype` field. The Pack's Routes match on
+`datatype` and send each type to its own Pipeline.
 
-1. On a single Edge Node, open **Processing > Packs**; in a Fleet, open
-   **More > Packs**. Select **Add Pack** and choose **Add from Dispensary**
-   or **Import from File**.
-2. Open the Pack's **Sources** and enable the ones you need. Check each
-   prerequisite in [Permissions](#permissions) first.
-3. Optional: change the indexes under the Pack's **Knowledge > Variables**
-   (see [Routes and indexes](#routes-and-indexes)).
-4. Commit and deploy.
-5. In **Live Data** for each enabled Source, confirm new events arrive with
-   the expected `sourcetype` and `index`. Then confirm them at your
-   Destination.
-
-### Routes and indexes
-
-Each Source sets a `datatype` field. The Pack's Routes match on it and send
-each type to its own Pipeline. Each Pipeline keeps the event as collected and
-adds `sourcetype` and `index`. The Pack changes no event values; macOS
-itself writes `<private>` for private Unified Log values.
-
-| Route and Pipeline | Sources | `sourcetype` | `index` |
-| --- | --- | --- | --- |
-| `macos_unified_logs` | Security Unified Logs | `macos:unified_log` | `vct_index_security` |
-| `macos_syslog_files` | System log files | `macos:system_log`, `macos:install_log`, `macos:sudo_log`, `macos:wifi_log` | `vct_index_security` |
-| `macos_agent_text_files` | Jamf, Intune, Defender, Munki, Okta | One per product, listed below | `vct_index_security` |
-| `macos_json_files` | osquery | `osquery:results`, `osquery:snapshots` | `vct_index_security` |
-| `macos_health` | Stability, System Metrics | `macos:unified_log`, `macos:system:metrics` | `vct_index_health`; System Metrics use `mac_perf` |
-
-Vendor sourcetypes: `jamf:pro:log`, `microsoft:intune:log`,
-`microsoft:defender:log`, `munki:log`, and
-`okta:device_access:log`.
+| Route and Pipeline | Sources | `index` |
+| --- | --- | --- |
+| `macos_unified_logs` | Security Unified Logs | `vct_index_security` |
+| `macos_syslog_files` | System, install, sudo, and Wi-Fi logs | `vct_index_security` |
+| `macos_agent_text_files` | Jamf Pro, Munki | `vct_index_security` |
+| `macos_json_files` | Jamf Protect, osquery | `vct_index_security` |
+| `macos_health` | Stability, System Metrics | `vct_index_health`; System Metrics use `mac_perf` |
 
 | Variable | Default | Sets |
 | --- | --- | --- |
 | `vct_index_security` | `macos_security` | Index for security events and log files |
 | `vct_index_health` | `os` | Index for stability events |
 
-### Override a file path
+Each Pipeline adds these fields:
 
-If a log file lives elsewhere on your Macs, edit that Source and enter the
-absolute directory in **Search path**. Keep the filename allowlist matched to
-the file you want, depth `0`, and tailing of new lines. See
-[Cribl File Monitor][file-monitor].
+- `sourcetype`: kept if the event already has one. Otherwise it is set to
+  the `datatype` value. To use your own sourcetype, add it to the Source's
+  **Fields**.
+- `index`: from the variables above. System Metrics always use `mac_perf`.
+- OCSF 1.10.0 fields: `metadata.version`, `metadata.product.name`,
+  `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
+  The Pack fills these only when the event does not already have them.
+- `category_uid` and `class_uid`, on these Sources only:
 
-### Permissions
+| Source | OCSF class |
+| --- | --- |
+| Authentication, Remote access | Authentication (3002) |
+| Log tampering | Event Log Activity (1008) |
+| Login items | Scheduled Job Activity (1006) |
+| MDM profiles | Device Config State Change (5019) |
+| XProtect, Jamf Protect | Detection Finding (2004) |
+| Application Firewall | Network Activity (4001) |
 
-Unified Log and System Metrics Sources work under the Edge service identity
-already in use. Unified Log Sources collect with macOS redaction on.
+- `vct_sigma_category`: `antivirus` for XProtect and Jamf Protect, and
+  `firewall` for Application Firewall.
 
-File Monitor Sources need directory search access and read access to the
-active file under that identity. Fix ordinary file permissions first. If the
-Edge process still hits a macOS privacy restriction, use a Privacy
-Preferences Policy Control (PPPC) profile.
+The Pack changes no collected values. macOS writes `<private>` in place of
+private Unified Log values.
 
-One reference profile ships in `data/mdm/`:
+## Permissions
 
-- **`pppc.mobileconfig`** grants one binary broad file access
-  (`SystemPolicyAllFiles`) through MDM. Set its path and code requirement to
-  the installed Edge binary's (`codesign --display -r -`, the text after
-  `designated =>`). See [Apple PPPC][pppc].
+The Pack only reads. It changes nothing on the Mac.
 
-Replace the example identifiers and UUIDs and run `plutil -lint` before
-uploading. Pilot on one Mac per macOS version, and roll back by disabling the
-Sources before removing the profile.
+- Unified Log and System Metrics Sources work under the Edge service
+  identity already in use. Unified Logs keep macOS redaction on.
+- File Monitor Sources need to open each folder and read the active file.
+  Fix ordinary file permissions first.
+- If macOS privacy controls still block Edge, use a Privacy Preferences
+  Policy Control (PPPC) profile. A reference profile ships in `data/mdm/`.
+
+**`pppc.mobileconfig`** grants Full Disk Access (`SystemPolicyAllFiles`) to
+one program through MDM. Set its path and code requirement to your
+installed Edge program. To read the code requirement, run
+`codesign --display -r -` and copy the text after `designated =>`. See
+[Apple PPPC][pppc].
+
+Replace the example identifiers and UUIDs, then run `plutil -lint` before
+you upload it. Try it on one Mac for each macOS version first. To roll
+back, turn off the Sources before you remove the profile.
+
+## Known limitations
+
+- A vendor Source collects only when that product is installed and writes
+  the file. Jamf Protect needs a file log endpoint. osquery needs its
+  filesystem logger. `sudo.log` needs a dedicated sudo log file.
+- Jamf Pro ships without a sample event.
+- System Metrics always use the `mac_perf` index.
 
 ## Upgrades
 
@@ -160,95 +177,94 @@ Version 0.5.0 used the Pack ID `cc-edge-the-mac-pack-io`. This version
 installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 
 1. Export the old Pack and back up your deployment. Note which Sources you
-   enabled and which settings you changed.
-2. Disable the old Sources, remove the old Pack, then commit and deploy.
+   turned on and which settings you changed.
+2. Turn off the old Sources and remove the old Pack. Commit and deploy.
 3. Install this Pack and reapply your settings. Cribl leaves encrypted
-   fields out of exports, so restore secrets from their store.
+   fields out of exports, so restore secrets from where you keep them.
 4. Update Routes and saved searches that match the old Pack ID or a full
    `__inputId`, such as
    `apple_unified_logs:cc-edge-the-mac-pack-io.in_apple_unified_logs`.
-5. Enable your Sources, deploy, and confirm delivery.
+5. Turn on your Sources, deploy, and check delivery.
 
 | v0.5.0 Source | Now |
 | --- | --- |
 | `in_apple_unified_logs` | `in_macos_ul_stability` |
 | `in_system_metrics` | `in_macos_system_metrics` |
-| `macos-thermal` | The Mac Pack Extension (Power) |
-| `macos-power-metrics` | The Mac Pack Extension (Power) |
-| `macos-power-battery` | The Mac Pack Extension (Power) |
-| `macos-wired-memory` | The Mac Pack Extension (Power) |
-| `macmon` | The Mac Pack Extension (Detailed GPU) |
-| `in_macos_crashreports_sys` | Removed; see `in_macos_ul_stability` |
-| `in_macos_crashreports_user` | Removed; see `in_macos_ul_stability` |
+| `macos-thermal`, `macos-power-battery` | [Power extension][power] |
+| `macos-wired-memory`, `macmon` | [GPU extension][gpu] |
+| `macos-power-metrics` | Removed; `macmon` reports the same power rails |
+| `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Removed; `in_macos_ul_stability` covers `ReportCrash` |
 
-To roll back, disable and remove this Pack, restore the old Pack from your
-export, and deploy.
+To roll back, remove this Pack, restore the old Pack from your export, and
+deploy.
 
-## Release Notes
+## Release versions
 
-### Version 0.6.0 - 2026-12-18
+| Version | Changes |
+| --- | --- |
+| 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
+| 0.5.0 | Added the `macmon` Exec Source. |
+| 0.4.0 | Fixed the Unified Log and powermetrics Sources. Added crash report and wired memory Sources. |
+| 0.3.1 | Moved the Pipeline to Cribl's on-disk layout. |
+| 0.3.0 | Replaced six Exec Sources with native Unified Log and System Metrics Sources. |
+| 0.2.0 | Added the `mac-perf-snapshots` File Source. |
+| 0.1.0 | First release. |
 
-- Pack ID is now `visicore-edge-the-mac-pack-io`, with display name
-  **VisiCore - The Mac Pack**. See [Upgrades](#upgrades).
-- New security Unified Log Sources with focused predicates: authentication,
-  remote access, login items, XProtect, TCC, system extensions, log
-  tampering, Application Firewall, disk image mounts, and MDM profiles.
-- New File Monitor Sources for system, installer, sudo, and Wi-Fi logs and
-  for Jamf Pro, Intune, Defender, Munki, osquery, and Okta Device
-  Access.
-- Removed every Exec Source. Power and thermal metrics moved to The Mac Pack
-  Extension (Power); `macmon` moved to The Mac Pack Extension (Detailed GPU).
-- Removed the crash report file Sources; `in_macos_ul_stability` covers
-  `ReportCrash` events.
-- Requires Cribl Edge 4.20.4 or later.
+Full notes for each release are on the
+[releases page](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases).
 
-### Version 0.5.0 - 2026-09-25
+## Sample events
 
-- Added the `macmon` Exec Source.
-
-### Version 0.4.0 - 2026-08-23
-
-- Fixed the Unified Log and powermetrics Sources; added crash report and
-  wired memory Sources.
-
-### Version 0.3.1 - 2026-07-08
-
-- Moved the Pipeline to Cribl's on-disk layout.
-
-### Version 0.3.0 - 2026-05-20
-
-- Replaced six Exec Sources with native Unified Log and System Metrics
-  Sources.
-
-### Version 0.2.0 - 2026-04-29
-
-- Added the `mac-perf-snapshots` File Source.
-
-### Version 0.1.0 - 2026-04-18
-
-- Initial release.
-
-## Sample Events
+The Pack ships one sample file for each Pipeline. Personal and machine
+details are replaced with placeholders, and every event is dated
+2026-12-31.
 
 | Sample | Origin |
 | --- | --- |
-| `osquery-results.json` | One record from a [Splunk macOS capture][osquery-capture], projected to five fields (Apache 2.0; license in `data/licenses/`) |
+| `macos_unified_logs.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `macos_syslog_files.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `macos_agent_text_files.json` | A GitHub-hosted macOS runner |
+| `macos_json_files.json` | Jamf's public Jamf Protect samples (MIT) and a public osquery capture (Apache 2.0) |
+| `macos_health.json` | A reference Mac and a GitHub-hosted macOS runner |
+
+Third-party sample licenses are in `data/licenses/`.
+
+## Author
+
+VisiCore Tech - <CriblPacks@VisiCoreTech.com>
+
+## Support
+
+### Community Built
+
+This pack is provided as a community contribution by VisiCore Tech and is
+supported on a best-effort basis. It does not carry an official support
+commitment from Cribl.
 
 ## Contributing to the Pack
 
-To contribute, open an issue or pull request in the
-[Mac Pack repository][repo], or connect with us on
-[Cribl Community Slack][slack]. A new Source needs a predicate or path that
-matched a real event on a current macOS version.
+To report an issue, request an enhancement, or contribute, please open an
+issue or pull request in the [GitHub repository][repo], or connect with
+**VisiCore Tech** on [Cribl Community Slack][slack] or at
+<CriblPacks@VisiCoreTech.com>.
 
 ## License
 
-This Pack uses the following license:
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+This pack is licensed under the
+[Apache License 2.0](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE).
 
 [predicates]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/docs/predicates.md
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
 [pppc]: https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol
-[osquery-capture]: https://github.com/splunk/attack_data/blob/1ab5319331778dda9070637eb5221225dfec853b/datasets/attack_techniques/T1136/osquery_account_creation/osquery.log
+[power]: https://github.com/jpe-cribl/cc-edge-macos-power-thermal-io/releases
+[gpu]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
 [repo]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
-[slack]: https://cribl-community.slack.com/
+[slack]: https://cribl-community.slack.com
+[badge-ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml/badge.svg?branch=main
+[ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml
+[badge-release]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
+[release-wf]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml
+[badge-latest]: https://img.shields.io/github/v/release/jpe-cribl/cc-edge-the-mac-pack-io
+[latest]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases/latest
+[badge-license]: https://img.shields.io/github/license/jpe-cribl/cc-edge-the-mac-pack-io
+[license]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE
