@@ -169,6 +169,7 @@ inputs:
     pqEnabled: false
     streamtags: []
     description: Records background and login item registration changes.
+    readMode: newest
     predicate: >-
       (process == "backgroundtaskmanagementd" AND subsystem ==
       "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
@@ -185,6 +186,7 @@ inputs:
     pqEnabled: false
     streamtags: []
     description: Records detection and remediation activity from XProtect processes.
+    readMode: newest
     predicate: >-
       (process BEGINSWITH "XProtect" AND (eventMessage CONTAINS[c] "detected" OR
       eventMessage CONTAINS[c] "remediation"))
@@ -199,6 +201,7 @@ inputs:
     pqEnabled: false
     streamtags: []
     description: Records TCC denials, access record updates, and resets.
+    readMode: newest
     predicate: >-
       (process == "tccd" AND subsystem == "com.apple.TCC" AND ((eventMessage
       CONTAINS "AUTHREQ_RESULT" AND eventMessage CONTAINS "authValue=0") OR
@@ -215,6 +218,7 @@ inputs:
     pqEnabled: false
     streamtags: []
     description: Records system extension decisions and kernel extension load notifications.
+    readMode: newest
     predicate: >-
       (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
       eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS[c] "approval"
@@ -232,6 +236,7 @@ inputs:
     pqEnabled: false
     streamtags: []
     description: Records log erase commands and selected logging configuration changes.
+    readMode: newest
     predicate: >-
       (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
       "erase" OR (eventMessage CONTAINS "config" AND (eventMessage CONTAINS "--mode"
@@ -248,6 +253,7 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
+    readMode: newest
     predicate: >-
       (process == "socketfilterfw" AND subsystem ==
       "com.apple.ALF.ApplicationFirewall" AND category == "fw" AND (eventMessage
@@ -267,6 +273,7 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
+    readMode: newest
     predicate: >-
       (process == "diskimagesiod" AND subsystem == "com.apple.DiskImages2" AND
       category == "Default" AND (eventMessage CONTAINS
@@ -282,6 +289,7 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
+    readMode: newest
     predicate: >-
       (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
       "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
