@@ -1,6 +1,6 @@
 {
   "name": "visicore-edge-the-mac-pack-io",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "minLogStreamVersion": "4.20.4",
   "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
   "description": "Collects macOS security, system, and vendor logs, plus health and performance metrics, with Cribl Edge 4.20.4 or later.",

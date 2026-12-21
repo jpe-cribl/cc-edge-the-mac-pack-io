@@ -12,3 +12,11 @@ jobs:
     uses: jpe-cribl/.github/.github/workflows/cribl-pack-tag.yml@v0
     permissions:
       contents: write
+
+  attest:
+    needs: release
+    uses: jpe-cribl/.github/.github/workflows/cribl-pack-attest.yml@v0
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
