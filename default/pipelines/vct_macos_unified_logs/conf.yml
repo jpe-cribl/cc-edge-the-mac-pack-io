@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF 1.10.0 macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+description: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
 functions:
   - id: comment
-    description: Adds OCSF 1.10.0 macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+    description: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF 1.10.0 macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+      comment: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"
@@ -28,7 +28,7 @@ functions:
               vct_in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
-    description: Adds OCSF 1.10.0 defaults without overwriting existing values, plus Source class and Sigma values where mapped.
+    description: Adds OCSF defaults without overwriting existing values, plus Source class and Sigma values where mapped.
     filter: "true"
     disabled: false
     conf:
