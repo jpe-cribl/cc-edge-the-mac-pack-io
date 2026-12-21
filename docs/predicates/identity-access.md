@@ -39,7 +39,7 @@ eventMessage CONTAINS[c] "authentication succeeded"))
   - `cloud_idp_authentication_bypass_and_local_user_authentication.yaml`
   - `mfa_through_jc_login_window_failure.yaml`
 - The exact Jamf MFA failure predicate is included in the predicate block.
-- Observed on a reference Mac (macOS 27.2): `loginwindow` logs
+- Observed on a reference Mac: `loginwindow` logs
   `Screen unlock succeeded` once for each successful screen unlock. The
   `authd`, `coreauthd` and AppSSO clauses matched no events there in 30 days.
 

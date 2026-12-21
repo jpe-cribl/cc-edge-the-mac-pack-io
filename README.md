@@ -123,7 +123,7 @@ Each Pipeline adds these fields:
   the `datatype` value. To use your own sourcetype, add it to the Source's
   **Fields**.
 - `index`: from the variables above.
-- OCSF 1.10.0 fields: `metadata.version`, `metadata.product.name`,
+- OCSF fields: `metadata.version`, `metadata.product.name`,
   `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
   The Pack fills these only when the event does not already have them.
 - `category_uid` and `class_uid`, on these Sources only:
