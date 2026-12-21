@@ -251,29 +251,23 @@ jobs:
           EDGE_CAPTURE_SECONDS: '80'
         run: *verify-capture
 
-      - name: Enable the disk image mount Source
+      - name: Enable the TCC Source
         shell: bash
         env:
-          EDGE_SOURCE: in_macos_ul_volume_mounts
+          EDGE_SOURCE: in_macos_ul_tcc_privacy
         run: *enable-source
 
-      - name: Create a test disk image
-        run: >-
-          mkdir -p "$RUNNER_TEMP/edge-gate-src" && echo edge-gate > "$RUNNER_TEMP/edge-gate-src/edge-gate.txt"
-          && hdiutil create -quiet -srcfolder "$RUNNER_TEMP/edge-gate-src" -format UDZO
-          -volname EdgeGate "$RUNNER_TEMP/edge-gate.dmg"
-
-      # diskutil image attach mounts through DiskImages2, the path the Source's predicate matches.
-      - name: Mount the test disk image in the background
+      # Reset a permission TextEdit never uses every few seconds while the capture runs.
+      - name: Reset a TCC permission in the background
         shell: bash
         run: >-
-          (for _ in $(seq 12); do diskutil image attach --nobrowse "$RUNNER_TEMP/edge-gate.dmg"
-          && diskutil eject /Volumes/EdgeGate; sleep 4; done) </dev/null >/dev/null 2>&1 &
+          (for _ in $(seq 15); do tccutil reset Camera com.apple.TextEdit; sleep 4; done)
+          </dev/null >/dev/null 2>&1 &
 
-      - name: Verify a live disk image mount event
+      - name: Verify a live TCC event
         shell: bash
         env:
-          EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.in_macos_ul_volume_mounts
+          EDGE_INPUT_ID: apple_unified_logs:${{ env.EDGE_PACK_ID }}.in_macos_ul_tcc_privacy
           EDGE_DATATYPE: macos_unified_logs
           EDGE_MARKER: ''
           EDGE_CAPTURE_SECONDS: '60'
