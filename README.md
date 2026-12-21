@@ -5,9 +5,9 @@
 
 **macOS security and health telemetry for Cribl Edge, ready to turn on.**
 
-The Mac Pack gives a Cribl Edge Node on macOS 20 ready-made Sources. They
-collect security events, system and vendor logs, and host health. You do
-not write predicates or file paths yourself.
+The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
+They collect security events, system and vendor logs, and host health. You
+do not write predicates or file paths yourself.
 
 The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
 Monitor, and System Metrics. It runs no scripts or commands. Every Source
