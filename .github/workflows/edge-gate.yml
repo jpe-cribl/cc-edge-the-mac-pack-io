@@ -11,7 +11,7 @@ jobs:
   edge-gate:
     name: Verify Mac Pack Sources on Cribl Edge
     runs-on: macos-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     env:
       CRIBL_HOST: http://127.0.0.1:9420
     steps:
@@ -224,7 +224,7 @@ jobs:
         env:
           EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_jamf_pro
           EDGE_DATATYPE: macos_agent_text_files
-          EDGE_CAPTURE_SECONDS: '80'
+          EDGE_CAPTURE_SECONDS: '50'
         run: *verify-capture
 
       - name: Enable the osquery Source
@@ -247,7 +247,7 @@ jobs:
         env:
           EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_osquery
           EDGE_DATATYPE: macos_json_files
-          EDGE_CAPTURE_SECONDS: '80'
+          EDGE_CAPTURE_SECONDS: '50'
         run: *verify-capture
 
       - name: Enable the disk image mount Source
@@ -257,15 +257,17 @@ jobs:
         run: *enable-source
 
       - name: Create a test disk image
-        run: hdiutil create -quiet -size 2m -fs HFS+ -volname EdgeGate "$RUNNER_TEMP/edge-gate.dmg"
+        run: >-
+          mkdir -p "$RUNNER_TEMP/edge-gate-src" && echo edge-gate > "$RUNNER_TEMP/edge-gate-src/edge-gate.txt"
+          && hdiutil create -quiet -srcfolder "$RUNNER_TEMP/edge-gate-src" -format UDZO
+          -volname EdgeGate "$RUNNER_TEMP/edge-gate.dmg"
 
-      # Mount and detach the image every few seconds while the capture runs.
+      # diskutil image attach mounts through DiskImages2, the path the Source's predicate matches.
       - name: Mount the test disk image in the background
         shell: bash
         run: >-
-          (for _ in $(seq 12); do hdiutil attach -quiet -nobrowse -mountpoint "$RUNNER_TEMP/edge-gate-mnt"
-          "$RUNNER_TEMP/edge-gate.dmg" && hdiutil detach -quiet "$RUNNER_TEMP/edge-gate-mnt"; sleep 4; done)
-          </dev/null >/dev/null 2>&1 &
+          (for _ in $(seq 12); do diskutil image attach --nobrowse "$RUNNER_TEMP/edge-gate.dmg"
+          && diskutil eject /Volumes/EdgeGate; sleep 4; done) </dev/null >/dev/null 2>&1 &
 
       - name: Verify a live disk image mount event
         shell: bash
