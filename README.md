@@ -6,8 +6,7 @@
 **macOS security and health telemetry for Cribl Edge, ready to turn on.**
 
 The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
-They collect security events, system and vendor logs, and host health. You
-do not write predicates or file paths yourself.
+They collect security events, system and vendor logs, and host health.
 
 The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
 Monitor, and System Metrics. It runs no scripts or commands. Every Source
@@ -86,8 +85,9 @@ the end of existing files, so it collects only new lines.
 | `vct_in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
 | `vct_in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
 
-If a log file lives elsewhere on your Macs, edit that Source. Enter the
-folder in **Search path** and keep the file name list. See
+If one log lives elsewhere, change that Source's **Search path**. To move
+every folder, set `CRIBL_VCT_LOG_ROOT` on the Edge Node. For example,
+`/example` makes the Sources read `/example/var/log`. See
 [Cribl File Monitor][file-monitor].
 
 ### Host health

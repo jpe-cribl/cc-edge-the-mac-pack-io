@@ -99,7 +99,7 @@ inputs:
     description: Collects new messages from the macOS system log.
     mode: manual
     interval: 10
-    path: /var/log
+    path: $CRIBL_VCT_LOG_ROOT/var/log
     depth: 0
     filenames:
       - "*/system.log"
@@ -117,7 +117,7 @@ inputs:
     description: Collects new installer and software update messages.
     mode: manual
     interval: 60
-    path: /var/log
+    path: $CRIBL_VCT_LOG_ROOT/var/log
     depth: 0
     filenames:
       - "*/install.log"
@@ -135,7 +135,7 @@ inputs:
     description: Collects new sudo records when the host uses a dedicated sudo log.
     mode: manual
     interval: 60
-    path: /var/log
+    path: $CRIBL_VCT_LOG_ROOT/var/log
     depth: 0
     filenames:
       - "*/sudo.log"
@@ -153,7 +153,7 @@ inputs:
     description: Collects new macOS Wi-Fi diagnostic messages on hosts that write wifi.log.
     mode: manual
     interval: 60
-    path: /var/log
+    path: $CRIBL_VCT_LOG_ROOT/var/log
     depth: 0
     filenames:
       - "*/wifi.log"
@@ -310,7 +310,7 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    path: "/var/log"
+    path: "$CRIBL_VCT_LOG_ROOT/var/log"
     depth: 0
     filenames:
       - "*/jamf.log"
@@ -328,7 +328,7 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    path: "/var/log"
+    path: "$CRIBL_VCT_LOG_ROOT/var/log"
     depth: 0
     filenames:
       - "*/JamfProtect.log"
@@ -346,7 +346,7 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    path: "/Library/Managed Installs/Logs"
+    path: "$CRIBL_VCT_LOG_ROOT/Library/Managed Installs/Logs"
     depth: 0
     filenames:
       - "*/ManagedSoftwareUpdate.log"
@@ -365,7 +365,7 @@ inputs:
     streamtags: []
     mode: manual
     interval: 60
-    path: "/var/log/osquery"
+    path: "$CRIBL_VCT_LOG_ROOT/var/log/osquery"
     depth: 0
     filenames:
       - "*/osqueryd.results.log"
