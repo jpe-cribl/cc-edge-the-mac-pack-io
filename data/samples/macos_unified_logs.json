@@ -1,5 +1,155 @@
 [
   {
+    "_time": 1798709174.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 04:26:14.246610-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798714959.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 06:02:39.076283-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798717745.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 06:49:05.755856-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798719962.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 07:26:02.181960-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798722431.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 08:07:11.613616-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798724040.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 08:34:00.958690-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798724150.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 08:35:50.138691-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798730816.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 10:26:56.845202-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798736199.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 11:56:39.750881-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798737021.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 12:10:21.767987-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798738365.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 12:32:45.686903-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798745865.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 14:37:45.804294-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798756452.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 17:34:12.591189-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798760813.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 18:46:53.315086-0500\",\"eventMessage\":\"-[LWDefaultScreenLockUI authFailWithMessage:numFailedAttempts:] | enter. INCORRECT password\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWDefaultScreenLockUI authFailWithMessage:numFailedAttempts:] | enter. INCORRECT password",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
+    "_time": 1798762534.0,
+    "datatype": "macos_unified_logs",
+    "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_authentication",
+    "_raw": "{\"timestamp\":\"2026-12-31 19:15:34.751746-0500\",\"eventMessage\":\"-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain\",\"subsystem\":\"com.apple.loginwindow.logging\",\"category\":\"Standard\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"senderImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"processID\":524,\"messageType\":\"Default\",\"eventType\":\"logEvent\"}",
+    "eventMessage": "-[LWScreenLockAuthentication _authSuccessUsingPassword:forUser:] | Screen unlock succeeded via auth service: la, did NOT unlock the user's keychain",
+    "processID": 524,
+    "messageType": "Default",
+    "eventType": "logEvent"
+  },
+  {
     "_time": 1798733694.343,
     "datatype": "macos_unified_logs",
     "__inputId": "apple_unified_logs:visicore-edge-the-mac-pack-io.in_macos_ul_remote_access",

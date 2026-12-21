@@ -7,7 +7,7 @@ macos_unified_logs:
   id: macos_unified_logs
   sampleName: macos_unified_logs.json
   description: Events from a reference Mac and a GitHub-hosted macOS runner.
-  numEvents: 199
+  numEvents: 214
 macos_syslog_files:
   id: macos_syslog_files
   sampleName: macos_syslog_files.json
