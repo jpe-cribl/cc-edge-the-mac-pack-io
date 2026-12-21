@@ -219,12 +219,13 @@ jobs:
           EDGE_LOG_FILE: /var/log/jamf.log
         run: *seed-log
 
+      # The capture outlasts the Source's 60-second scan interval.
       - name: Verify the live Jamf Pro marker
         shell: bash
         env:
           EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_jamf_pro
           EDGE_DATATYPE: macos_agent_text_files
-          EDGE_CAPTURE_SECONDS: '50'
+          EDGE_CAPTURE_SECONDS: '80'
         run: *verify-capture
 
       - name: Enable the osquery Source
@@ -247,7 +248,7 @@ jobs:
         env:
           EDGE_INPUT_ID: file:${{ env.EDGE_PACK_ID }}.in_macos_file_osquery
           EDGE_DATATYPE: macos_json_files
-          EDGE_CAPTURE_SECONDS: '50'
+          EDGE_CAPTURE_SECONDS: '80'
         run: *verify-capture
 
       - name: Enable the disk image mount Source
