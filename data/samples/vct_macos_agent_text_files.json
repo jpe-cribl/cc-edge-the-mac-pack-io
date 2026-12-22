@@ -15,7 +15,7 @@
     "__raw": "2026-12-31 20:57:07.652Z ### Starting managedsoftwareupdate run: custom ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -33,7 +33,7 @@
     "__raw": "2026-12-31 20:57:07.656Z Starting...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -51,7 +51,7 @@
     "__raw": "2026-12-31 20:57:07.660Z WARNING: Client is configured to use the default repo (http://munki/repo), which is insecure. Client could be trivially compromised when off your organization's network. Consider using a non-default URL, and preferably an https:// URL.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -69,7 +69,7 @@
     "__raw": "2026-12-31 20:57:07.706Z Looking for local Munki repo server...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -87,7 +87,7 @@
     "__raw": "2026-12-31 20:57:07.708Z Using insecure default URL: http://munki/repo",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -105,7 +105,7 @@
     "__raw": "2026-12-31 20:57:08.686Z ### Beginning managed software check ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -123,7 +123,7 @@
     "__raw": "2026-12-31 20:57:08.687Z Checking for available updates...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -141,7 +141,7 @@
     "__raw": "2026-12-31 20:57:08.689Z No client identifier specified. Trying default manifest resolution...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -159,7 +159,7 @@
     "__raw": "2026-12-31 20:57:08.690Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -177,7 +177,7 @@
     "__raw": "2026-12-31 20:57:08.691Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -195,7 +195,7 @@
     "__raw": "2026-12-31 20:57:08.797Z Download error -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -213,7 +213,7 @@
     "__raw": "2026-12-31 20:57:08.799Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -231,7 +231,7 @@
     "__raw": "2026-12-31 20:57:08.800Z Headers: [:]",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -249,7 +249,7 @@
     "__raw": "2026-12-31 20:57:08.800Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -267,7 +267,7 @@
     "__raw": "2026-12-31 20:57:08.801Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -285,7 +285,7 @@
     "__raw": "2026-12-31 20:57:08.802Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -303,7 +303,7 @@
     "__raw": "2026-12-31 20:57:08.809Z Download error -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -321,7 +321,7 @@
     "__raw": "2026-12-31 20:57:08.810Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -339,7 +339,7 @@
     "__raw": "2026-12-31 20:57:08.810Z Headers: [:]",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -357,7 +357,7 @@
     "__raw": "2026-12-31 20:57:08.810Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -375,7 +375,7 @@
     "__raw": "2026-12-31 20:57:08.810Z Requesting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -393,7 +393,7 @@
     "__raw": "2026-12-31 20:57:08.811Z Getting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -411,7 +411,7 @@
     "__raw": "2026-12-31 20:57:08.818Z Download error -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -429,7 +429,7 @@
     "__raw": "2026-12-31 20:57:08.818Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -447,7 +447,7 @@
     "__raw": "2026-12-31 20:57:08.818Z Headers: [:]",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -465,7 +465,7 @@
     "__raw": "2026-12-31 20:57:08.819Z Manifest EXAMPLE123 not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -483,7 +483,7 @@
     "__raw": "2026-12-31 20:57:08.819Z Requesting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -501,7 +501,7 @@
     "__raw": "2026-12-31 20:57:08.819Z Getting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -519,7 +519,7 @@
     "__raw": "2026-12-31 20:57:08.825Z Download error -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -537,7 +537,7 @@
     "__raw": "2026-12-31 20:57:08.825Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -555,7 +555,7 @@
     "__raw": "2026-12-31 20:57:08.826Z Headers: [:]",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -573,7 +573,7 @@
     "__raw": "2026-12-31 20:57:08.826Z ERROR: Could not retrieve managed install primary manifest: There was a connection error: -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -591,7 +591,7 @@
     "__raw": "2026-12-31 20:57:08.827Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -609,7 +609,7 @@
     "__raw": "2026-12-31 20:57:08.829Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -627,7 +627,7 @@
     "__raw": "2026-12-31 20:57:08.829Z Finishing...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -645,7 +645,7 @@
     "__raw": "2026-12-31 20:57:08.831Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -663,7 +663,7 @@
     "__raw": "2026-12-31 20:57:08.832Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -681,7 +681,7 @@
     "__raw": "2026-12-31 20:57:08.833Z Saving application inventory...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -699,7 +699,7 @@
     "__raw": "2026-12-31 20:57:10.354Z ### Ending managedsoftwareupdate run ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -717,7 +717,7 @@
     "__raw": "2026-12-31 20:57:32.833Z ### Starting managedsoftwareupdate run: custom ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -735,7 +735,7 @@
     "__raw": "2026-12-31 20:57:32.833Z Starting...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -753,7 +753,7 @@
     "__raw": "2026-12-31 20:57:32.852Z WARNING: Client is configured to use the default repo (http://munki/repo), which is insecure. Client could be trivially compromised when off your organization's network. Consider using a non-default URL, and preferably an https:// URL.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -771,7 +771,7 @@
     "__raw": "2026-12-31 20:57:32.903Z Looking for local Munki repo server...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -789,7 +789,7 @@
     "__raw": "2026-12-31 20:57:32.904Z Using insecure default URL: http://munki/repo",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -807,7 +807,7 @@
     "__raw": "2026-12-31 20:57:33.835Z ### Beginning managed software check ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -825,7 +825,7 @@
     "__raw": "2026-12-31 20:57:33.837Z Checking for available updates...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -843,7 +843,7 @@
     "__raw": "2026-12-31 20:57:33.838Z No client identifier specified. Trying default manifest resolution...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -861,7 +861,7 @@
     "__raw": "2026-12-31 20:57:33.839Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -879,7 +879,7 @@
     "__raw": "2026-12-31 20:57:33.840Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -897,7 +897,7 @@
     "__raw": "2026-12-31 20:57:34.020Z Download error -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -915,7 +915,7 @@
     "__raw": "2026-12-31 20:57:34.023Z Underlying error kCFErrorDomainCFNetwork -1003: The operation couldn’t be completed. (kCFErrorDomainCFNetwork error -1003.)",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -933,7 +933,7 @@
     "__raw": "2026-12-31 20:57:34.024Z Headers: [:]",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -951,7 +951,7 @@
     "__raw": "2026-12-31 20:57:34.024Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -969,7 +969,7 @@
     "__raw": "2026-12-31 20:57:34.025Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -987,7 +987,7 @@
     "__raw": "2026-12-31 20:57:34.025Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1005,7 +1005,7 @@
     "__raw": "2026-12-31 20:57:34.037Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1023,7 +1023,7 @@
     "__raw": "2026-12-31 20:57:34.038Z Requesting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1041,7 +1041,7 @@
     "__raw": "2026-12-31 20:57:34.040Z Getting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1059,7 +1059,7 @@
     "__raw": "2026-12-31 20:57:34.051Z Manifest EXAMPLE123 not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1077,7 +1077,7 @@
     "__raw": "2026-12-31 20:57:34.052Z Requesting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1095,7 +1095,7 @@
     "__raw": "2026-12-31 20:57:34.053Z Getting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1113,7 +1113,7 @@
     "__raw": "2026-12-31 20:57:34.071Z ERROR: Could not retrieve managed install primary manifest: There was a connection error: -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1131,7 +1131,7 @@
     "__raw": "2026-12-31 20:57:34.074Z /Library/Managed Installs/InstallInfo.plist does not exist",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1149,7 +1149,7 @@
     "__raw": "2026-12-31 20:57:34.080Z Finishing...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1167,7 +1167,7 @@
     "__raw": "2026-12-31 20:57:34.114Z Saving application inventory...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1185,7 +1185,7 @@
     "__raw": "2026-12-31 20:57:35.252Z ### Ending managedsoftwareupdate run ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1203,7 +1203,7 @@
     "__raw": "2026-12-31 20:57:58.062Z ### Starting managedsoftwareupdate run: custom ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1221,7 +1221,7 @@
     "__raw": "2026-12-31 20:57:58.063Z Starting...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1239,7 +1239,7 @@
     "__raw": "2026-12-31 20:57:58.069Z WARNING: Client is configured to use the default repo (http://munki/repo), which is insecure. Client could be trivially compromised when off your organization's network. Consider using a non-default URL, and preferably an https:// URL.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1257,7 +1257,7 @@
     "__raw": "2026-12-31 20:57:58.092Z Looking for local Munki repo server...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1275,7 +1275,7 @@
     "__raw": "2026-12-31 20:57:58.102Z Using insecure default URL: http://munki/repo",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1293,7 +1293,7 @@
     "__raw": "2026-12-31 20:57:58.956Z ### Beginning managed software check ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1311,7 +1311,7 @@
     "__raw": "2026-12-31 20:57:58.964Z Checking for available updates...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1329,7 +1329,7 @@
     "__raw": "2026-12-31 20:57:58.967Z No client identifier specified. Trying default manifest resolution...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1347,7 +1347,7 @@
     "__raw": "2026-12-31 20:57:58.969Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1365,7 +1365,7 @@
     "__raw": "2026-12-31 20:57:58.976Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1383,7 +1383,7 @@
     "__raw": "2026-12-31 20:57:59.139Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1401,7 +1401,7 @@
     "__raw": "2026-12-31 20:57:59.139Z Requesting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1419,7 +1419,7 @@
     "__raw": "2026-12-31 20:57:59.140Z Getting manifest example-mac...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1437,7 +1437,7 @@
     "__raw": "2026-12-31 20:57:59.152Z Manifest example-mac not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1455,7 +1455,7 @@
     "__raw": "2026-12-31 20:57:59.152Z Requesting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1473,7 +1473,7 @@
     "__raw": "2026-12-31 20:57:59.154Z Getting manifest EXAMPLE123...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1491,7 +1491,7 @@
     "__raw": "2026-12-31 20:57:59.164Z Manifest EXAMPLE123 not found...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1509,7 +1509,7 @@
     "__raw": "2026-12-31 20:57:59.166Z Requesting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1527,7 +1527,7 @@
     "__raw": "2026-12-31 20:57:59.168Z Getting manifest site_default...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1545,7 +1545,7 @@
     "__raw": "2026-12-31 20:57:59.181Z ERROR: Could not retrieve managed install primary manifest: There was a connection error: -1003: A server with the specified hostname could not be found.",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1563,7 +1563,7 @@
     "__raw": "2026-12-31 20:57:59.189Z Finishing...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1581,7 +1581,7 @@
     "__raw": "2026-12-31 20:57:59.199Z Saving application inventory...",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   },
   {
     "__criblEventType": "event",
@@ -1599,6 +1599,6 @@
     "__raw": "2026-12-31 20:58:00.721Z ### Ending managedsoftwareupdate run ###",
     "cribl_breaker": "fallback",
     "datatype": "macos_agent_text_files",
-    "__inputId": "file:visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
+    "__inputId": "file:vct-visicore-edge-the-mac-pack-io.vct_in_macos_file_munki"
   }
 ]
