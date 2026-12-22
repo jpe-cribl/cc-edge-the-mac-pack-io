@@ -11,7 +11,7 @@ functions:
     conf:
       comment: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
   - id: eval
-    description: Looks up the OCSF and Sigma values for this Source
+    description: Looks up the OCSF and Sigma values for this Source, or for each kind of system security event
     filter: "true"
     disabled: false
     conf:
@@ -20,12 +20,12 @@ functions:
           value: >-
             ({
               vct_in_macos_ul_authentication: { category_uid: 3, class_uid: 3002 },
-              vct_in_macos_ul_remote_access: { category_uid: 3, class_uid: 3002 },
-              vct_in_macos_ul_log_tampering: { category_uid: 1, class_uid: 1008 },
-              vct_in_macos_ul_mdm_profiles: { category_uid: 5, class_uid: 5019 },
-              vct_in_macos_ul_login_items_persistence: { category_uid: 1, class_uid: 1006 },
-              vct_in_macos_ul_xprotect: { category_uid: 2, class_uid: 2004, sigma: 'antivirus' },
               vct_in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
+              vct_in_macos_ul_system_security:
+                __e['subsystem'] === 'com.apple.ManagedClient' ? { category_uid: 5, class_uid: 5019 } :
+                String(__e['process']).startsWith('XProtect') ? { category_uid: 2, class_uid: 2004, sigma: 'antivirus' } :
+                __e['process'] === 'log' ? { category_uid: 1, class_uid: 1008 } :
+                __e['process'] === 'backgroundtaskmanagementd' ? { category_uid: 1, class_uid: 1006 } : null,
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
     description: Adds OCSF defaults without overwriting existing values, plus Source class and Sigma values where mapped.

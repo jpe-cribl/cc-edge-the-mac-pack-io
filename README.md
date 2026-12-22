@@ -7,7 +7,7 @@
 
 ## About This Pack
 
-The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
+The Mac Pack adds 15 ready-made Sources to a Cribl Edge Node on macOS.
 They collect security events, system and vendor logs, and host health.
 
 The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
@@ -56,21 +56,23 @@ already send events through the Pack's own Routes.
 
 ### Security events from Apple Unified Logs
 
-Each Source uses a narrow predicate, so Edge collects only matching events.
-The exact predicates are in the [predicate reference][predicates].
+Start with the first two Sources. Add the others only if you need them.
 
-| Source | Collects |
-| --- | --- |
-| `vct_in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
-| `vct_in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
-| `vct_in_macos_ul_login_items_persistence` | Login item and launch item changes |
-| `vct_in_macos_ul_xprotect` | XProtect detections and remediation |
-| `vct_in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
-| `vct_in_macos_ul_system_extensions` | System extension decisions and loads |
-| `vct_in_macos_ul_log_tampering` | Log erase and logging configuration events |
-| `vct_in_macos_ul_application_firewall` | Application Firewall blocks, denies, and setting changes |
-| `vct_in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
-| `vct_in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
+| Source | Collects | Turn on |
+| --- | --- | --- |
+| `vct_in_macos_ul_authentication` | Screen unlocks, failed unlocks, and SSH, Screen Sharing, and SMB logins | Always |
+| `vct_in_macos_ul_system_security` | Malware detections, log tampering, and system extension, login item, and MDM profile changes | Always |
+| `vct_in_macos_ul_tcc_privacy` | Apps denied access to private data, such as files or the camera, and changes to those permissions | To review app permissions |
+| `vct_in_macos_ul_application_firewall` | Blocked connections and firewall setting changes | If you use the macOS firewall |
+| `vct_in_macos_ul_volume_mounts` | Disk images opened and closed | To track software from disk images |
+
+Each Source uses a narrow predicate, so Edge collects only matching events.
+The exact predicates are in the [predicate reference][predicates]. Edge
+searches the macOS log separately for each Unified Log Source you turn on, so
+each one adds CPU use, even when it finds few events.
+
+To drop one kind of event, add a Drop Function to the
+`vct_macos_unified_logs` Pipeline. You do not need to change the predicate.
 
 ### System and vendor log files
 
@@ -129,11 +131,11 @@ Each Pipeline adds these fields:
 - OCSF fields: `metadata.version`, `metadata.product.name`,
   `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
   The Pack fills these only when the event does not already have them.
-- `category_uid` and `class_uid`, on these Sources only:
+- `category_uid` and `class_uid`, on these events only:
 
-| Source | OCSF class |
+| Events | OCSF class |
 | --- | --- |
-| Authentication, Remote access | Authentication (3002) |
+| Authentication | Authentication (3002) |
 | Log tampering | Event Log Activity (1008) |
 | Login items | Scheduled Job Activity (1006) |
 | MDM profiles | Device Config State Change (5019) |
@@ -221,6 +223,7 @@ deploy.
 - New Pack ID. See [Upgrades](#upgrades).
 - Native Sources only, with no scripts or commands.
 - New security Sources, and OCSF and Sigma fields.
+- One Source collects the system security events, to keep CPU use low.
 - Every Unified Log field is now in `_raw`.
 - Samples are events as the Sources collect them.
 - Power and GPU data moved to two extensions.

@@ -53,7 +53,7 @@ eventMessage CONTAINS[c] "authentication succeeded"))
 
 ## Remote access
 
-**Source id:** `vct_in_macos_ul_remote_access`
+**Source id:** `vct_in_macos_ul_authentication`
 
 **Initial research:** observed sshd, 4 events/3d
 

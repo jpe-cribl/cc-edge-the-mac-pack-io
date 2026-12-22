@@ -2,7 +2,7 @@ inputs:
   # Verified predicates and references are in docs/predicates/identity-access.md.
   vct_in_macos_ul_authentication:
     type: apple_unified_logs
-    description: Captures authentication events from macOS and supported identity agents.
+    description: Collects screen unlocks and sign-ins, including SSH, Screen Sharing, and SMB.
     disabled: true
     sendToRoutes: true
     pqEnabled: false
@@ -25,20 +25,7 @@ inputs:
       (eventMessage CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
       "authentication succeeded")) OR ((process == "AppSSOAgent" OR process ==
       "AppSSODaemon") AND (eventMessage CONTAINS[c] "authentication failed" OR
-      eventMessage CONTAINS[c] "authentication succeeded"))
-    metadata:
-      - name: datatype
-        value: "'macos_unified_logs'"
-
-  vct_in_macos_ul_remote_access:
-    type: apple_unified_logs
-    description: Captures authentication attempts for SSH, Screen Sharing, and SMB.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    readMode: newest
-    predicate: >-
+      eventMessage CONTAINS[c] "authentication succeeded")) OR
       ((process == "sshd" OR process == "sshd-session" OR process == "sshd-auth")
       AND (eventMessage CONTAINS "Accepted publickey" OR eventMessage CONTAINS
       "Accepted password" OR eventMessage CONTAINS "Failed password" OR eventMessage
@@ -63,7 +50,8 @@ inputs:
     predicate: >-
       (process == "kernel" AND (eventMessage CONTAINS[c] "jetsam" OR eventMessage
       CONTAINS[c] "memorystatus" OR eventMessage CONTAINS[c] "low swap" OR
-      eventMessage CONTAINS[c] "panic" OR eventMessage CONTAINS[c] "IOGPU" OR
+      (eventMessage CONTAINS[c] "panic" AND NOT eventMessage CONTAINS
+      "Extensible paniclog not supported") OR eventMessage CONTAINS[c] "IOGPU" OR
       eventMessage CONTAINS[c] "AGX" OR eventMessage CONTAINS[c] "thermal")) OR
       eventMessage CONTAINS[c] "memory pressure" OR process == "DumpPanic" OR
       process == "ReportCrash" OR process == "thermalmonitord" OR subsystem ==
@@ -162,34 +150,38 @@ inputs:
       - name: datatype
         value: "'macos_syslog_files'"
 
-  vct_in_macos_ul_login_items_persistence:
+  # Joins five predicates from docs/predicates with OR: XProtect, log tampering,
+  # system extensions, login items persistence, and MDM profiles.
+  vct_in_macos_ul_system_security:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    description: Records background and login item registration changes.
-    readMode: newest
-    predicate: >-
-      (process == "backgroundtaskmanagementd" AND subsystem ==
-      "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
-      CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
-      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item"))
-    metadata:
-      - name: datatype
-        value: "'macos_unified_logs'"
-
-  vct_in_macos_ul_xprotect:
-    type: apple_unified_logs
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    description: Records detection and remediation activity from XProtect processes.
+    description: Collects malware detections, log tampering, and changes to system extensions, login items, and MDM profiles.
     readMode: newest
     predicate: >-
       (process BEGINSWITH "XProtect" AND (eventMessage CONTAINS[c] "detected" OR
-      eventMessage CONTAINS[c] "remediation"))
+      eventMessage CONTAINS[c] "remediation")) OR
+      (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
+      "erase" OR (eventMessage CONTAINS "config" AND (eventMessage CONTAINS "--mode"
+      OR eventMessage CONTAINS "--subsystem" OR eventMessage CONTAINS "--level" OR
+      eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset")))) OR
+      (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
+      eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS[c] "approval"
+      OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
+      "rejected")) OR (process == "kernelmanagerd" AND eventMessage CONTAINS
+      "Received kext load notification") OR
+      (process == "backgroundtaskmanagementd" AND subsystem ==
+      "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
+      CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
+      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item")) OR
+      (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
+      "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
+      "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
+      CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
+      "Installing configuration profile" OR eventMessage CONTAINS[c]
+      "Profile installed"))
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
@@ -207,41 +199,6 @@ inputs:
       CONTAINS "AUTHREQ_RESULT" AND eventMessage CONTAINS "authValue=0") OR
       eventMessage CONTAINS[c] "Update Access Record")) OR (process == "tccutil" AND
       eventMessage CONTAINS[c] "reset")
-    metadata:
-      - name: datatype
-        value: "'macos_unified_logs'"
-
-  vct_in_macos_ul_system_extensions:
-    type: apple_unified_logs
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    description: Records system extension decisions and kernel extension load notifications.
-    readMode: newest
-    predicate: >-
-      (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
-      eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS[c] "approval"
-      OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
-      "rejected")) OR (process == "kernelmanagerd" AND eventMessage CONTAINS
-      "Received kext load notification")
-    metadata:
-      - name: datatype
-        value: "'macos_unified_logs'"
-
-  vct_in_macos_ul_log_tampering:
-    type: apple_unified_logs
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    description: Records log erase commands and selected logging configuration changes.
-    readMode: newest
-    predicate: >-
-      (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
-      "erase" OR (eventMessage CONTAINS "config" AND (eventMessage CONTAINS "--mode"
-      OR eventMessage CONTAINS "--subsystem" OR eventMessage CONTAINS "--level" OR
-      eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset"))))
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
@@ -279,24 +236,6 @@ inputs:
       category == "Default" AND (eventMessage CONTAINS
       "Disk arbitration mount completed" OR eventMessage CONTAINS[c]
       "Disk image unmounted" OR eventMessage CONTAINS[c] "Disk image detached"))
-    metadata:
-      - name: datatype
-        value: "'macos_unified_logs'"
-  vct_in_macos_ul_mdm_profiles:
-    type: apple_unified_logs
-    description: Collects configuration profile installation and manual MDM removal events.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    readMode: newest
-    predicate: >-
-      (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
-      "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
-      "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
-      CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
-      "Installing configuration profile" OR eventMessage CONTAINS[c]
-      "Profile installed"))
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"

@@ -1,6 +1,7 @@
 # Unified Log predicates
 
-This corpus defines one focused macOS Unified Log Source per concern. It reuses
+This corpus defines one focused macOS Unified Log predicate per concern. A
+Source can join several of them with `OR`; each block names its Source. It reuses
 local Jamf Protect predicate text where a source supplies a sound event clause.
 Predicate blocks wrap only between tokens outside quoted strings. Join wrapped
 lines with one space to reconstruct each one-line predicate. A `TBD`
