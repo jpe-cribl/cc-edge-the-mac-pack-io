@@ -208,12 +208,20 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 To roll back, remove this Pack, restore the old Pack from your export, and
 deploy.
 
-## Release versions
+## Release Notes
 
-| Version | Changes |
-| --- | --- |
-| 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
-| 0.5.0 | Added the `macmon` Exec Source. |
+### Version 0.6.0
+
+- New Pack ID. See [Upgrades](#upgrades).
+- Native Sources only, with no scripts or commands.
+- New security Sources, and OCSF and Sigma fields.
+- Every Unified Log field is now in `_raw`.
+- Samples are events as the Sources collect them.
+- Power and GPU data moved to two extensions.
+
+### Version 0.5.0
+
+- Added the `macmon` Exec Source.
 
 Full notes for each release are on the [releases page][latest].
 
