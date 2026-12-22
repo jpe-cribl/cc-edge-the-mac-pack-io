@@ -5,6 +5,8 @@
 
 **macOS security and health telemetry for Cribl Edge, ready to turn on.**
 
+## About This Pack
+
 The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
 They collect security events, system and vendor logs, and host health.
 
@@ -12,34 +14,35 @@ The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
 Monitor, and System Metrics. It runs no scripts or commands. Every Source
 ships turned off, so you turn on only what you need.
 
-## Who should use it
+It is for Cribl Edge administrators who run Edge on Macs. It suits security
+teams who want macOS logins, privacy decisions, malware detections, and
+firewall events. It also suits IT teams who want Mac health data.
 
-Cribl Edge administrators who run Edge on Macs. It suits security teams who
-want macOS logins, privacy decisions, malware detections, and firewall
-events. It also suits IT teams who want Mac health data.
+## Deployment
 
-## Before you install
+### Before you install
 
 - Run Cribl Edge on macOS. The minimum version is `minLogStreamVersion` in
   [package.json](package.json).
-- Give the Edge Node a default Destination, such as Cribl Stream or Splunk.
-  The Pack has Sources and Routes, but no Destination.
+- Decide where the events go. The Pack has Sources and Routes, but no
+  Destination. Its Routes send events on to your Fleet's own Routes, or to
+  the global Routes on a single Edge Node. Events that match none of your
+  Routes go to your default Destination.
 - File Monitor Sources must be able to read their log files. Some macOS
   paths need Full Disk Access. See [Permissions](#permissions).
 
-## Install
+### Install
 
 1. On a single Edge Node, open **Processing > Packs**. In a Fleet, open
    **More > Packs**.
-2. Select **Add Pack**. Choose **Add from Dispensary**, or choose **Import
-   from File** and upload the `.crbl` from the
-   [latest release][latest].
+2. Select **Add Pack**, then **Import from File**. Upload the `.crbl` file
+   from the [latest release][latest].
 3. Commit and deploy.
 
 Do not add this Pack as a Pipeline in the global Routes table. Its Sources
 already send events through the Pack's own Routes.
 
-## How to use
+### Turn on Sources
 
 1. Open the Pack's **Sources** and turn on the ones you need.
 2. Optional: change the indexes under the Pack's **Knowledge > Variables**.
@@ -210,7 +213,7 @@ deploy.
 
 ## Release Notes
 
-### Version 0.6.0
+### Version 0.6.0 - 2026-12-22
 
 - New Pack ID. See [Upgrades](#upgrades).
 - Native Sources only, with no scripts or commands.
@@ -219,11 +222,23 @@ deploy.
 - Samples are events as the Sources collect them.
 - Power and GPU data moved to two extensions.
 
-### Version 0.5.0
+### Version 0.5.0 - 2026-09-25
 
 - Added the `macmon` Exec Source.
 
-Full notes for each release are on the [releases page][latest].
+### Version 0.3.0 - 2026-05-24
+
+- Replaced seven Exec Sources with Apple Unified Logs and System Metrics.
+
+### Version 0.2.0 - 2026-05-21
+
+- Added a Source for performance snapshot files.
+
+### Version 0.1.0 - 2026-04-19
+
+- Initial release
+
+Full notes for each release are on the [releases page][releases].
 
 ## Sample events
 
@@ -277,5 +292,6 @@ This pack is licensed under the [Apache License 2.0][license].
 [release-wf]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml
 [badge-latest]: https://img.shields.io/github/v/release/vct-cribl/cc-edge-the-mac-pack-io
 [latest]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/releases/latest
+[releases]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/releases
 [badge-license]: https://img.shields.io/github/license/vct-cribl/cc-edge-the-mac-pack-io
 [license]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE
