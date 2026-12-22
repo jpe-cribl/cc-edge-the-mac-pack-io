@@ -219,6 +219,10 @@ deploy.
 
 ## Release Notes
 
+### Version 0.6.1 - 2026-12-22
+
+- Listed the authors.
+
 ### Version 0.6.0 - 2026-12-22
 
 - New Pack ID. See [Upgrades](#upgrades).
@@ -262,9 +266,10 @@ dates, and the `__metadata` field were changed.
 Jamf Pro and XProtect have no sample events. The Jamf license is in
 `data/licenses/`.
 
-## Author
+## Authors
 
-VisiCore Tech - <CriblPacks@VisiCoreTech.com>
+- Jacob P Evans - <jevans@visicoretech.com>
+- VisiCore Tech - <CriblPacks@VisiCoreTech.com>
 
 ## Support
 
