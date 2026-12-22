@@ -181,6 +181,9 @@ back, turn off the Sources before you remove the profile.
   `Defaults log_allowed, logfile=/var/log/sudo.log` in `sudoers`.
 - Raw-format file Destinations write only `_raw`, without the event time or
   host. Use the JSON format there.
+- Keep the Source names. The Pipelines use them to set the OCSF class,
+  product, and Sigma category. Events from a renamed Source still arrive,
+  but without these values.
 
 ## Upgrades
 
