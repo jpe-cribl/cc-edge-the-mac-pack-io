@@ -21,7 +21,8 @@ events. It also suits IT teams who want Mac health data.
 
 ## Before you install
 
-- Run Cribl Edge 4.20.4 or later on macOS.
+- Run Cribl Edge on macOS. The minimum version is `minLogStreamVersion` in
+  [package.json](package.json).
 - Give the Edge Node a default Destination, such as Cribl Stream or Splunk.
   The Pack has Sources and Routes, but no Destination.
 - File Monitor Sources must be able to read their log files. Some macOS
@@ -256,8 +257,8 @@ This pack is licensed under the
 [gpu]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
 [repo]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
 [slack]: https://cribl-community.slack.com
-[badge-ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml/badge.svg?branch=main
-[ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml
+[badge-ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
+[ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/pr-checks.yml
 [badge-release]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
 [release-wf]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml
 [badge-latest]: https://img.shields.io/github/v/release/jpe-cribl/cc-edge-the-mac-pack-io
