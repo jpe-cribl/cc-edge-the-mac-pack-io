@@ -190,7 +190,7 @@ back, turn off the Sources before you remove the profile.
 ### From an older version
 
 Older versions used the Pack ID `cc-edge-the-mac-pack-io`. This version
-installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
+installs as `vct-visicore-edge-the-mac-pack-io`, a separate Pack.
 
 1. Export the old Pack and back up your deployment. Note which Sources you
    turned on and which settings you changed.
@@ -282,19 +282,19 @@ issue or pull request in the [GitHub repository][repo], or connect with
 
 This pack is licensed under the [Apache License 2.0][license].
 
-[predicates]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/blob/main/docs/predicates.md
+[predicates]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/docs/predicates.md
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
 [pppc]: https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol
-[power]: https://github.com/vct-cribl/cc-edge-macos-power-thermal-io/releases
-[gpu]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
-[repo]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io
+[power]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-power-io/releases
+[gpu]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/releases
+[repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
 [slack]: https://cribl-community.slack.com
-[badge-ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
-[ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/actions/workflows/pr-checks.yml
-[badge-release]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
-[release-wf]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml
-[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/cc-edge-the-mac-pack-io
-[latest]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/releases/latest
-[releases]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/releases
-[badge-license]: https://img.shields.io/github/license/vct-cribl/cc-edge-the-mac-pack-io
-[license]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE
+[badge-ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
+[ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/pr-checks.yml
+[badge-release]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
+[release-wf]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/release.yml
+[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[latest]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest
+[releases]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases
+[badge-license]: https://img.shields.io/github/license/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
