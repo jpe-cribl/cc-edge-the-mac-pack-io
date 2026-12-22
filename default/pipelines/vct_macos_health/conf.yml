@@ -27,6 +27,6 @@ functions:
         # System Metrics events route to mac_perf; other telemetry stays in os.
         - name: index
           value: >-
-            (typeof __inputId === 'string' && __inputId.split('.').pop() === 'in_macos_system_metrics')
+            (typeof __inputId === 'string' && __inputId.split('.').pop() === 'vct_in_macos_system_metrics')
             ? 'mac_perf'
             : C.vars.vct_index_health

@@ -4,9 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Login items persistence
 
-**Source id:** `in_macos_ul_login_items_persistence`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_login_items_persistence`
 
 **Initial research:** observed backgroundtaskmanagementd, 23 events/3d
 
@@ -36,9 +34,7 @@ CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
 
 ## Gatekeeper
 
-**Source id:** `in_macos_ul_gatekeeper`
-
-**Class:** `security_event`
+**Candidate Source id (not shipped):** `vct_in_macos_ul_gatekeeper`
 
 **Initial research:** documented before local verification
 
@@ -63,9 +59,7 @@ accepted)`
 
 ## XProtect
 
-**Source id:** `in_macos_ul_xprotect`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_xprotect`
 
 **Initial research:** documented before local verification
 
@@ -92,9 +86,7 @@ eventMessage CONTAINS[c] "remediation"))
 
 ## TCC privacy
 
-**Source id:** `in_macos_ul_tcc_privacy`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_tcc_privacy`
 
 **Initial research:** documented before local verification
 
@@ -120,9 +112,7 @@ eventMessage CONTAINS[c] "reset")
 
 ## System extensions
 
-**Source id:** `in_macos_ul_system_extensions`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_system_extensions`
 
 **Initial research:** observed sysextd, 13 events/3d
 
@@ -151,9 +141,7 @@ OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
 
 ## Log tampering
 
-**Source id:** `in_macos_ul_log_tampering`
-
-**Class:** `security_event`
+**Source id:** `vct_in_macos_ul_log_tampering`
 
 **Initial research:** documented before local verification
 
@@ -179,9 +167,7 @@ eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset"))))
 
 ## FileVault
 
-**Source id:** `in_macos_ul_filevault`
-
-**Class:** `security_event`
+**Candidate Source id (not shipped):** `vct_in_macos_ul_filevault`
 
 **Initial research:** documented before local verification
 

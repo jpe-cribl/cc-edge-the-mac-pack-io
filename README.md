@@ -58,16 +58,16 @@ The exact predicates are in the [predicate reference][predicates].
 
 | Source | Collects |
 | --- | --- |
-| `in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
-| `in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
-| `in_macos_ul_login_items_persistence` | Login item and launch item changes |
-| `in_macos_ul_xprotect` | XProtect detections and remediation |
-| `in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
-| `in_macos_ul_system_extensions` | System extension decisions and loads |
-| `in_macos_ul_log_tampering` | Log erase and logging configuration events |
-| `in_macos_ul_application_firewall` | Application Firewall blocks, denies, and setting changes |
-| `in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
-| `in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
+| `vct_in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
+| `vct_in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
+| `vct_in_macos_ul_login_items_persistence` | Login item and launch item changes |
+| `vct_in_macos_ul_xprotect` | XProtect detections and remediation |
+| `vct_in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
+| `vct_in_macos_ul_system_extensions` | System extension decisions and loads |
+| `vct_in_macos_ul_log_tampering` | Log erase and logging configuration events |
+| `vct_in_macos_ul_application_firewall` | Application Firewall blocks, denies, and setting changes |
+| `vct_in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
+| `vct_in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
 
 ### System and vendor log files
 
@@ -76,14 +76,14 @@ the end of existing files, so it collects only new lines.
 
 | Source | Folder | Files | Checks every |
 | --- | --- | --- | --- |
-| `in_macos_file_system_log` | `/private/var/log` | `system.log` | 10 s |
-| `in_macos_file_install_log` | `/var/log` | `install.log` | 60 s |
-| `in_macos_file_sudo_log` | `/var/log` | `sudo.log` | 60 s |
-| `in_macos_file_wifi_log` | `/var/log` | `wifi.log` | 60 s |
-| `in_macos_file_jamf_pro` | `/var/log` | `jamf.log` | 60 s |
-| `in_macos_file_jamf_protect` | `/var/log` | `JamfProtect.log` | 60 s |
-| `in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
-| `in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
+| `vct_in_macos_file_system_log` | `/var/log` | `system.log` | 10 s |
+| `vct_in_macos_file_install_log` | `/var/log` | `install.log` | 60 s |
+| `vct_in_macos_file_sudo_log` | `/var/log` | `sudo.log` | 60 s |
+| `vct_in_macos_file_wifi_log` | `/var/log` | `wifi.log` | 60 s |
+| `vct_in_macos_file_jamf_pro` | `/var/log` | `jamf.log` | 60 s |
+| `vct_in_macos_file_jamf_protect` | `/var/log` | `JamfProtect.log` | 60 s |
+| `vct_in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
+| `vct_in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
 
 If a log file lives elsewhere on your Macs, edit that Source. Enter the
 folder in **Search path** and keep the file name list. See
@@ -93,15 +93,16 @@ folder in **Search path** and keep the file name list. See
 
 | Source | Collects |
 | --- | --- |
-| `in_macos_ul_stability` | Panics, jetsam, memory pressure, thermal, GPU hangs, watchdog timeouts, and `ReportCrash` |
-| `in_macos_system_metrics` | Host and process CPU, memory, disk, and network metrics |
+| `vct_in_macos_ul_stability` | Panics, jetsam, memory pressure, thermal, GPU hangs, watchdog timeouts, and `ReportCrash` |
+| `vct_in_macos_system_metrics` | Host and process CPU, memory, disk, and network metrics |
 
 ## Routes and fields
 
 Every Source sets a `datatype` field. The Pack's Routes match on
-`datatype` and send each type to its own Pipeline.
+`datatype` and send each type to its own Pipeline. Each Route and Pipeline is named
+`vct_` plus its `datatype`.
 
-| Route and Pipeline | Sources | `index` |
+| `datatype` | Sources | `index` |
 | --- | --- | --- |
 | `macos_unified_logs` | Security Unified Logs | `vct_index_security` |
 | `macos_syslog_files` | System, install, sudo, and Wi-Fi logs | `vct_index_security` |
@@ -188,12 +189,12 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 
 | v0.5.0 Source | Now |
 | --- | --- |
-| `in_apple_unified_logs` | `in_macos_ul_stability` |
-| `in_system_metrics` | `in_macos_system_metrics` |
+| `in_apple_unified_logs` | `vct_in_macos_ul_stability` |
+| `in_system_metrics` | `vct_in_macos_system_metrics` |
 | `macos-thermal`, `macos-power-battery` | [Power extension][power] |
 | `macos-wired-memory`, `macmon` | [GPU extension][gpu] |
 | `macos-power-metrics` | Removed; `macmon` reports the same power rails |
-| `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Removed; `in_macos_ul_stability` covers `ReportCrash` |
+| `in_macos_crashreports_sys`, `in_macos_crashreports_user` | Removed; `vct_in_macos_ul_stability` covers `ReportCrash` |
 
 To roll back, remove this Pack, restore the old Pack from your export, and
 deploy.
@@ -204,11 +205,6 @@ deploy.
 | --- | --- |
 | 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
 | 0.5.0 | Added the `macmon` Exec Source. |
-| 0.4.0 | Fixed the Unified Log and powermetrics Sources. Added crash report and wired memory Sources. |
-| 0.3.1 | Moved the Pipeline to Cribl's on-disk layout. |
-| 0.3.0 | Replaced six Exec Sources with native Unified Log and System Metrics Sources. |
-| 0.2.0 | Added the `mac-perf-snapshots` File Source. |
-| 0.1.0 | First release. |
 
 Full notes for each release are on the
 [releases page](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases).
@@ -221,11 +217,11 @@ details are replaced with placeholders, and every event is dated
 
 | Sample | Origin |
 | --- | --- |
-| `macos_unified_logs.json` | A reference Mac and a GitHub-hosted macOS runner |
-| `macos_syslog_files.json` | A reference Mac and a GitHub-hosted macOS runner |
-| `macos_agent_text_files.json` | A GitHub-hosted macOS runner |
-| `macos_json_files.json` | Jamf's public Jamf Protect samples (MIT) and a public osquery capture (Apache 2.0) |
-| `macos_health.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `vct_macos_unified_logs.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `vct_macos_syslog_files.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `vct_macos_agent_text_files.json` | A GitHub-hosted macOS runner |
+| `vct_macos_json_files.json` | Jamf's public Jamf Protect samples (MIT) and a public osquery capture (Apache 2.0) |
+| `vct_macos_health.json` | A reference Mac and a GitHub-hosted macOS runner |
 
 Third-party sample licenses are in `data/licenses/`.
 

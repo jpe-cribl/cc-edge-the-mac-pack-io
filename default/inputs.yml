@@ -1,6 +1,6 @@
 inputs:
   # Verified predicates and references are in docs/predicates/identity-access.md.
-  in_macos_ul_authentication:
+  vct_in_macos_ul_authentication:
     type: apple_unified_logs
     description: Captures authentication events from macOS and supported identity agents.
     disabled: true
@@ -30,7 +30,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_remote_access:
+  vct_in_macos_ul_remote_access:
     type: apple_unified_logs
     description: Captures authentication attempts for SSH, Screen Sharing, and SMB.
     disabled: true
@@ -52,7 +52,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_stability:
+  vct_in_macos_ul_stability:
     type: apple_unified_logs
     description: Collects macOS panic, memory pressure, thermal, and stability events.
     disabled: true
@@ -78,7 +78,7 @@ inputs:
   # Native 4.18 Source: collects host CPU/memory/network/disk metrics.
   # Replaces the v0.2 exec sources: macos-memory-pressure, macos-vm-stat,
   # macos-disk-io.
-  in_macos_system_metrics:
+  vct_in_macos_system_metrics:
     type: system_metrics
     description: Collects host metrics supported by Edge on macOS.
     disabled: true
@@ -90,7 +90,7 @@ inputs:
       - name: datatype
         value: "'macos_health'"
 
-  in_macos_file_system_log:
+  vct_in_macos_file_system_log:
     type: file
     disabled: true
     sendToRoutes: true
@@ -99,7 +99,7 @@ inputs:
     description: Collects new messages from the macOS system log.
     mode: manual
     interval: 10
-    path: /private/var/log
+    path: /var/log
     depth: 0
     filenames:
       - "*/system.log"
@@ -108,7 +108,7 @@ inputs:
       - name: datatype
         value: "'macos_syslog_files'"
 
-  in_macos_file_install_log:
+  vct_in_macos_file_install_log:
     type: file
     disabled: true
     sendToRoutes: true
@@ -126,7 +126,7 @@ inputs:
       - name: datatype
         value: "'macos_syslog_files'"
 
-  in_macos_file_sudo_log:
+  vct_in_macos_file_sudo_log:
     type: file
     disabled: true
     sendToRoutes: true
@@ -144,7 +144,7 @@ inputs:
       - name: datatype
         value: "'macos_syslog_files'"
 
-  in_macos_file_wifi_log:
+  vct_in_macos_file_wifi_log:
     type: file
     disabled: true
     sendToRoutes: true
@@ -162,7 +162,7 @@ inputs:
       - name: datatype
         value: "'macos_syslog_files'"
 
-  in_macos_ul_login_items_persistence:
+  vct_in_macos_ul_login_items_persistence:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
@@ -179,7 +179,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_xprotect:
+  vct_in_macos_ul_xprotect:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
@@ -194,7 +194,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_tcc_privacy:
+  vct_in_macos_ul_tcc_privacy:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
@@ -211,7 +211,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_system_extensions:
+  vct_in_macos_ul_system_extensions:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
@@ -229,7 +229,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_log_tampering:
+  vct_in_macos_ul_log_tampering:
     type: apple_unified_logs
     disabled: true
     sendToRoutes: true
@@ -246,7 +246,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_ul_application_firewall:
+  vct_in_macos_ul_application_firewall:
     type: apple_unified_logs
     description: Collects application firewall deny and configuration events.
     disabled: true
@@ -266,7 +266,7 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-  in_macos_ul_volume_mounts:
+  vct_in_macos_ul_volume_mounts:
     type: apple_unified_logs
     description: Collects disk image mount, unmount, and detach events.
     disabled: true
@@ -282,7 +282,7 @@ inputs:
     metadata:
       - name: datatype
         value: "'macos_unified_logs'"
-  in_macos_ul_mdm_profiles:
+  vct_in_macos_ul_mdm_profiles:
     type: apple_unified_logs
     description: Collects configuration profile installation and manual MDM removal events.
     disabled: true
@@ -301,7 +301,7 @@ inputs:
       - name: datatype
         value: "'macos_unified_logs'"
 
-  in_macos_file_jamf_pro:
+  vct_in_macos_file_jamf_pro:
     type: file
     description: Collects Jamf Pro client logs from /var/log/jamf.log.
     disabled: true
@@ -319,7 +319,7 @@ inputs:
       - name: datatype
         value: "'macos_agent_text_files'"
 
-  in_macos_file_jamf_protect:
+  vct_in_macos_file_jamf_protect:
     type: file
     description: Collects Jamf Protect JSON events from /var/log/JamfProtect.log.
     disabled: true
@@ -337,7 +337,7 @@ inputs:
       - name: datatype
         value: "'macos_json_files'"
 
-  in_macos_file_munki:
+  vct_in_macos_file_munki:
     type: file
     description: Collects Munki software update and install log files.
     disabled: true
@@ -356,7 +356,7 @@ inputs:
       - name: datatype
         value: "'macos_agent_text_files'"
 
-  in_macos_file_osquery:
+  vct_in_macos_file_osquery:
     type: file
     description: Collects osquery filesystem results and snapshot JSON records.
     disabled: true
