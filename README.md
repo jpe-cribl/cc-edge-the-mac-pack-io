@@ -248,19 +248,18 @@ Full notes for each release are on the [releases page][releases].
 
 ## Sample events
 
-The Pack ships one sample file for each Pipeline. Personal and machine
-details are replaced with placeholders, and every event is dated
-2026-12-31.
+The Pack ships one sample file for each Pipeline. Each event is a capture
+from its Source, before any Pipeline. Only personal and machine details,
+dates, and the `__metadata` field were changed.
 
 | Sample | Origin |
 | --- | --- |
-| `vct_macos_unified_logs.json` | A reference Mac and a GitHub-hosted macOS runner |
-| `vct_macos_syslog_files.json` | A reference Mac and a GitHub-hosted macOS runner |
-| `vct_macos_agent_text_files.json` | A GitHub-hosted macOS runner |
-| `vct_macos_json_files.json` | Jamf's public Jamf Protect samples (MIT) and a public osquery capture (Apache 2.0) |
-| `vct_macos_health.json` | A reference Mac and a GitHub-hosted macOS runner |
+| `vct_macos_unified_logs.json` | A reference Mac and a GitHub-hosted runner |
+| `vct_macos_json_files.json` | Jamf's public samples (MIT) and osquery on a runner |
+| The other three | A GitHub-hosted macOS runner |
 
-Third-party sample licenses are in `data/licenses/`.
+Jamf Pro and XProtect have no sample events. The Jamf license is in
+`data/licenses/`.
 
 ## Author
 
