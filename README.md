@@ -174,8 +174,8 @@ back, turn off the Sources before you remove the profile.
 
 - A vendor Source collects only when that product is installed and writes
   the file. Jamf Protect needs a file log endpoint. osquery needs its
-  filesystem logger. `sudo.log` needs a dedicated sudo log file.
-- Jamf Pro ships without a sample event.
+  filesystem logger. `sudo.log` needs
+  `Defaults log_allowed, logfile=/var/log/sudo.log` in `sudoers`.
 - Raw-format file Destinations write only `_raw`, without the event time or
   host. Use the JSON format there.
 
