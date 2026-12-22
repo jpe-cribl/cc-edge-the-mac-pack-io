@@ -62,7 +62,7 @@ Start with the first two Sources. Add the others only if you need them.
 | --- | --- | --- |
 | `vct_in_macos_ul_authentication` | Screen unlocks, failed unlocks, and SSH, Screen Sharing, and SMB logins | Always |
 | `vct_in_macos_ul_system_security` | Malware detections, log tampering, and system extension, login item, and MDM profile changes | Always |
-| `vct_in_macos_ul_tcc_privacy` | Apps denied access to private data, such as files or the camera, and changes to those permissions | To review app permissions |
+| `vct_in_macos_ul_tcc_privacy` | Apps denied access to private data, like files or the camera, and changes to those permissions | To review app permissions |
 | `vct_in_macos_ul_application_firewall` | Blocked connections and firewall setting changes | If you use the macOS firewall |
 | `vct_in_macos_ul_volume_mounts` | Disk images opened and closed | To track software from disk images |
 
