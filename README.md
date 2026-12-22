@@ -49,8 +49,9 @@ already send events through the Pack's own Routes.
    See [Routes and fields](#routes-and-fields).
 3. Commit and deploy.
 4. Open **Live Data** for each Source you turned on. Check that new events
-   arrive with `datatype`, `sourcetype`, and `index`.
-5. Check that the events reach your Destination.
+   arrive.
+5. Check that the events reach your Destination with `datatype`,
+   `sourcetype`, and `index`. The Pack's Pipelines add the last two.
 
 ## What you get
 
