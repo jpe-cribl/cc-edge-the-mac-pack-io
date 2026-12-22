@@ -100,8 +100,8 @@ every folder, set `CRIBL_VCT_LOG_ROOT` on the Edge Node. For example,
 ## Routes and fields
 
 Every Source sets a `datatype` field. The Pack's Routes match on
-`datatype` and send each type to its own Pipeline. Each Route and Pipeline is named
-`vct_` plus its `datatype`.
+`datatype` and send each type to its own Pipeline. Each Route and Pipeline
+is named `vct_` plus its `datatype`.
 
 | `datatype` | Sources | `index` |
 | --- | --- | --- |
