@@ -1,6 +1,7 @@
 # Unified Log predicates
 
-This corpus defines one focused macOS Unified Log Source per concern. It reuses
+This corpus defines one focused macOS Unified Log predicate per concern. A
+Source can join several of them with `OR`; each block names its Source. It reuses
 local Jamf Protect predicate text where a source supplies a sound event clause.
 Predicate blocks wrap only between tokens outside quoted strings. Join wrapped
 lines with one space to reconstruct each one-line predicate. A `TBD`
@@ -9,7 +10,7 @@ predicate marks a category without a sound local clause. A block labeled
 Source.
 
 Pinned Jamf Protect commit: `999823472492eab1f82bee26d0f4d7be773ca8a3`.
-Technique references use ATT&CK v20.1.
+Technique references use [MITRE ATT&CK](https://attack.mitre.org/).
 
 The group pages distinguish initial research from the December 15, 2026
 verification on a macOS 26 reference Mac. The table shows that three-day
@@ -35,7 +36,7 @@ Retain earlier observations even when the latest window has no matches.
 
 ## Summary
 
-|category|ATT&CK v20.1|3d|24h|status|
+|category|ATT&CK|3d|24h|status|
 |---|---|---:|---:|---|
 |authentication|T1078,T1110|1|0|observed|
 |privilege_escalation|T1548.003,T1548.004|0|0|Later (syntax only)|

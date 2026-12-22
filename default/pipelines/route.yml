@@ -51,7 +51,7 @@ routes:
     final: true
     disabled: false
     pipeline: vct_macos_json_files
-    description: osquery results and snapshots
+    description: Jamf Protect and osquery JSON logs
     enableOutputExpression: false
     filter: "datatype=='macos_json_files'"
     clones: []

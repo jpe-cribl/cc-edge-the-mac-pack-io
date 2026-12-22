@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF 1.10.0 macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
+description: Adds OCSF macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
 functions:
   - id: comment
-    description: Adds OCSF 1.10.0 macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
+    description: Adds OCSF macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF 1.10.0 macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
+      comment: Adds OCSF macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata, defaults sourcetype to datatype, and assigns the security index.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"
@@ -23,7 +23,7 @@ functions:
               vct_in_macos_file_osquery: { product: 'osquery', vendor: 'osquery' },
             }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
   - id: eval
-    description: Adds OCSF 1.10.0 defaults without overwriting existing values, plus Source class and Sigma values where mapped.
+    description: Adds OCSF defaults without overwriting existing values, plus Source class and Sigma values where mapped.
     filter: "true"
     disabled: false
     conf:

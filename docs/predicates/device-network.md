@@ -121,7 +121,7 @@ category == "Default" AND (eventMessage CONTAINS
 
 ## MDM profiles
 
-**Source id:** `vct_in_macos_ul_mdm_profiles`
+**Source id:** `vct_in_macos_ul_system_security`
 
 **Initial research:** documented before local verification
 

@@ -4,7 +4,7 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 
 ## Login items persistence
 
-**Source id:** `vct_in_macos_ul_login_items_persistence`
+**Source id:** `vct_in_macos_ul_system_security`
 
 **Initial research:** observed backgroundtaskmanagementd, 23 events/3d
 
@@ -59,7 +59,7 @@ accepted)`
 
 ## XProtect
 
-**Source id:** `vct_in_macos_ul_xprotect`
+**Source id:** `vct_in_macos_ul_system_security`
 
 **Initial research:** documented before local verification
 
@@ -112,7 +112,7 @@ eventMessage CONTAINS[c] "reset")
 
 ## System extensions
 
-**Source id:** `vct_in_macos_ul_system_extensions`
+**Source id:** `vct_in_macos_ul_system_security`
 
 **Initial research:** observed sysextd, 13 events/3d
 
@@ -141,7 +141,7 @@ OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
 
 ## Log tampering
 
-**Source id:** `vct_in_macos_ul_log_tampering`
+**Source id:** `vct_in_macos_ul_system_security`
 
 **Initial research:** documented before local verification
 

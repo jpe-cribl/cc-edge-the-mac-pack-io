@@ -5,41 +5,44 @@
 
 **macOS security and health telemetry for Cribl Edge, ready to turn on.**
 
-The Mac Pack adds 20 ready-made Sources to a Cribl Edge Node on macOS.
-They collect security events, system and vendor logs, and host health. You
-do not write predicates or file paths yourself.
+## About This Pack
+
+The Mac Pack adds 15 ready-made Sources to a Cribl Edge Node on macOS.
+They collect security events, system and vendor logs, and host health.
 
 The Pack uses only native Cribl Edge Sources: Apple Unified Logs, File
 Monitor, and System Metrics. It runs no scripts or commands. Every Source
 ships turned off, so you turn on only what you need.
 
-## Who should use it
+It is for Cribl Edge administrators who run Edge on Macs. It suits security
+teams who want macOS logins, privacy decisions, malware detections, and
+firewall events. It also suits IT teams who want Mac health data.
 
-Cribl Edge administrators who run Edge on Macs. It suits security teams who
-want macOS logins, privacy decisions, malware detections, and firewall
-events. It also suits IT teams who want Mac health data.
+## Deployment
 
-## Before you install
+### Before you install
 
-- Run Cribl Edge 4.20.4 or later on macOS.
-- Give the Edge Node a default Destination, such as Cribl Stream or Splunk.
-  The Pack has Sources and Routes, but no Destination.
+- Run Cribl Edge on macOS. The minimum version is `minLogStreamVersion` in
+  [package.json](package.json).
+- Decide where the events go. The Pack has Sources and Routes, but no
+  Destination. Its Routes send events on to your Fleet's own Routes, or to
+  the global Routes on a single Edge Node. Events that match none of your
+  Routes go to your default Destination.
 - File Monitor Sources must be able to read their log files. Some macOS
   paths need Full Disk Access. See [Permissions](#permissions).
 
-## Install
+### Install
 
 1. On a single Edge Node, open **Processing > Packs**. In a Fleet, open
    **More > Packs**.
-2. Select **Add Pack**. Choose **Add from Dispensary**, or choose **Import
-   from File** and upload the `.crbl` from the
-   [latest release](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases/latest).
+2. Select **Add Pack**, then **Import from File**. Upload the `.crbl` file
+   from the [latest release][latest].
 3. Commit and deploy.
 
 Do not add this Pack as a Pipeline in the global Routes table. Its Sources
 already send events through the Pack's own Routes.
 
-## How to use
+### Turn on Sources
 
 1. Open the Pack's **Sources** and turn on the ones you need.
 2. Optional: change the indexes under the Pack's **Knowledge > Variables**.
@@ -53,21 +56,23 @@ already send events through the Pack's own Routes.
 
 ### Security events from Apple Unified Logs
 
-Each Source uses a narrow predicate, so Edge collects only matching events.
-The exact predicates are in the [predicate reference][predicates].
+Start with the first two Sources. Add the others only if you need them.
 
-| Source | Collects |
-| --- | --- |
-| `vct_in_macos_ul_authentication` | Screen unlocks, successful and failed, and other macOS sign-in events |
-| `vct_in_macos_ul_remote_access` | SSH, Screen Sharing, and SMB logins |
-| `vct_in_macos_ul_login_items_persistence` | Login item and launch item changes |
-| `vct_in_macos_ul_xprotect` | XProtect detections and remediation |
-| `vct_in_macos_ul_tcc_privacy` | TCC denials, access updates, and resets |
-| `vct_in_macos_ul_system_extensions` | System extension decisions and loads |
-| `vct_in_macos_ul_log_tampering` | Log erase and logging configuration events |
-| `vct_in_macos_ul_application_firewall` | Application Firewall blocks, denies, and setting changes |
-| `vct_in_macos_ul_volume_mounts` | Disk image mounts, unmounts, and detachments |
-| `vct_in_macos_ul_mdm_profiles` | Profile installs and manual MDM profile removal |
+| Source | Collects | Turn on |
+| --- | --- | --- |
+| `vct_in_macos_ul_authentication` | Screen unlocks, failed unlocks, and SSH, Screen Sharing, and SMB logins | Always |
+| `vct_in_macos_ul_system_security` | Malware detections, log tampering, and system extension, login item, and MDM profile changes | Always |
+| `vct_in_macos_ul_tcc_privacy` | Apps denied access to private data, like files or the camera, and changes to those permissions | To review app permissions |
+| `vct_in_macos_ul_application_firewall` | Blocked connections and firewall setting changes | If you use the macOS firewall |
+| `vct_in_macos_ul_volume_mounts` | Disk images opened and closed | To track software from disk images |
+
+Each Source uses a narrow predicate, so Edge collects only matching events.
+The exact predicates are in the [predicate reference][predicates]. Edge
+searches the macOS log separately for each Unified Log Source you turn on, so
+each one adds CPU use, even when it finds few events.
+
+To drop one kind of event, add a Drop Function to the
+`vct_macos_unified_logs` Pipeline. You do not need to change the predicate.
 
 ### System and vendor log files
 
@@ -85,8 +90,9 @@ the end of existing files, so it collects only new lines.
 | `vct_in_macos_file_munki` | `/Library/Managed Installs/Logs` | `ManagedSoftwareUpdate.log`, `Install.log` | 60 s |
 | `vct_in_macos_file_osquery` | `/var/log/osquery` | `osqueryd.results.log`, `osqueryd.snapshots.log` | 60 s |
 
-If a log file lives elsewhere on your Macs, edit that Source. Enter the
-folder in **Search path** and keep the file name list. See
+If one log lives elsewhere, change that Source's **Search path**. To move
+every folder, set `CRIBL_VCT_LOG_ROOT` on the Edge Node. For example,
+`/example` makes the Sources read `/example/var/log`. See
 [Cribl File Monitor][file-monitor].
 
 ### Host health
@@ -99,8 +105,8 @@ folder in **Search path** and keep the file name list. See
 ## Routes and fields
 
 Every Source sets a `datatype` field. The Pack's Routes match on
-`datatype` and send each type to its own Pipeline. Each Route and Pipeline is named
-`vct_` plus its `datatype`.
+`datatype` and send each type to its own Pipeline. Each Route and Pipeline
+is named `vct_` plus its `datatype`.
 
 | `datatype` | Sources | `index` |
 | --- | --- | --- |
@@ -108,27 +114,28 @@ Every Source sets a `datatype` field. The Pack's Routes match on
 | `macos_syslog_files` | System, install, sudo, and Wi-Fi logs | `vct_index_security` |
 | `macos_agent_text_files` | Jamf Pro, Munki | `vct_index_security` |
 | `macos_json_files` | Jamf Protect, osquery | `vct_index_security` |
-| `macos_health` | Stability, System Metrics | `vct_index_health`; System Metrics use `mac_perf` |
+| `macos_health` | Stability, System Metrics | `vct_index_health`; System Metrics use `vct_index_metrics` |
 
 | Variable | Default | Sets |
 | --- | --- | --- |
 | `vct_index_security` | `macos_security` | Index for security events and log files |
 | `vct_index_health` | `os` | Index for stability events |
+| `vct_index_metrics` | `mac_perf` | Index for System Metrics. In Splunk, use a metrics index |
 
 Each Pipeline adds these fields:
 
 - `sourcetype`: kept if the event already has one. Otherwise it is set to
   the `datatype` value. To use your own sourcetype, add it to the Source's
   **Fields**.
-- `index`: from the variables above. System Metrics always use `mac_perf`.
-- OCSF 1.10.0 fields: `metadata.version`, `metadata.product.name`,
+- `index`: from the variables above.
+- OCSF fields: `metadata.version`, `metadata.product.name`,
   `metadata.product.vendor_name`, `device.os.name`, and `device.os.type_id`.
   The Pack fills these only when the event does not already have them.
-- `category_uid` and `class_uid`, on these Sources only:
+- `category_uid` and `class_uid`, on these events only:
 
-| Source | OCSF class |
+| Events | OCSF class |
 | --- | --- |
-| Authentication, Remote access | Authentication (3002) |
+| Authentication | Authentication (3002) |
 | Log tampering | Event Log Activity (1008) |
 | Login items | Scheduled Job Activity (1006) |
 | MDM profiles | Device Config State Change (5019) |
@@ -137,6 +144,12 @@ Each Pipeline adds these fields:
 
 - `vct_sigma_category`: `antivirus` for XProtect and Jamf Protect, and
   `firewall` for Application Firewall.
+
+Unified Log Pipelines then write every field into `_raw` as JSON, so
+Destinations that send only `_raw` keep `subsystem`, `process`, and the rest.
+The message is in `eventMessage`. Only `_time`, `host`, `source`,
+`sourcetype`, `index`, and `datatype` stay outside `_raw`. Log file events
+keep their original line.
 
 The Pack changes no collected values. macOS writes `<private>` in place of
 private Unified Log values.
@@ -166,16 +179,20 @@ back, turn off the Sources before you remove the profile.
 
 - A vendor Source collects only when that product is installed and writes
   the file. Jamf Protect needs a file log endpoint. osquery needs its
-  filesystem logger. `sudo.log` needs a dedicated sudo log file.
-- Jamf Pro ships without a sample event.
-- System Metrics always use the `mac_perf` index.
+  filesystem logger. `sudo.log` needs
+  `Defaults log_allowed, logfile=/var/log/sudo.log` in `sudoers`.
+- Raw-format file Destinations write only `_raw`, without the event time or
+  host. Use the JSON format there.
+- Keep the Source names. The Pipelines use them to set the OCSF class,
+  product, and Sigma category. Events from a renamed Source still arrive,
+  but without these values.
 
 ## Upgrades
 
-### From v0.5.0
+### From an older version
 
-Version 0.5.0 used the Pack ID `cc-edge-the-mac-pack-io`. This version
-installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
+Older versions used the Pack ID `cc-edge-the-mac-pack-io`. This version
+installs as `vct-visicore-edge-the-mac-pack-io`, a separate Pack.
 
 1. Export the old Pack and back up your deployment. Note which Sources you
    turned on and which settings you changed.
@@ -187,7 +204,7 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
    `apple_unified_logs:cc-edge-the-mac-pack-io.in_apple_unified_logs`.
 5. Turn on your Sources, deploy, and check delivery.
 
-| v0.5.0 Source | Now |
+| Old Source | Now |
 | --- | --- |
 | `in_apple_unified_logs` | `vct_in_macos_ul_stability` |
 | `in_system_metrics` | `vct_in_macos_system_metrics` |
@@ -199,15 +216,35 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 To roll back, remove this Pack, restore the old Pack from your export, and
 deploy.
 
-## Release versions
+## Release Notes
 
-| Version | Changes |
-| --- | --- |
-| 0.6.0 | New Pack ID. Native Sources only, no scripts. New security Sources, OCSF and Sigma fields, and samples. Power and GPU moved to extensions. |
-| 0.5.0 | Added the `macmon` Exec Source. |
+### Version 0.6.0 - 2026-12-22
 
-Full notes for each release are on the
-[releases page](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases).
+- New Pack ID. See [Upgrades](#upgrades).
+- Native Sources only, with no scripts or commands.
+- New security Sources, and OCSF and Sigma fields.
+- One Source collects the system security events, to keep CPU use low.
+- Every Unified Log field is now in `_raw`.
+- Samples are events as the Sources collect them.
+- Power and GPU data moved to two extensions.
+
+### Version 0.5.0 - 2026-09-25
+
+- Added the `macmon` Exec Source.
+
+### Version 0.3.0 - 2026-05-24
+
+- Replaced seven Exec Sources with Apple Unified Logs and System Metrics.
+
+### Version 0.2.0 - 2026-05-21
+
+- Added a Source for performance snapshot files.
+
+### Version 0.1.0 - 2026-04-19
+
+- Initial release
+
+Full notes for each release are on the [releases page][releases].
 
 ## Sample events
 
@@ -246,21 +283,21 @@ issue or pull request in the [GitHub repository][repo], or connect with
 
 ## License
 
-This pack is licensed under the
-[Apache License 2.0](https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE).
+This pack is licensed under the [Apache License 2.0][license].
 
-[predicates]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/docs/predicates.md
+[predicates]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/docs/predicates.md
 [file-monitor]: https://docs.cribl.io/edge/sources-file-monitor/
 [pppc]: https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol
-[power]: https://github.com/jpe-cribl/cc-edge-macos-power-thermal-io/releases
-[gpu]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
-[repo]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
+[power]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-power-io/releases
+[gpu]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/releases
+[repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
 [slack]: https://cribl-community.slack.com
-[badge-ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml/badge.svg?branch=main
-[ci]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/ci-gate.yml
-[badge-release]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
-[release-wf]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/actions/workflows/release.yml
-[badge-latest]: https://img.shields.io/github/v/release/jpe-cribl/cc-edge-the-mac-pack-io
-[latest]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/releases/latest
-[badge-license]: https://img.shields.io/github/license/jpe-cribl/cc-edge-the-mac-pack-io
-[license]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io/blob/main/LICENSE
+[badge-ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
+[ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/pr-checks.yml
+[badge-release]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/release.yml/badge.svg
+[release-wf]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/actions/workflows/release.yml
+[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[latest]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest
+[releases]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases
+[badge-license]: https://img.shields.io/github/license/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE

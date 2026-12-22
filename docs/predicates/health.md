@@ -11,7 +11,8 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 ```text
 (process == "kernel" AND (eventMessage CONTAINS[c] "jetsam" OR eventMessage
 CONTAINS[c] "memorystatus" OR eventMessage CONTAINS[c] "low swap" OR
-eventMessage CONTAINS[c] "panic" OR eventMessage CONTAINS[c] "IOGPU" OR
+(eventMessage CONTAINS[c] "panic" AND NOT eventMessage CONTAINS
+"Extensible paniclog not supported") OR eventMessage CONTAINS[c] "IOGPU" OR
 eventMessage CONTAINS[c] "AGX" OR eventMessage CONTAINS[c] "thermal")) OR
 eventMessage CONTAINS[c] "memory pressure" OR process == "DumpPanic" OR
 process == "ReportCrash" OR process == "thermalmonitord" OR subsystem ==
@@ -19,6 +20,8 @@ process == "ReportCrash" OR process == "thermalmonitord" OR subsystem ==
 "userspace watchdog timeout" OR eventMessage CONTAINS[c] "GPU restart" OR
 eventMessage CONTAINS[c] "gpu hang"
 ```
+
+The `NOT` clause skips a repeated kernel debug message that reports no panic.
 
 **Sources:**
 
