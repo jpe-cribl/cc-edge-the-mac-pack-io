@@ -115,7 +115,7 @@ is named `vct_` plus its `datatype`.
 | --- | --- | --- |
 | `vct_index_security` | `macos_security` | Index for security events and log files |
 | `vct_index_health` | `os` | Index for stability events |
-| `vct_index_metrics` | `mac_perf` | Index for System Metrics |
+| `vct_index_metrics` | `mac_perf` | Index for System Metrics. In Splunk, use a metrics index |
 
 Each Pipeline adds these fields:
 
