@@ -181,9 +181,9 @@ back, turn off the Sources before you remove the profile.
 
 ## Upgrades
 
-### From v0.5.0
+### From an older version
 
-Version 0.5.0 used the Pack ID `cc-edge-the-mac-pack-io`. This version
+Older versions used the Pack ID `cc-edge-the-mac-pack-io`. This version
 installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
 
 1. Export the old Pack and back up your deployment. Note which Sources you
@@ -196,7 +196,7 @@ installs as `visicore-edge-the-mac-pack-io`, a separate Pack.
    `apple_unified_logs:cc-edge-the-mac-pack-io.in_apple_unified_logs`.
 5. Turn on your Sources, deploy, and check delivery.
 
-| v0.5.0 Source | Now |
+| Old Source | Now |
 | --- | --- |
 | `in_apple_unified_logs` | `vct_in_macos_ul_stability` |
 | `in_system_metrics` | `vct_in_macos_system_metrics` |
