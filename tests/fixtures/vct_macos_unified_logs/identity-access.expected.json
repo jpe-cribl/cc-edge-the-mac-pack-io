@@ -120,12 +120,12 @@
     "_raw": "{\"process\":\"smbd\",\"eventMessage\":\"authenticated\",\"subsystem\":\"com.apple.smb\",\"account\":\"<private>\",\"metadata\":{\"version\":\"1.10.0\",\"product\":{\"name\":\"macOS\",\"vendor_name\":\"Apple\"}},\"device\":{\"os\":{\"name\":\"macOS\",\"type_id\":300}},\"category_uid\":3,\"class_uid\":3002}"
   },
   {
-    "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication",
+    "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_all",
     "datatype": "macos_unified_logs",
     "_raw": "{\"process\":\"loginwindow\",\"eventMessage\":\"INCORRECT password for test account\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"messageType\":\"Error\",\"metadata\":{\"version\":\"1.10.0\",\"product\":{\"name\":\"macOS\",\"vendor_name\":\"Apple\"}},\"device\":{\"os\":{\"name\":\"macOS\",\"type_id\":300}},\"category_uid\":3,\"class_uid\":3002}"
   },
   {
-    "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_authentication",
+    "__inputId": "apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_all",
     "datatype": "macos_unified_logs",
     "_raw": "{\"process\":\"loginwindow\",\"eventMessage\":\"Received memory pressure event: 32, system vm pressure critical: 1\",\"processImagePath\":\"/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow\",\"messageType\":\"Default\",\"metadata\":{\"version\":\"1.10.0\",\"product\":{\"name\":\"macOS\",\"vendor_name\":\"Apple\"}},\"device\":{\"os\":{\"name\":\"macOS\",\"type_id\":300}}}"
   }
