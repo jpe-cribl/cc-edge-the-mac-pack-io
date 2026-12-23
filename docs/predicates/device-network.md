@@ -95,21 +95,24 @@ transfer)`
 
 **Source id:** `vct_in_macos_ul_volume_mounts`
 
-**Initial research:** observed diskimagesiod, 15 events/3d
+**Initial research:** collected with Cribl Edge on test Macs
 
 ```text
-(process == "diskimagesiod" AND subsystem == "com.apple.DiskImages2" AND
-category == "Default" AND (eventMessage CONTAINS
-"Disk arbitration mount completed" OR eventMessage CONTAINS[c]
-"Disk image unmounted" OR eventMessage CONTAINS[c] "Disk image detached"))
+process == "kernel" AND ((eventMessage BEGINSWITH "apfs_log_op_with_proc" AND
+(eventMessage CONTAINS " mount-complete volume " OR eventMessage CONTAINS
+" unmounting volume ") AND NOT eventMessage CONTAINS "com.apple.TimeMachine")
+OR eventMessage BEGINSWITH "hfs: mounted " OR eventMessage BEGINSWITH
+"hfs: unmount initiated on ")
 ```
 
 **Sources:**
 
-- Apple process scope: `diskarbitrationd` and `diskimagesiod`.
-- Apple processes in scope: diskarbitrationd and diskimagesiod.
-- No named local source supplies a mount message, category, or messageType
-- value.
+- Apple process scope: `kernel`, for the APFS and HFS+ file systems.
+- The event names the volume. For APFS, it also names the process that asked.
+- Drives in a Windows format, such as exFAT, are not covered. The kernel does
+  not log their names.
+- Some Macs keep kernel messages for only a few seconds. Cribl Edge can miss
+  these events there.
 
 **ATT&CK:**
 
@@ -117,7 +120,7 @@ category == "Default" AND (eventMessage CONTAINS
 
 - T1553.001 — Gatekeeper Bypass
 
-`Verification: syntax ok · 15m matches 1 · 3d matches 15 · status observed`
+`Verification: syntax ok · collected on macOS 15, 26, and 27 · status observed`
 
 ## MDM profiles
 

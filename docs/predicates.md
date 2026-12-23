@@ -45,14 +45,14 @@ Retain earlier observations even when the latest window has no matches.
 |login_items_persistence|T1547.015,T1543.001,T1543.004|110|84|observed|
 |gatekeeper|T1553.001|0|0|Later (syntax only)|
 |xprotect|T1204,T1685|8|54|observed|
-|tcc_privacy|T1548.006|1|0|observed|
+|tcc_privacy|T1548.006|—|—|observed (Edge test)|
 |mdm_profiles|T1072,T1685|80|76|observed|
 |application_firewall|T1686|203|0|observed|
 |network_config_changes|T1090|0|0|Later (syntax only)|
 |file_transfer_outbound|T1048,T1011|0|0|Later (syntax only)|
 |log_tampering|T1685.006|2|0|observed|
 |system_extensions|T1547.006,T1685|13|4|observed|
-|volume_mounts|T1052.001,T1553.001|15|6|observed|
+|volume_mounts|T1052.001,T1553.001|—|—|observed (Edge test)|
 |filevault|T1685|0|0|Later (syntax only)|
 |jamf_agents|—|0|0|Later (syntax only)|
 |crowdstrike_falcon|—|0|0|Later (syntax only)|

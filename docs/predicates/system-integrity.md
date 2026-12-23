@@ -95,27 +95,26 @@ eventMessage CONTAINS[c] "remediation"))
 
 **Source id:** `vct_in_macos_ul_tcc_privacy`
 
-**Initial research:** documented before local verification
+**Initial research:** collected with Cribl Edge on test Macs
 
 ```text
-(process == "tccd" AND subsystem == "com.apple.TCC" AND ((eventMessage
-CONTAINS "AUTHREQ_RESULT" AND eventMessage CONTAINS "authValue=0") OR
-eventMessage CONTAINS[c] "Update Access Record")) OR (process == "tccutil" AND
-eventMessage CONTAINS[c] "reset")
+process == "tccd" AND subsystem == "com.apple.TCC" AND eventMessage
+BEGINSWITH "Publishing <TCCDEvent:"
 ```
 
 **Sources:**
 
 - Apple subsystem scope: `com.apple.TCC`.
-- Apple subsystem in scope: com.apple.TCC.
-- No named local source distinguishes grant, deny, or reset changes from
-- routine AUTHREQ checks.
+- The event names the app, the permission, and the change: `Create`, `Modify`,
+  or `Delete`. It does not say whether the user allowed or denied access.
+- Access checks (`AUTHREQ_RESULT`) are left out. They name neither the app nor
+  the permission.
 
 **ATT&CK:**
 
 - T1548.006 — TCC Manipulation
 
-`Verification: syntax ok · 3d matches 1 · status observed`
+`Verification: syntax ok · collected on macOS 15, 26, and 27 · status observed`
 
 ## System extensions
 

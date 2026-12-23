@@ -7,7 +7,7 @@ vct_macos_unified_logs:
   id: vct_macos_unified_logs
   sampleName: vct_macos_unified_logs.json
   description: Events from a reference Mac and a GitHub-hosted macOS runner.
-  numEvents: 152
+  numEvents: 145
 vct_macos_syslog_files:
   id: vct_macos_syslog_files
   sampleName: vct_macos_syslog_files.json
