@@ -32,6 +32,10 @@ Cribl can lose the Pack's events while a Mac is offline. To keep them, turn on a
 
 - Set **Backpressure behavior** to **Persistent Queue**.
 - In **Persistent Queue Settings**, set **Mode** to **Always On**.
+- For a Cribl HTTP Destination, turn off **Load balancing**. In our tests with
+  TLS and no network, the queue lost events while it was on.
+
+Some events may arrive twice after a Mac reconnects.
 
 ## Sources
 
