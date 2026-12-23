@@ -15,14 +15,15 @@ default, so you turn on only what you need.
 2. Select **Add Pack > Import from URL** and paste this address:
 
    ```text
-   https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest/download/vct-visicore-edge-the-mac-pack-io.crbl
+   https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/releases/latest/download/vct-visicore-edge-the-mac-pack-io.crbl
    ```
 
 3. Open the Pack's **Sources** and turn on the ones you need.
 4. Commit and deploy, then check each Source's **Live Data**.
 
-Events then go to your Fleet's own Routes, so one of those must send them to your
-Destination.
+The Pack includes Sources but no Destination. Its events go to your Fleet's own
+Routes, so one of those must send them to your Destination. Don't also select
+the Pack as a Pipeline in a Fleet Route: its events would be processed twice.
 
 ### Macs that go offline
 
@@ -31,11 +32,16 @@ Cribl can lose the Pack's events while a Mac is offline. To keep them, turn on a
 
 - Set **Backpressure behavior** to **Persistent Queue**.
 - In **Persistent Queue Settings**, set **Mode** to **Always On**.
+- For a Cribl HTTP Destination, turn off **Load balancing**. In our tests with
+  TLS and no network, the queue lost events while it was on.
+
+Some events may arrive twice after a Mac reconnects.
 
 ## Sources
 
 Start with the first two. Each Unified Logs Source you turn on adds some CPU
-use.
+use. To collect everything through one Source, turn on `vct_in_macos_ul_all`
+instead. Don't combine it with the others, or events arrive twice.
 
 | Apple Unified Logs Source | Collects | Turn on |
 | --- | --- | --- |
@@ -45,6 +51,7 @@ use.
 | `vct_in_macos_ul_application_firewall` | Blocked connections and firewall changes | If you use the macOS firewall |
 | `vct_in_macos_ul_volume_mounts` | Disk images and Mac-formatted drives opened and ejected | To track software from disk images |
 | `vct_in_macos_ul_stability` | Crashes, memory pressure, and overheating | For IT health data |
+| `vct_in_macos_ul_all` | Everything above, all with the security `datatype` | Instead of the six above |
 
 | Log file Source | Reads by default |
 | --- | --- |
@@ -92,8 +99,10 @@ See [Upgrade an Existing Pack][upgrade] in the Cribl docs.
 
 ### Version 1.0.0
 
+Initial release.
+
 - Six Apple Unified Logs Sources for logins, system security, app privacy,
-  firewall, disk images, and stability.
+  firewall, disk images, and stability, and one that combines all six.
 - Eight log file Sources for macOS, Jamf Pro, Jamf Protect, Munki, and osquery.
 - OCSF fields, and optional Splunk fields.
 - Sample events for every Pipeline. Personal details are replaced with example
@@ -114,12 +123,12 @@ best-effort basis.
 
 This Pack uses the following license: [Apache 2.0][license].
 
-[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/vct-visicore-edge-the-mac-pack-io
-[latest]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest
-[badge-license]: https://img.shields.io/github/license/vct-cribl/vct-visicore-edge-the-mac-pack-io
-[license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
-[mdm]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/data/mdm/pppc.mobileconfig
+[badge-latest]: https://img.shields.io/github/v/release/VisiCore/vct-visicore-edge-the-mac-pack-io
+[latest]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/releases/latest
+[badge-license]: https://img.shields.io/github/license/VisiCore/vct-visicore-edge-the-mac-pack-io
+[license]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
+[mdm]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/blob/main/data/mdm/pppc.mobileconfig
 [ocsf]: https://schema.ocsf.io/
 [queue]: https://docs.cribl.io/edge/persistent-queues-destinations/
-[repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[repo]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io
 [upgrade]: https://docs.cribl.io/edge/packs/#upgrading

@@ -9,7 +9,8 @@ functions:
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS constants, osquery and Jamf Protect product metadata, Jamf Protect class and antivirus Sigma metadata.
+      comment: >-
+        Handles Jamf Protect and osquery JSON logs. Adds the OCSF version, product, and operating system, plus the OCSF class and Sigma category where they apply, without replacing existing values. Optionally sets the Splunk sourcetype and index.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"

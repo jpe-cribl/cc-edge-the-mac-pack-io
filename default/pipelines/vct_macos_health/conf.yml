@@ -9,7 +9,8 @@ functions:
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS/product metadata.
+      comment: >-
+        Handles crash and memory events from Apple Unified Logs. Adds the OCSF version, product, and operating system without replacing existing values. Optionally sets the Splunk sourcetype and index. Then writes all fields into _raw as JSON.
   - id: eval
     description: Adds OCSF defaults without overwriting existing values.
     filter: "true"
