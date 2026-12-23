@@ -160,13 +160,17 @@ inputs:
       (process == "backgroundtaskmanagementd" AND subsystem ==
       "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
       CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
-      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item")) OR
+      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item") AND NOT
+      (eventMessage CONTAINS "found existing item" OR eventMessage CONTAINS
+      "checking for an updated" OR eventMessage BEGINSWITH
+      "registerLaunchItem: uid=")) OR
       (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
       "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
       "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
       CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
       "Installing configuration profile" OR eventMessage CONTAINS[c]
-      "Profile installed"))
+      "Profile installed") AND NOT eventMessage CONTAINS
+      "checking installed configuration profiles")
     metadata:
       - name: datatype
         value: C.vars.vct_datatype_macos_unified_logs

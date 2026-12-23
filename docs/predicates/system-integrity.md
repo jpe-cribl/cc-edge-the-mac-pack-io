@@ -12,8 +12,15 @@ See [the predicate index](../predicates.md) for how to read these blocks.
 (process == "backgroundtaskmanagementd" AND subsystem ==
 "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
 CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
-"unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item"))
+"unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item") AND NOT
+(eventMessage CONTAINS "found existing item" OR eventMessage CONTAINS
+"checking for an updated" OR eventMessage BEGINSWITH
+"registerLaunchItem: uid="))
 ```
+
+When a file in a `LaunchDaemons` or `LaunchAgents` folder changes, macOS checks
+every item again and logs up to three lines for each one. The `NOT` clause drops
+those lines. New, changed, and removed items have their own messages.
 
 **Sources:**
 
