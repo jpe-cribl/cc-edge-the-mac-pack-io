@@ -9,7 +9,8 @@ functions:
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS constants and Jamf Pro and Munki product metadata.
+      comment: >-
+        Handles Jamf Pro and Munki log files. Adds the OCSF version, product, and operating system without replacing existing values. Optionally sets the Splunk sourcetype and index. The log line in _raw stays as collected.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source
     filter: "true"

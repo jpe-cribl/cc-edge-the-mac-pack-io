@@ -15,14 +15,15 @@ default, so you turn on only what you need.
 2. Select **Add Pack > Import from URL** and paste this address:
 
    ```text
-   https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest/download/vct-visicore-edge-the-mac-pack-io.crbl
+   https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/releases/latest/download/vct-visicore-edge-the-mac-pack-io.crbl
    ```
 
 3. Open the Pack's **Sources** and turn on the ones you need.
 4. Commit and deploy, then check each Source's **Live Data**.
 
-Events then go to your Fleet's own Routes, so one of those must send them to your
-Destination.
+The Pack includes Sources but no Destination. Its events go to your Fleet's own
+Routes, so one of those must send them to your Destination. Don't also select
+the Pack as a Pipeline in a Fleet Route: its events would be processed twice.
 
 ### Macs that go offline
 
@@ -90,7 +91,9 @@ See [Upgrade an Existing Pack][upgrade] in the Cribl docs.
 
 ## Release Notes
 
-### Version 1.0.0
+### Version 1.0.0 - 2026-12-23
+
+Initial release.
 
 - Six Apple Unified Logs Sources for logins, system security, app privacy,
   firewall, disk images, and stability.
@@ -114,12 +117,12 @@ best-effort basis.
 
 This Pack uses the following license: [Apache 2.0][license].
 
-[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/vct-visicore-edge-the-mac-pack-io
-[latest]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/releases/latest
-[badge-license]: https://img.shields.io/github/license/vct-cribl/vct-visicore-edge-the-mac-pack-io
-[license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
-[mdm]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/data/mdm/pppc.mobileconfig
+[badge-latest]: https://img.shields.io/github/v/release/VisiCore/vct-visicore-edge-the-mac-pack-io
+[latest]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/releases/latest
+[badge-license]: https://img.shields.io/github/license/VisiCore/vct-visicore-edge-the-mac-pack-io
+[license]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
+[mdm]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io/blob/main/data/mdm/pppc.mobileconfig
 [ocsf]: https://schema.ocsf.io/
 [queue]: https://docs.cribl.io/edge/persistent-queues-destinations/
-[repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
+[repo]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io
 [upgrade]: https://docs.cribl.io/edge/packs/#upgrading
