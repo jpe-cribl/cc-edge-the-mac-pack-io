@@ -9,7 +9,7 @@ routes:
     pipeline: vct_macos_health
     description: macOS health telemetry Sources
     enableOutputExpression: false
-    filter: "datatype=='macos_health'"
+    filter: datatype==C.vars.vct_datatype_macos_health
     clones: []
     output: __group
     targetContext: group
@@ -20,7 +20,7 @@ routes:
     pipeline: vct_macos_unified_logs
     description: Security and agent telemetry from macOS Unified Logs.
     enableOutputExpression: false
-    filter: "datatype=='macos_unified_logs'"
+    filter: datatype==C.vars.vct_datatype_macos_unified_logs
     clones: []
     output: __group
     targetContext: group
@@ -31,7 +31,7 @@ routes:
     pipeline: vct_macos_syslog_files
     description: macOS system, install, sudo, and Wi-Fi file logs
     enableOutputExpression: false
-    filter: "datatype=='macos_syslog_files'"
+    filter: datatype==C.vars.vct_datatype_macos_syslog_files
     clones: []
     output: __group
     targetContext: group
@@ -42,7 +42,7 @@ routes:
     pipeline: vct_macos_agent_text_files
     description: Vendor management and security agent text logs
     enableOutputExpression: false
-    filter: "datatype=='macos_agent_text_files'"
+    filter: datatype==C.vars.vct_datatype_macos_agent_text_files
     clones: []
     output: __group
     targetContext: group
@@ -53,7 +53,7 @@ routes:
     pipeline: vct_macos_json_files
     description: Jamf Protect and osquery JSON logs
     enableOutputExpression: false
-    filter: "datatype=='macos_json_files'"
+    filter: datatype==C.vars.vct_datatype_macos_json_files
     clones: []
     output: __group
     targetContext: group

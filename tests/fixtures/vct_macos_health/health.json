@@ -1,8 +1,6 @@
 [
   {"__inputId":"apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability","datatype":"macos_health","process":"kernel","_raw":"memorystatus: jetsam snapshot"},
   {"__inputId":"apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability","datatype":"macos_health","process":"modelmanagerd","_raw":"Critical Memory Pressure Event Loop"},
-  {"__inputId":"system_metrics:vct-visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics","datatype":"macos_health","_metric":"system.cpu.utilization","_value":0.42,"state":"user"},
-  {"__inputId":"system_metrics:vct-visicore-edge-the-mac-pack-io.vct_in_macos_system_metrics","datatype":"macos_health","_metric":"system.memory.usage","_value":2147483648,"state":"wired"},
   {"__inputId":"apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability","datatype":"macos_health","process":"ReportCrash","eventMessage":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports","user":"example_user","_raw":"Saving diagnostic report in /Users/example_user/Library/Logs/DiagnosticReports"},
   {"__inputId":"apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability","datatype":"macos_health","process":"thermalmonitord","subsystem":"com.apple.thermalmonitord","eventMessage":"Thermal state changed","user":"<private>","_raw":"Thermal state changed for <private>"},
   {"__inputId":"apple_unified_logs:vct-visicore-edge-the-mac-pack-io.vct_in_macos_ul_stability","datatype":"macos_health","process":"DumpPanic","eventMessage":"Diagnostic output: /Users/Shared/report","_raw":"Diagnostic output: /Users/Shared/report"}

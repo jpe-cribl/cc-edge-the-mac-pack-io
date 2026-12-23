@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+description: Adds OCSF macOS/product metadata, applicable class and Sigma categories.
 functions:
   - id: comment
-    description: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+    description: Adds OCSF macOS/product metadata, applicable class and Sigma categories.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS/product metadata, applicable class and Sigma categories, defaults sourcetype to datatype, and assigns the security index.
+      comment: Adds OCSF macOS/product metadata, applicable class and Sigma categories.
   - id: eval
     description: Looks up the OCSF and Sigma values for this Source, or for each kind of system security event
     filter: "true"
@@ -50,12 +50,18 @@ functions:
             (vct_sigma_category === null || typeof vct_sigma_category === 'undefined') ? __ocsf.sigma : vct_sigma_category
         - name: eventMessage
           value: eventMessage || _raw
-        - name: sourcetype
-          value: sourcetype || datatype
-        - name: index
-          value: C.vars.vct_index_security
       remove:
         - __ocsf
+  - id: eval
+    description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
+    filter: C.vars.vct_enable_splunk_fields
+    disabled: false
+    conf:
+      add:
+        - name: sourcetype
+          value: datatype
+        - name: index
+          value: C.vars.vct_index_security
   - id: serialize
     description: Writes every collected and added field into _raw as JSON, so Destinations that send only _raw keep them
     filter: "true"

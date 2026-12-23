@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
+description: Adds OCSF macOS/product metadata.
 functions:
   - id: comment
-    description: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
+    description: Adds OCSF macOS/product metadata.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the security index.
+      comment: Adds OCSF macOS/product metadata.
   - id: eval
     description: Adds OCSF defaults without overwriting existing values.
     filter: "true"
@@ -22,7 +22,13 @@ functions:
         - name: device
           value: >-
             Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
+  - id: eval
+    description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
+    filter: C.vars.vct_enable_splunk_fields
+    disabled: false
+    conf:
+      add:
+        - name: sourcetype
+          value: datatype
         - name: index
           value: C.vars.vct_index_security
-        - name: sourcetype
-          value: sourcetype || datatype

@@ -2,14 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the health or metrics index.
+description: Adds OCSF macOS/product metadata.
 functions:
   - id: comment
-    description: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the health or metrics index.
+    description: Adds OCSF macOS/product metadata.
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS/product metadata, defaults sourcetype to datatype, and assigns the health or metrics index.
+      comment: Adds OCSF macOS/product metadata.
   - id: eval
     description: Adds OCSF defaults without overwriting existing values.
     filter: "true"
@@ -24,14 +24,19 @@ functions:
             Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
         - name: eventMessage
           value: eventMessage || _raw
+  - id: eval
+    description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
+    filter: C.vars.vct_enable_splunk_fields
+    disabled: false
+    conf:
+      add:
         - name: sourcetype
-          value: sourcetype || datatype
-        # System Metrics events go to the metrics index; other events go to the health index.
+          value: datatype
         - name: index
-          value: "String(__inputId).startsWith('system_metrics:') ? C.vars.vct_index_metrics : C.vars.vct_index_health"
+          value: C.vars.vct_index_health
   - id: serialize
     description: Writes every collected and added field into _raw as JSON, so Destinations that send only _raw keep them
-    filter: "String(__inputId).startsWith('apple_unified_logs:')"
+    filter: "true"
     disabled: false
     conf:
       type: json
@@ -46,7 +51,7 @@ functions:
         - "*"
   - id: eval
     description: Removes the top-level copies of the fields now in _raw
-    filter: "String(__inputId).startsWith('apple_unified_logs:')"
+    filter: "true"
     disabled: false
     conf:
       keep:

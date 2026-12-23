@@ -1,15 +1,40 @@
+vct_datatype_macos_unified_logs:
+  lib: custom
+  description: The datatype of the security Unified Log events. Change it to any name you like.
+  type: string
+  value: "'macos_unified_logs'"
+vct_datatype_macos_health:
+  lib: custom
+  description: The datatype of the stability events. Change it to any name you like.
+  type: string
+  value: "'macos_health'"
+vct_datatype_macos_syslog_files:
+  lib: custom
+  description: The datatype of the system, install, sudo, and Wi-Fi log events. Change it to any name you like.
+  type: string
+  value: "'macos_syslog_files'"
+vct_datatype_macos_agent_text_files:
+  lib: custom
+  description: The datatype of the Jamf Pro and Munki log events. Change it to any name you like.
+  type: string
+  value: "'macos_agent_text_files'"
+vct_datatype_macos_json_files:
+  lib: custom
+  description: The datatype of the Jamf Protect and osquery log events. Change it to any name you like.
+  type: string
+  value: "'macos_json_files'"
+vct_enable_splunk_fields:
+  lib: custom
+  description: For Splunk only. Set to true to add sourcetype (copied from datatype) and index.
+  type: boolean
+  value: "false"
 vct_index_security:
   lib: custom
-  description: Default index for macOS security telemetry.
+  description: For Splunk only. The index for security events and log files.
   type: string
   value: "'macos_security'"
 vct_index_health:
   lib: custom
-  description: Default index for macOS health telemetry.
+  description: For Splunk only. The index for stability events.
   type: string
   value: "'os'"
-vct_index_metrics:
-  lib: custom
-  description: Default index for System Metrics events.
-  type: string
-  value: "'mac_perf'"
