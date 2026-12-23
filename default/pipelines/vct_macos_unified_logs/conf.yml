@@ -12,24 +12,22 @@ functions:
       comment: >-
         Handles security events from Apple Unified Logs. Adds the OCSF version, product, and operating system, plus the OCSF class and Sigma category where they apply, without replacing existing values. Optionally sets the Splunk sourcetype and index. Then writes all fields into _raw as JSON.
   - id: eval
-    description: Looks up the OCSF and Sigma values for this Source, or for each kind of system security event
+    description: Looks up the OCSF and Sigma values for each kind of event
     filter: "true"
     disabled: false
     conf:
       add:
         - name: __ocsf
           value: >-
-            ({
-              vct_in_macos_ul_authentication: { category_uid: 3, class_uid: 3002 },
-              vct_in_macos_ul_application_firewall: { category_uid: 4, class_uid: 4001, sigma: 'firewall' },
-              vct_in_macos_ul_system_security:
-                __e['subsystem'] === 'com.apple.ManagedClient' ? { category_uid: 5, class_uid: 5019 } :
-                String(__e['process']).startsWith('XProtect') ? { category_uid: 2, class_uid: 2004, sigma: 'antivirus' } :
-                __e['process'] === 'log' ? { category_uid: 1, class_uid: 1008 } :
-                __e['process'] === 'backgroundtaskmanagementd' ? { category_uid: 1, class_uid: 1006 } : null,
-            }[typeof __inputId === 'string' ? __inputId.split('.').pop() : ''] || {})
+            (__e['subsystem'] === 'com.apple.ManagedClient' ? { category_uid: 5, class_uid: 5019 } :
+              String(__e['process']).startsWith('XProtect') ? { category_uid: 2, class_uid: 2004, sigma: 'antivirus' } :
+              __e['process'] === 'log' ? { category_uid: 1, class_uid: 1008 } :
+              __e['process'] === 'backgroundtaskmanagementd' ? { category_uid: 1, class_uid: 1006 } :
+              __e['process'] === 'socketfilterfw' ? { category_uid: 4, class_uid: 4001, sigma: 'firewall' } :
+              /memory pressure/i.test(String(__e['eventMessage'])) ? {} :
+              __e['subsystem'] === 'com.jamf.connect.login' || /^(loginwindow|Jamf Connect|authd|coreauthd|AppSSOAgent|AppSSODaemon|sshd|sshd-session|sshd-auth|screensharingd|smbd)$/.test(String(__e['process'])) ? { category_uid: 3, class_uid: 3002 } : {})
   - id: eval
-    description: Adds OCSF defaults without overwriting existing values, plus Source class and Sigma values where mapped.
+    description: Adds OCSF defaults without overwriting existing values, plus the class and Sigma values where mapped.
     filter: "true"
     disabled: false
     conf:

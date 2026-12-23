@@ -40,7 +40,8 @@ Some events may arrive twice after a Mac reconnects.
 ## Sources
 
 Start with the first two. Each Unified Logs Source you turn on adds some CPU
-use.
+use. To collect everything through one Source, turn on `vct_in_macos_ul_all`
+instead. Don't combine it with the others, or events arrive twice.
 
 | Apple Unified Logs Source | Collects | Turn on |
 | --- | --- | --- |
@@ -50,6 +51,7 @@ use.
 | `vct_in_macos_ul_application_firewall` | Blocked connections and firewall changes | If you use the macOS firewall |
 | `vct_in_macos_ul_volume_mounts` | Disk images and Mac-formatted drives opened and ejected | To track software from disk images |
 | `vct_in_macos_ul_stability` | Crashes, memory pressure, and overheating | For IT health data |
+| `vct_in_macos_ul_all` | Everything above, all with the security `datatype` | Instead of the six above |
 
 | Log file Source | Reads by default |
 | --- | --- |
@@ -95,12 +97,12 @@ See [Upgrade an Existing Pack][upgrade] in the Cribl docs.
 
 ## Release Notes
 
-### Version 1.0.0 - 2026-12-23
+### Version 1.0.0
 
 Initial release.
 
 - Six Apple Unified Logs Sources for logins, system security, app privacy,
-  firewall, disk images, and stability.
+  firewall, disk images, and stability, and one that combines all six.
 - Eight log file Sources for macOS, Jamf Pro, Jamf Protect, Munki, and osquery.
 - OCSF fields, and optional Splunk fields.
 - Sample events for every Pipeline. Personal details are replaced with example

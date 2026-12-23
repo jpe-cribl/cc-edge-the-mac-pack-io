@@ -1,5 +1,92 @@
 inputs:
-  # Verified predicates and references are in docs/predicates/identity-access.md.
+  vct_in_macos_ul_all:
+    type: apple_unified_logs
+    description: Collects everything the other six Unified Logs Sources collect. Use it instead of them, not with them.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    readMode: newest
+    predicate: >-
+      ((process == "loginwindow" AND subsystem == "com.apple.loginwindow.logging"
+      AND eventMessage CONTAINS[c] "Screen unlock succeeded") OR
+      (processImagePath BEGINSWITH "/System/Library/CoreServices" AND process ==
+      "loginwindow" AND eventMessage CONTAINS[c] "INCORRECT") OR (process ==
+      "Jamf Connect" AND eventMessage CONTAINS[c] "Authentication failed") OR
+      (subsystem == "com.jamf.connect.login" AND eventMessage CONTAINS[c]
+      "Local auth success, allowing login for user") OR (subsystem ==
+      "com.jamf.connect.login" AND eventMessage CONTAINS[c]
+      "completeAuthFailed(shortName:isOtpRunning:error:completion") OR (process ==
+      "authd" AND subsystem == "com.apple.Authorization" AND category == "authd" AND
+      (eventMessage CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded")) OR (process == "coreauthd" AND subsystem ==
+      "com.apple.LocalAuthentication" AND category == "Server,Biometry" AND
+      (eventMessage CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded")) OR ((process == "AppSSOAgent" OR process ==
+      "AppSSODaemon") AND (eventMessage CONTAINS[c] "authentication failed" OR
+      eventMessage CONTAINS[c] "authentication succeeded")) OR
+      ((process == "sshd" OR process == "sshd-session" OR process == "sshd-auth")
+      AND (eventMessage CONTAINS "Accepted publickey" OR eventMessage CONTAINS
+      "Accepted password" OR eventMessage CONTAINS "Failed password" OR eventMessage
+      CONTAINS "Invalid user")) OR (process == "screensharingd" AND (eventMessage
+      CONTAINS[c] "authentication failed" OR eventMessage CONTAINS[c]
+      "authentication succeeded" OR eventMessage CONTAINS[c] "authenticated")) OR
+      (process == "smbd" AND (eventMessage CONTAINS[c] "authentication failed" OR
+      eventMessage CONTAINS[c] "authentication succeeded" OR eventMessage
+      CONTAINS[c] "authenticated")))
+      OR ((process BEGINSWITH "XProtect" AND (eventMessage CONTAINS[c] "detected" OR
+      eventMessage CONTAINS[c] "remediation")) OR
+      (process == "log" AND subsystem == "com.apple.log" AND (eventMessage CONTAINS
+      "erase" OR (eventMessage CONTAINS "config" AND (eventMessage CONTAINS "--mode"
+      OR eventMessage CONTAINS "--subsystem" OR eventMessage CONTAINS "--level" OR
+      eventMessage CONTAINS "--persist" OR eventMessage CONTAINS "--reset")))) OR
+      (process == "sysextd" AND (eventMessage CONTAINS[c] "activated" OR
+      eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS[c] "approval"
+      OR eventMessage CONTAINS[c] "approved" OR eventMessage CONTAINS[c]
+      "rejected")) OR (process == "kernelmanagerd" AND eventMessage CONTAINS
+      "Received kext load notification") OR
+      (process == "backgroundtaskmanagementd" AND subsystem ==
+      "com.apple.backgroundtaskmanagement" AND category == "main" AND (eventMessage
+      CONTAINS "registerLaunchItem:" OR eventMessage CONTAINS
+      "unregisterLaunchItem:" OR eventMessage CONTAINS "Adding item") AND NOT
+      (eventMessage CONTAINS "found existing item" OR eventMessage CONTAINS
+      "checking for an updated" OR eventMessage BEGINSWITH
+      "registerLaunchItem: uid=")) OR
+      (subsystem == "com.apple.ManagedClient" AND eventMessage CONTAINS
+      "Removed configuration profile: MDM Profile" AND eventMessage CONTAINS
+      "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
+      CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
+      "Installing configuration profile" OR eventMessage CONTAINS[c]
+      "Profile installed") AND NOT eventMessage CONTAINS
+      "checking installed configuration profiles"))
+      OR (process == "tccd" AND subsystem == "com.apple.TCC" AND eventMessage
+      BEGINSWITH "Publishing <TCCDEvent:")
+      OR ((process == "socketfilterfw" AND subsystem ==
+      "com.apple.ALF.ApplicationFirewall" AND category == "fw" AND (eventMessage
+      CONTAINS[c] "blocked" OR eventMessage CONTAINS[c] "denied" OR eventMessage
+      CONTAINS[c] "Starting Application Firewall" OR eventMessage CONTAINS[c]
+      "Stopping Application Firewall")) OR (process == "socketfilterfw" AND
+      subsystem == "com.apple.ALF.ApplicationFirewall" AND category == "message" AND
+      eventMessage CONTAINS[c]
+      "Application firewall preferences saved successfully"))
+      OR (process == "kernel" AND ((eventMessage BEGINSWITH "apfs_log_op_with_proc" AND
+      (eventMessage CONTAINS " mount-complete volume " OR eventMessage CONTAINS
+      " unmounting volume ") AND NOT eventMessage CONTAINS "com.apple.TimeMachine")
+      OR eventMessage BEGINSWITH "hfs: mounted " OR eventMessage BEGINSWITH
+      "hfs: unmount initiated on "))
+      OR ((process == "kernel" AND (eventMessage CONTAINS[c] "jetsam" OR eventMessage
+      CONTAINS[c] "memorystatus" OR eventMessage CONTAINS[c] "low swap" OR
+      (eventMessage CONTAINS[c] "panic" AND NOT eventMessage CONTAINS
+      "Extensible paniclog not supported") OR eventMessage CONTAINS[c] "IOGPU" OR
+      eventMessage CONTAINS[c] "AGX" OR eventMessage CONTAINS[c] "thermal")) OR
+      eventMessage CONTAINS[c] "memory pressure" OR process == "DumpPanic" OR
+      process == "ReportCrash" OR process == "thermalmonitord" OR subsystem ==
+      "com.apple.thermalmonitord" OR eventMessage CONTAINS[c]
+      "userspace watchdog timeout" OR eventMessage CONTAINS[c] "GPU restart" OR
+      eventMessage CONTAINS[c] "gpu hang")
+    metadata:
+      - name: datatype
+        value: C.vars.vct_datatype_macos_unified_logs
   vct_in_macos_ul_authentication:
     type: apple_unified_logs
     description: Collects screen unlocks and sign-ins, including SSH, Screen Sharing, and SMB.
@@ -46,7 +133,6 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    # Keep the exact expression in docs/predicates/health.md.
     predicate: >-
       (process == "kernel" AND (eventMessage CONTAINS[c] "jetsam" OR eventMessage
       CONTAINS[c] "memorystatus" OR eventMessage CONTAINS[c] "low swap" OR
@@ -134,9 +220,6 @@ inputs:
     metadata:
       - name: datatype
         value: C.vars.vct_datatype_macos_syslog_files
-
-  # Joins five predicates from docs/predicates with OR: XProtect, log tampering,
-  # system extensions, login items persistence, and MDM profiles.
   vct_in_macos_ul_system_security:
     type: apple_unified_logs
     disabled: true
