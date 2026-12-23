@@ -24,6 +24,14 @@ default, so you turn on only what you need.
 Events then go to your Fleet's own Routes, so one of those must send them to your
 Destination.
 
+### Macs that go offline
+
+Cribl can lose the Pack's events while a Mac is offline. To keep them, turn on a
+[persistent queue][queue] in your Destination:
+
+- Set **Backpressure behavior** to **Persistent Queue**.
+- In **Persistent Queue Settings**, set **Mode** to **Always On**.
+
 ## Sources
 
 Start with the first two. Each Unified Logs Source you turn on adds some CPU
@@ -112,5 +120,6 @@ This Pack uses the following license: [Apache 2.0][license].
 [license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/LICENSE
 [mdm]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io/blob/main/data/mdm/pppc.mobileconfig
 [ocsf]: https://schema.ocsf.io/
+[queue]: https://docs.cribl.io/edge/persistent-queues-destinations/
 [repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
 [upgrade]: https://docs.cribl.io/edge/packs/#upgrading
