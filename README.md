@@ -33,9 +33,9 @@ use.
 | --- | --- | --- |
 | `vct_in_macos_ul_authentication` | Screen unlocks, and SSH, Screen Sharing, and SMB logins | Always |
 | `vct_in_macos_ul_system_security` | Malware detections, log tampering, and changes to system extensions, login items, and MDM profiles | Always |
-| `vct_in_macos_ul_tcc_privacy` | Apps denied access to private data, such as files or the camera | To review app permissions |
+| `vct_in_macos_ul_tcc_privacy` | App permissions added, changed, or reset, such as camera or Full Disk Access | To review app permissions |
 | `vct_in_macos_ul_application_firewall` | Blocked connections and firewall changes | If you use the macOS firewall |
-| `vct_in_macos_ul_volume_mounts` | Disk images opened and closed | To track software from disk images |
+| `vct_in_macos_ul_volume_mounts` | Disk images and Mac-formatted drives opened and ejected | To track software from disk images |
 | `vct_in_macos_ul_stability` | Crashes, memory pressure, and overheating | For IT health data |
 
 | Log file Source | Reads by default |

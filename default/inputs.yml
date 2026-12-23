@@ -181,13 +181,11 @@ inputs:
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
-    description: Records TCC denials, access record updates, and resets.
+    description: Records app permissions that are added, changed, or reset.
     readMode: newest
     predicate: >-
-      (process == "tccd" AND subsystem == "com.apple.TCC" AND ((eventMessage
-      CONTAINS "AUTHREQ_RESULT" AND eventMessage CONTAINS "authValue=0") OR
-      eventMessage CONTAINS[c] "Update Access Record")) OR (process == "tccutil" AND
-      eventMessage CONTAINS[c] "reset")
+      process == "tccd" AND subsystem == "com.apple.TCC" AND eventMessage
+      BEGINSWITH "Publishing <TCCDEvent:"
     metadata:
       - name: datatype
         value: C.vars.vct_datatype_macos_unified_logs
@@ -215,17 +213,18 @@ inputs:
 
   vct_in_macos_ul_volume_mounts:
     type: apple_unified_logs
-    description: Collects disk image mount, unmount, and detach events.
+    description: Collects mounts and unmounts of Mac-formatted disk images and drives.
     disabled: true
     sendToRoutes: true
     pqEnabled: false
     streamtags: []
     readMode: newest
     predicate: >-
-      (process == "diskimagesiod" AND subsystem == "com.apple.DiskImages2" AND
-      category == "Default" AND (eventMessage CONTAINS
-      "Disk arbitration mount completed" OR eventMessage CONTAINS[c]
-      "Disk image unmounted" OR eventMessage CONTAINS[c] "Disk image detached"))
+      process == "kernel" AND ((eventMessage BEGINSWITH "apfs_log_op_with_proc" AND
+      (eventMessage CONTAINS " mount-complete volume " OR eventMessage CONTAINS
+      " unmounting volume ") AND NOT eventMessage CONTAINS "com.apple.TimeMachine")
+      OR eventMessage BEGINSWITH "hfs: mounted " OR eventMessage BEGINSWITH
+      "hfs: unmount initiated on ")
     metadata:
       - name: datatype
         value: C.vars.vct_datatype_macos_unified_logs
