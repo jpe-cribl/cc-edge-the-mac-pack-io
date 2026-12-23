@@ -2,7 +2,7 @@ vct_macos_health:
   id: vct_macos_health
   sampleName: vct_macos_health.json
   description: Events from a GitHub-hosted macOS runner.
-  numEvents: 160
+  numEvents: 100
 vct_macos_unified_logs:
   id: vct_macos_unified_logs
   sampleName: vct_macos_unified_logs.json

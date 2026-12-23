@@ -23,14 +23,6 @@ eventMessage CONTAINS[c] "gpu hang"
 
 The `NOT` clause skips a repeated kernel debug message that reports no panic.
 
-**Sources:**
-
-- Apple Unified Logging baseline:
-  - File: `default/inputs.yml`
-  - Commit: `5602824ab8004dce7800cf4356e8de00549bc63f`
-- Source: `default/inputs.yml`, input `in_apple_unified_logs`, at commit
-- `5602824ab8004dce7800cf4356e8de00549bc63f`.
-
 **ATT&CK:** None
 
 `Verification: syntax ok · 3d matches 1224 · <private> 70 · status observed`

@@ -37,7 +37,7 @@ inputs:
       CONTAINS[c] "authenticated"))
     metadata:
       - name: datatype
-        value: "'macos_unified_logs'"
+        value: C.vars.vct_datatype_macos_unified_logs
 
   vct_in_macos_ul_stability:
     type: apple_unified_logs
@@ -61,22 +61,7 @@ inputs:
     readMode: newest
     metadata:
       - name: datatype
-        value: "'macos_health'"
-
-  # Native 4.18 Source: collects host CPU/memory/network/disk metrics.
-  # Replaces the v0.2 exec sources: macos-memory-pressure, macos-vm-stat,
-  # macos-disk-io.
-  vct_in_macos_system_metrics:
-    type: system_metrics
-    description: Collects host metrics supported by Edge on macOS.
-    disabled: true
-    sendToRoutes: true
-    pqEnabled: false
-    streamtags: []
-    pollingInterval: 60
-    metadata:
-      - name: datatype
-        value: "'macos_health'"
+        value: C.vars.vct_datatype_macos_health
 
   vct_in_macos_file_system_log:
     type: file
@@ -86,7 +71,7 @@ inputs:
     streamtags: []
     description: Collects new messages from the macOS system log.
     mode: manual
-    interval: 10
+    interval: 60
     path: $CRIBL_VCT_LOG_ROOT/var/log
     depth: 0
     filenames:
@@ -94,7 +79,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_syslog_files'"
+        value: C.vars.vct_datatype_macos_syslog_files
 
   vct_in_macos_file_install_log:
     type: file
@@ -112,7 +97,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_syslog_files'"
+        value: C.vars.vct_datatype_macos_syslog_files
 
   vct_in_macos_file_sudo_log:
     type: file
@@ -130,7 +115,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_syslog_files'"
+        value: C.vars.vct_datatype_macos_syslog_files
 
   vct_in_macos_file_wifi_log:
     type: file
@@ -148,7 +133,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_syslog_files'"
+        value: C.vars.vct_datatype_macos_syslog_files
 
   # Joins five predicates from docs/predicates with OR: XProtect, log tampering,
   # system extensions, login items persistence, and MDM profiles.
@@ -184,7 +169,7 @@ inputs:
       "Profile installed"))
     metadata:
       - name: datatype
-        value: "'macos_unified_logs'"
+        value: C.vars.vct_datatype_macos_unified_logs
 
   vct_in_macos_ul_tcc_privacy:
     type: apple_unified_logs
@@ -201,7 +186,7 @@ inputs:
       eventMessage CONTAINS[c] "reset")
     metadata:
       - name: datatype
-        value: "'macos_unified_logs'"
+        value: C.vars.vct_datatype_macos_unified_logs
 
   vct_in_macos_ul_application_firewall:
     type: apple_unified_logs
@@ -222,7 +207,8 @@ inputs:
       "Application firewall preferences saved successfully")
     metadata:
       - name: datatype
-        value: "'macos_unified_logs'"
+        value: C.vars.vct_datatype_macos_unified_logs
+
   vct_in_macos_ul_volume_mounts:
     type: apple_unified_logs
     description: Collects disk image mount, unmount, and detach events.
@@ -238,7 +224,7 @@ inputs:
       "Disk image unmounted" OR eventMessage CONTAINS[c] "Disk image detached"))
     metadata:
       - name: datatype
-        value: "'macos_unified_logs'"
+        value: C.vars.vct_datatype_macos_unified_logs
 
   vct_in_macos_file_jamf_pro:
     type: file
@@ -256,7 +242,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_agent_text_files'"
+        value: C.vars.vct_datatype_macos_agent_text_files
 
   vct_in_macos_file_jamf_protect:
     type: file
@@ -274,7 +260,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_json_files'"
+        value: C.vars.vct_datatype_macos_json_files
 
   vct_in_macos_file_munki:
     type: file
@@ -293,7 +279,7 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_agent_text_files'"
+        value: C.vars.vct_datatype_macos_agent_text_files
 
   vct_in_macos_file_osquery:
     type: file
@@ -312,4 +298,4 @@ inputs:
     tailOnly: true
     metadata:
       - name: datatype
-        value: "'macos_json_files'"
+        value: C.vars.vct_datatype_macos_json_files
