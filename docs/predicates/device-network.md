@@ -131,8 +131,12 @@ category == "Default" AND (eventMessage CONTAINS
 "Source: Manual") OR (subsystem == "com.apple.ManagedClient" AND (eventMessage
 CONTAINS[c] "Installed configuration profile" OR eventMessage CONTAINS[c]
 "Installing configuration profile" OR eventMessage CONTAINS[c]
-"Profile installed"))
+"Profile installed") AND NOT eventMessage CONTAINS
+"checking installed configuration profiles")
 ```
+
+The `NOT` clause drops a routine check that macOS logs even when no profile
+changes.
 
 **Sources:**
 
