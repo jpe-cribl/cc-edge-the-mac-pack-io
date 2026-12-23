@@ -19,12 +19,12 @@ functions:
       add:
         - name: __ocsf
           value: >-
-            (__e['subsystem'] === 'com.apple.ManagedClient' ? { category_uid: 5, class_uid: 5019 } :
+            (/memory pressure|userspace watchdog timeout|gpu restart|gpu hang/i.test(String(__e['eventMessage'])) ? {} :
+              __e['subsystem'] === 'com.apple.ManagedClient' ? { category_uid: 5, class_uid: 5019 } :
               String(__e['process']).startsWith('XProtect') ? { category_uid: 2, class_uid: 2004, sigma: 'antivirus' } :
               __e['process'] === 'log' ? { category_uid: 1, class_uid: 1008 } :
               __e['process'] === 'backgroundtaskmanagementd' ? { category_uid: 1, class_uid: 1006 } :
               __e['process'] === 'socketfilterfw' ? { category_uid: 4, class_uid: 4001, sigma: 'firewall' } :
-              /memory pressure/i.test(String(__e['eventMessage'])) ? {} :
               __e['subsystem'] === 'com.jamf.connect.login' || /^(loginwindow|Jamf Connect|authd|coreauthd|AppSSOAgent|AppSSODaemon|sshd|sshd-session|sshd-auth|screensharingd|smbd)$/.test(String(__e['process'])) ? { category_uid: 3, class_uid: 3002 } : {})
   - id: eval
     description: Adds OCSF defaults without overwriting existing values, plus the class and Sigma values where mapped.
